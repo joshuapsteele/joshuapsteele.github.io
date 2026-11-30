@@ -1,0 +1,9 @@
+{{- $program := "" -}}
+{{- range $id, $details := hugo.Data.affiliate.programs -}}
+  {{- with $details.pattern -}}
+    {{- if findRE . $ -}}
+      {{- $program = $id -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $program -}}

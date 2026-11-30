@@ -1,2 +1,4 @@
 {{- $destination := .Destination -}}
-<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>{{- if partial "amazon_is_affiliate_link.html" $destination -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
+{{- $program := partial "affiliate_program.html" $destination -}}
+<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $program }} rel="sponsored noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- if or $program (partial "amazon_is_affiliate_link.html" $destination) -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}

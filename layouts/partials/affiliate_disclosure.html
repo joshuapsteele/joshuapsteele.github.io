@@ -1,0 +1,22 @@
+{{- partial "amazon_disclosure.html" . -}}
+{{- $programs := dict -}}
+{{- range findRE `(?i)<a\s+(?:"[^"]*"|'[^']*'|[^'">])*>` . -}}
+  {{- $program := "" -}}
+  {{- with findRESubmatch `(?i)\sdata-affiliate-program=["']?([a-z0-9-]+)` . 1 -}}
+    {{- $program = index . 0 1 -}}
+  {{- else -}}
+    {{- with findRESubmatch `(?i)\shref\s*=\s*["']?([^\s"'<>]+)` . 1 -}}
+      {{- $program = partial "affiliate_program.html" (index . 0 1 | htmlUnescape) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with index hugo.Data.affiliate.programs $program -}}
+    {{- $programs = merge $programs (dict $program .statement) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $programs }}
+<aside class="affiliate-disclosure" aria-label="Affiliate disclosure">
+  <p><strong>Affiliate disclosure:</strong>
+    {{- range $program, $statement := . }} <span data-affiliate-disclosure="{{ $program }}">{{ $statement }}</span>{{ end -}}
+  </p>
+</aside>
+{{- end -}}

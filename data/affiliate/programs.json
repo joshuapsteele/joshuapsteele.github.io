@@ -1,0 +1,17 @@
+{
+  "bookshop": {
+    "pattern": "(?i)^https?://(?:www\\.)?bookshop\\.org(?:/a/[0-9]+(?:[/#?]|$)|/[^#]*[?&](?:aid|affiliate)=[0-9]+(?:[&#]|$))",
+    "statement": "I may earn a commission on qualifying purchases through Bookshop.org links."
+  },
+  "walmart": {
+    "pattern": "(?i)^https?://(?:goto\\.walmart\\.com|walmrt\\.us)(?:[/#?]|$)|^https?://(?:www\\.)?walmart\\.com/[^#]*[?&]veh=aff(?:[&#]|$)",
+    "statement": "I may earn a commission on qualifying purchases through Walmart links."
+  },
+  "libro": {
+    "pattern": "(?i)^https?://(?:www\\.)?awin1\\.com/[^#]*[?&](?:ued|p)=https?(?:://|%3a%2f%2f)(?:www\\.)?libro\\.fm(?:/|%2f|[&#]|$)",
+    "statement": "I may earn a commission on qualifying purchases through Libro.fm links."
+  },
+  "buttondown": {
+    "statement": "I may earn a commission on qualifying subscriptions through Buttondown referral links."
+  }
+}

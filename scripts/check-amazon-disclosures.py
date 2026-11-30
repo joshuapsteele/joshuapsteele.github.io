@@ -1,16 +1,25 @@
 #!/usr/bin/env python3
-"""Verify disclosure coverage for Amazon affiliate links in the built Hugo site."""
+"""Verify affiliate disclosures in the built Hugo site."""
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 
 PUBLIC_DIR = Path(__file__).resolve().parents[1] / "public"
+PROGRAMS_PATH = PUBLIC_DIR.parent / "data" / "affiliate" / "programs.json"
+PROGRAMS = json.loads(PROGRAMS_PATH.read_text(encoding="utf-8"))
+PROGRAM_PATTERNS = {
+    program: re.compile(details["pattern"])
+    for program, details in PROGRAMS.items()
+    if "pattern" in details
+}
 REQUIRED_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 AMAZON_HOST = r"(?:[a-z0-9-]+\.)*amazon\.com|amzn\.to|a\.co"
 AMAZON_LINK_RE = re.compile(
@@ -36,6 +45,10 @@ def is_affiliate_link(anchor_html: str) -> bool:
         return False
 
     url = unescape(next(group for group in match.groups() if group is not None))
+    return is_amazon_affiliate_url(url)
+
+
+def is_amazon_affiliate_url(url: str) -> bool:
     parsed = urlsplit(url)
     hostname = (parsed.hostname or "").lower()
 
@@ -45,6 +58,62 @@ def is_affiliate_link(anchor_html: str) -> bool:
     return (hostname == "amazon.com" or hostname.endswith(".amazon.com")) and (
         "tag" in parse_qs(parsed.query)
     )
+
+
+class ProgramDisclosureParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.links: list[dict[str, str | None]] = []
+        self.disclosures: dict[str, list[str]] = {}
+        self.disclosure: str | None = None
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "a" and attributes.get("href"):
+            self.links.append(attributes)
+        elif tag == "span":
+            self.disclosure = attributes.get("data-affiliate-disclosure")
+
+    def handle_data(self, data):
+        if self.disclosure:
+            self.disclosures.setdefault(self.disclosure, []).append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "span":
+            self.disclosure = None
+
+
+def check_other_programs(html: str) -> list[str]:
+    parser = ProgramDisclosureParser()
+    parser.feed(html)
+    parser.close()
+    failures = []
+    linked_programs = set()
+    for link in parser.links:
+        url = link["href"]
+        declared = link.get("data-affiliate-program")
+        detected = next(
+            (name for name, pattern in PROGRAM_PATTERNS.items() if pattern.search(url)),
+            None,
+        )
+        sponsored = "sponsored" in (link.get("rel") or "").lower().split()
+        if declared and declared not in PROGRAMS:
+            failures.append(f"unknown affiliate program {declared!r} on {url}")
+        elif declared and detected and declared != detected:
+            failures.append(f"affiliate program {declared!r} conflicts with {detected!r} on {url}")
+        elif program := detected or declared:
+            linked_programs.add(program)
+            if not sponsored:
+                failures.append(f"{program} affiliate link is missing rel=sponsored on {url}")
+        elif sponsored and not is_amazon_affiliate_url(url):
+            failures.append(f"sponsored link has no recognized affiliate program on {url}")
+
+    for program in sorted(linked_programs):
+        disclosure = " ".join("".join(parser.disclosures.get(program, [])).split())
+        if PROGRAMS[program]["statement"] not in disclosure:
+            failures.append(f"missing required {program} affiliate disclosure")
+
+    return failures
 
 
 def main() -> int:
@@ -58,6 +127,8 @@ def main() -> int:
 
     for path in sorted(PUBLIC_DIR.rglob("*.html")):
         html = path.read_text(encoding="utf-8")
+        relative_path = path.relative_to(PUBLIC_DIR)
+        failures.extend(f"{relative_path}: {failure}" for failure in check_other_programs(html))
         links = [
             match
             for match in AMAZON_LINK_RE.finditer(html)
@@ -68,7 +139,6 @@ def main() -> int:
 
         pages_with_links += 1
         amazon_links += len(links)
-        relative_path = path.relative_to(PUBLIC_DIR)
 
         if REQUIRED_DISCLOSURE not in html:
             failures.append(f"{relative_path}: missing required Associate statement")
@@ -91,7 +161,7 @@ def main() -> int:
 
     print(
         f"PASS: {pages_with_links} page(s) with {amazon_links} Amazon affiliate link(s) "
-        "have page-level and adjacent disclosures."
+        "have page-level and adjacent disclosures. Other affiliate disclosures passed."
     )
     return 0
 

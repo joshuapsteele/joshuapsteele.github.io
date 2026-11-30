@@ -40,7 +40,7 @@ These hold for every task.
 
 - Amazon Associates only, tag `joshuapsteele-20`. About 111 content files contain Amazon links. The heaviest are `pages/recommended-tools-and-resources.md` (58), the women's ordination reading list (46), the Christianity and politics 2024 reading list (25), `/carry`, and the wish lists.
 - Compliance tooling already exists: `layouts/partials/amazon_disclosure.html` (Associate statement), `layouts/_default/_markup/render-link.html` (inline `(paid link)` marker), `scripts/check-amazon-disclosures.py` (runs in `npm run build`), `scripts/check-amazon-links.py` (link health), and the `/amazon-purchases` pipeline in `scripts/amazon/`.
-- No other programs are joined yet.
+- Amazon is the only live program. Josh is signing up for Bookshop.org and Impact, and verification is pending on both platforms. Walmart has a separate program approval step through Impact.
 
 ### Traffic (Tinylytics, Oct 31 to Nov 30, 2026)
 
@@ -71,9 +71,9 @@ Rates checked 2026-11-30. Recheck before relying on them.
 | Program | Status | Network | Terms (approx.) | OK in email? | Next step |
 |---|---|---|---|---|---|
 | Amazon Associates | Live | Direct | Books 4.5%, most other categories 4%; 24-hr cookie | **No** | P0.1, P0.2 |
-| Bookshop.org | Not joined | Direct (payouts via Stripe) | 10%; 48-hr cookie, last click | Yes | P0.3 |
+| Bookshop.org | Sign-up in progress, verification pending | Direct (payouts via Stripe) | 10%; 48-hr cookie, last click | Yes | P0.3 |
 | Buttondown referral | Not set up | Direct | 25% lifetime on referred paid accounts | Yes | P0.4 |
-| Walmart | Not applied | Impact | ~1–4% (rates not published by Walmart); ~3-day cookie | Check terms | P0.5 |
+| Walmart | Impact sign-up in progress, verification pending | Impact | ~1–4% (rates not published by Walmart); ~3-day cookie | Check terms | P0.5 |
 | Harbor Freight | Unknown | ? | ? | ? | R1 |
 | Libro.fm | Later | Awin | 10% purchases, 30% first monthly membership; 30-day cookie | Yes | After traffic case is ready |
 | Logos | Later | Impact | 10% subscriptions + renewals up to 3 years | Check terms | Only if Josh uses Logos (D3) |
@@ -85,14 +85,13 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 - [ ] **P0.1 [Josh]** Record the Amazon Associates baseline (last 90 days: clicks, orders, earnings, by tracking ID) in the vault.
 - [ ] **P0.2 [Josh]** Create per-channel Amazon tracking IDs: site (`joshuapsteele-20`), social/Micro.blog, LinkLog. Record the tag names (they are public) in this file under Programs.
-- [ ] **P0.3 [Josh]** Join Bookshop.org (bookshop.org → "Become an Affiliate"), fill in the storefront profile, set up Stripe payouts. Add the public affiliate/storefront slug here.
+- [ ] **P0.3 [Josh]** Finish Bookshop.org verification, fill in the storefront profile, and set up Stripe payouts. Add the public affiliate/storefront slug here.
 - [ ] **P0.4 [Josh]** Turn on the Buttondown referral program, set the PayPal/Venmo payout, and add the public referral link here.
-- [ ] **P0.5 [Josh]** Create an Impact account and apply to Walmart. Time-sensitive: the Hyper Tough post is the #2 page during holiday tool-buying season.
+- [ ] **P0.5 [Josh]** Finish Impact verification, then apply to Walmart. Q1 can start once Walmart approves the application and provides a qualifying link. The Hyper Tough post is the #2 page during holiday tool-buying season.
 - [ ] **P0.6 [Josh]** Confirm every site and social account carrying Amazon links is listed in the Associates account (joshuapsteele.com, social.joshuapsteele.com, links.joshuapsteele.com, Mastodon, Threads, Facebook).
 
 ### Phase 1: Infrastructure [agent]
 
-- [ ] **I3** Generalize disclosure: extend `amazon_disclosure.html` (or add `affiliate_disclosure.html`) so a page using Bookshop, Walmart, Libro.fm, etc. gets the right statement, and the Amazon Associate statement is unchanged. Extend `scripts/check-amazon-disclosures.py` (or add `check-affiliate-disclosures.py` wired into `npm run build`) to fail when any program's links lack disclosure. Add a regression test. Acceptance: `npm run verify` passes, existing Amazon pages render byte-identical disclosure text.
 - [ ] **I4** Add `rel="sponsored"` to Amazon links in `render-link.html` without changing link text or the `(paid link)` marker.
 - [ ] **I5** Investigate Tinylytics Events for outbound affiliate click tracking. Write findings here before implementing. No new third-party scripts without Josh's approval.
 - [ ] **I6** Extend link-health checking to Bookshop and Walmart URLs (reuse the throttling/blocked-vs-dead logic in `check-external-links.py`).
@@ -142,11 +141,13 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - 2026-11-30: Plan created. Search-driven buying-intent pages come before social distribution. No Amazon links in email. No affiliate links on pastoral/prayer pages.
 - 2026-11-30 (I1): Catalog entries use optional retailer fields. `used: true` requires documented firsthand use of the item or edition. `verified` records the identifier check date. Q2 accessories await D4, and Q7 uses whole-list links when the Bookshop lists exist.
 - 2026-11-30 (I2): Use `{{< product "catalog-slug" >}}` beside the item name for books and gear. ASINs use the site's Amazon tag. Bookshop ISBNs and the current Walmart and other retailer URLs render as direct links. Amazon affiliate URLs share the existing paid-link marker and use `rel="sponsored noopener"`. I3 handles the other affiliate programs as they are added. D1 still governs book links on published pages.
+- 2026-11-30 (I3): Hugo and the build check share [disclosure text and recognized URL patterns](../data/affiliate/programs.json) for Bookshop, Walmart, Libro.fm, and Buttondown. For referral URLs the site cannot classify, such as an opaque Awin link or a Buttondown referral, use an HTML link with `data-affiliate-program="libro"` or `data-affiliate-program="buttondown"` and `rel="sponsored noopener"`.
 
 ## Completed
 
 - [x] **I1 [agent]** Seeded [the product catalog](../data/affiliate/products.yaml) with 21 Phase 2 items and editions. Verified the YAML fields, ISBN-13 checksums, ASIN formats, and retailer URL formats, and ran `npm run verify`.
 - [x] **I2 [agent]** Added the [product shortcode](../layouts/shortcodes/product.html). `npm run verify` passed, a dev preview confirmed labels and disclosures, and an unknown slug failed the build with its source position.
+- [x] **I3 [agent]** Added program disclosures and regression tests. `npm run verify`, post and note previews, and a byte-for-byte comparison of 109 existing Amazon disclosure blocks passed.
 
 ## References
 

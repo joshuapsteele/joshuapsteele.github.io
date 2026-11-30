@@ -241,7 +241,8 @@ body:not(.dark) .footer-logo {
     background-color: rgba(191, 135, 0, 0.15);
 }
 
-/* Amazon Associates disclosures */
+/* Affiliate disclosures */
+.affiliate-disclosure,
 .amazon-associate-disclosure {
     margin: 0 0 1.5em;
     padding: 12px 16px;
@@ -250,6 +251,7 @@ body:not(.dark) .footer-logo {
     background: rgba(9, 105, 218, 0.1);
 }
 
+.affiliate-disclosure p,
 .amazon-associate-disclosure p {
     margin: 0;
 }
@@ -260,6 +262,7 @@ body:not(.dark) .footer-logo {
     white-space: nowrap;
 }
 
+.dark .affiliate-disclosure,
 .dark .amazon-associate-disclosure {
     background: rgba(9, 105, 218, 0.15);
 }

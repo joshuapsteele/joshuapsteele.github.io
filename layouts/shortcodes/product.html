@@ -31,7 +31,8 @@
   {{- end -}}
   {{- range $index, $link := $links -}}
     {{- if $index }} · {{ end -}}
-    <a href="{{ $link.url }}" rel="{{ if $link.paid }}sponsored {{ end }}noopener">{{ $link.label }}</a>
-    {{- if $link.paid -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
+    {{- $paid := or $link.paid (partial "affiliate_program.html" $link.url) -}}
+    <a href="{{ $link.url }}" rel="{{ if $paid }}sponsored {{ end }}noopener">{{ $link.label }}</a>
+    {{- if $paid -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
   {{- end -}}
 {{- end -}}
