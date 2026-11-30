@@ -15,6 +15,8 @@ tags:
 
 Remember when I admitted that [I'm addicted to mini toolkits](/help-im-addicted-to-mini-toolkits-the-edc-tool-struggle-is-real/)? Yeah, that hasn't gotten any better.
 
+**Which one would I buy?** If I were buying my first kit, I'd get the Hyper Tough for the lower price and the pass-through ratchet. I'd go with the ICON if I had a Harbor Freight nearby and wanted the lifetime warranty with in-store replacement. If I already owned the ICON, I'd keep it.
+
 Quick recap: I waited most of 2024 for Harbor Freight to release the "Meme Tool w/Sockets" they teased at SEMA 2023. It finally showed up as the [ICON 1/4 in. Drive Compact Socket and Bit Set, 52-Piece](https://www.harborfreight.com/14-in-drive-compact-socket-and-bit-set-52-piece-70695.html) (the "Meme Tool 2.0," if you hang out on r/HarborFreight). It retails for $79.99, and I grabbed mine for 40% off during the August 2025 Parking Lot Sale.
 
 I've been happy with it. Then Walmart went and did this.

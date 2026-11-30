@@ -156,6 +156,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **Q2 [agent]** Added nine catalog-backed links to the Craftsman saw post, including the Ortis front switch. Verified the affiliate tags and disclosures in rendered HTML, the dev preview, the internal link audit, and `npm run verify`.
 - [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
 - [x] **Q8 [agent]** Linked the Resources page to the Hyper Tough vs. ICON comparison and directly to the Craftsman restoration parts. Both destinations opened in the dev preview, and the internal link audit and `npm run verify` passed.
+- [x] **Q9 [agent]** Added a short buying verdict to the top of the Hyper Tough vs. ICON comparison. The dev preview showed it above the recap, and `npm run verify` passed.
 - [x] **N1 [agent]** Blocked Amazon links before the issue builder saves a local draft and before Publish calls Buttondown. Mocked both Drafts actions and verified the clean Buttondown path still submits draft status. `npm run verify` passed.
 - [x] **N2 [agent]** Added the optional Recs section with direct-link, disclosure, and site-link instructions. The mocked issue builder and `npm run verify` passed.
 - [x] **R1 [agent]** Checked Harbor Freight and public affiliate-network listings, documented the inactive FlexOffers listing and Creator Program, and ran `npm run verify`.
