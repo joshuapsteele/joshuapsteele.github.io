@@ -1,0 +1,6 @@
+{{- $isShortLink := findRE `(?i)^https?://(amzn\.to|a\.co)(/|$)` . -}}
+{{- $isTaggedLink := and
+  (findRE `(?i)^https?://([^./]+\.)*amazon\.com(/|$)` .)
+  (findRE `(?i)[?&]tag=` .)
+-}}
+{{- return (or $isShortLink $isTaggedLink) -}}

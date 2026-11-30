@@ -1,0 +1,37 @@
+{{- $slug := .Get 0 | default "" -}}
+{{- $product := index hugo.Data.affiliate.products $slug -}}
+{{- if not $product -}}
+  {{- errorf "%s: product shortcode: unknown product slug %q" .Position $slug -}}
+{{- else -}}
+  {{- $links := slice -}}
+  {{- with $product.bookshop -}}
+    {{- $url := . -}}
+    {{- if findRE `^97[89][0-9]{10}$` $url -}}
+      {{- $url = printf "https://bookshop.org/book/%s" $url -}}
+    {{- end -}}
+    {{- $links = $links | append (dict "label" "Bookshop" "url" $url) -}}
+  {{- end -}}
+  {{- with $product.amazon -}}
+    {{- $url := . -}}
+    {{- if findRE `^[A-Z0-9]{10}$` $url -}}
+      {{- $url = printf "https://www.amazon.com/dp/%s?tag=joshuapsteele-20" $url -}}
+    {{- end -}}
+    {{- $links = $links | append (dict "label" "Amazon" "url" $url "paid" (partial "amazon_is_affiliate_link.html" $url)) -}}
+  {{- end -}}
+  {{- with $product.walmart -}}
+    {{- $links = $links | append (dict "label" "Walmart" "url" .) -}}
+  {{- end -}}
+  {{- with $product.other -}}
+    {{- $hostname := (urls.Parse .).Hostname | strings.TrimPrefix "www." -}}
+    {{- $names := dict "harborfreight.com" "Harbor Freight" "etsy.com" "Etsy" -}}
+    {{- $links = $links | append (dict "label" (index $names $hostname | default $hostname) "url" .) -}}
+  {{- end -}}
+  {{- if not $links -}}
+    {{- errorf "%s: product shortcode: no retailer links for %q" .Position $slug -}}
+  {{- end -}}
+  {{- range $index, $link := $links -}}
+    {{- if $index }} · {{ end -}}
+    <a href="{{ $link.url }}" rel="{{ if $link.paid }}sponsored {{ end }}noopener">{{ $link.label }}</a>
+    {{- if $link.paid -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
+  {{- end -}}
+{{- end -}}

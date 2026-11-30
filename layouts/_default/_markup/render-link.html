@@ -1,7 +1,2 @@
 {{- $destination := .Destination -}}
-{{- $isAmazonShortLink := findRE `(?i)^https?://(amzn\.to|a\.co)(/|$)` $destination -}}
-{{- $isTaggedAmazonLink := and
-  (findRE `(?i)^https?://([^./]+\.)*amazon\.com(/|$)` $destination)
-  (findRE `(?i)[?&]tag=` $destination)
--}}
-<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>{{- if or $isAmazonShortLink $isTaggedAmazonLink -}}<span class="amazon-paid-link"> (paid link)</span>{{- end -}}
+<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>{{- if partial "amazon_is_affiliate_link.html" $destination -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}

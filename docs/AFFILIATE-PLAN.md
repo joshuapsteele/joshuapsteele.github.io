@@ -92,7 +92,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 1: Infrastructure [agent]
 
-- [ ] **I2** Add a `product` shortcode (and `book` if it reads better) that renders links from I1 with program labels (e.g., "Bookshop · Amazon"), `rel="sponsored noopener"`, and the same `(paid link)` marker that `render-link.html` produces for Amazon. Unknown slugs must fail the build, not render empty.
 - [ ] **I3** Generalize disclosure: extend `amazon_disclosure.html` (or add `affiliate_disclosure.html`) so a page using Bookshop, Walmart, Libro.fm, etc. gets the right statement, and the Amazon Associate statement is unchanged. Extend `scripts/check-amazon-disclosures.py` (or add `check-affiliate-disclosures.py` wired into `npm run build`) to fail when any program's links lack disclosure. Add a regression test. Acceptance: `npm run verify` passes, existing Amazon pages render byte-identical disclosure text.
 - [ ] **I4** Add `rel="sponsored"` to Amazon links in `render-link.html` without changing link text or the `(paid link)` marker.
 - [ ] **I5** Investigate Tinylytics Events for outbound affiliate click tracking. Write findings here before implementing. No new third-party scripts without Josh's approval.
@@ -142,10 +141,12 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 - 2026-11-30: Plan created. Search-driven buying-intent pages come before social distribution. No Amazon links in email. No affiliate links on pastoral/prayer pages.
 - 2026-11-30 (I1): Catalog entries use optional retailer fields. `used: true` requires documented firsthand use of the item or edition. `verified` records the identifier check date. Q2 accessories await D4, and Q7 uses whole-list links when the Bookshop lists exist.
+- 2026-11-30 (I2): Use `{{< product "catalog-slug" >}}` beside the item name for books and gear. ASINs use the site's Amazon tag. Bookshop ISBNs and the current Walmart and other retailer URLs render as direct links. Amazon affiliate URLs share the existing paid-link marker and use `rel="sponsored noopener"`. I3 handles the other affiliate programs as they are added. D1 still governs book links on published pages.
 
 ## Completed
 
 - [x] **I1 [agent]** Seeded [the product catalog](../data/affiliate/products.yaml) with 21 Phase 2 items and editions. Verified the YAML fields, ISBN-13 checksums, ASIN formats, and retailer URL formats, and ran `npm run verify`.
+- [x] **I2 [agent]** Added the [product shortcode](../layouts/shortcodes/product.html). `npm run verify` passed, a dev preview confirmed labels and disclosures, and an unknown slug failed the build with its source position.
 
 ## References
 
