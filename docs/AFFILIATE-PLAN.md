@@ -92,7 +92,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 1: Infrastructure [agent]
 
-- [ ] **I4** Add `rel="sponsored"` to Amazon links in `render-link.html` without changing link text or the `(paid link)` marker.
 - [ ] **I5** Investigate Tinylytics Events for outbound affiliate click tracking. Write findings here before implementing. No new third-party scripts without Josh's approval.
 - [ ] **I6** Extend link-health checking to Bookshop and Walmart URLs (reuse the throttling/blocked-vs-dead logic in `check-external-links.py`).
 
@@ -148,6 +147,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I1 [agent]** Seeded [the product catalog](../data/affiliate/products.yaml) with 21 Phase 2 items and editions. Verified the YAML fields, ISBN-13 checksums, ASIN formats, and retailer URL formats, and ran `npm run verify`.
 - [x] **I2 [agent]** Added the [product shortcode](../layouts/shortcodes/product.html). `npm run verify` passed, a dev preview confirmed labels and disclosures, and an unknown slug failed the build with its source position.
 - [x] **I3 [agent]** Added program disclosures and regression tests. `npm run verify`, post and note previews, and a byte-for-byte comparison of 109 existing Amazon disclosure blocks passed.
+- [x] **I4 [agent]** Added `rel="sponsored"` to Amazon affiliate Markdown links. `npm run verify`, a dev preview, and a comparison of 550 sponsored links confirmed that URLs, text, and paid-link markers were preserved.
 
 ## References
 
