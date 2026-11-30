@@ -7,7 +7,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from http.client import HTTPConnection
 from urllib.error import HTTPError, URLError
-from unittest.mock import MagicMock, Mock
+from unittest.mock import MagicMock, Mock, patch
 
 SPEC = importlib.util.spec_from_file_location('recycler', Path(__file__).resolve().parents[1] / 'tools/evergreen-recycler/app.py')
 app = importlib.util.module_from_spec(SPEC)
@@ -144,7 +144,8 @@ class RecyclerTests(unittest.TestCase):
         edit = {'id': 1, 'enabled': True, 'variants': ['First angle']}
         self.store.edit_article(dict(edit, season_start='11-27', season_end='12-24'))
         self.assertEqual(self.tick()['status'], 'empty')  # October 12 is out of season.
-        self.assertEqual(self.store.snapshot()['next']['article'], None)
+        with patch.object(app, 'now_utc', return_value=NOW):
+            self.assertIsNone(self.store.snapshot()['next']['article'])
         # An edit without season fields keeps the stored window.
         self.store.edit_article(edit)
         self.assertEqual(self.store.snapshot()['articles'][0]['season_start'], '11-27')
@@ -352,7 +353,6 @@ class StartupTests(unittest.TestCase):
 
     def test_env_file_loads_quoted_values_without_overriding_exports(self):
         import os
-        from unittest.mock import patch
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / '.env'
             path.write_text('RECYCLER_ADMIN_TOKEN="fixture-dashboard-access-key"\n'
