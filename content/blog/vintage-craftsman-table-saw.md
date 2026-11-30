@@ -15,9 +15,20 @@ atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbkkbbs
 
 I finally got my first table saw! A 1947 Craftsman 113.22400 8-inch table saw, for $40 on Facebook Marketplace.
 
+## Parts I Bought for the Restoration
+
+I've since gotten the saw running again and repaired the original rip fence. I wrote about the work in [Saw Updates](/saw-updates/). Here are the parts I bought for the project.
+
+- **Blade:** Freud LU83R008 8-inch thin-kerf combination blade ({{< product "freud-lu83r008-combination-blade" >}}).
+- **Safety gear:** Milescraft 7334 Safety Bundle ({{< product "milescraft-7334-safety-bundle" >}}).
+- **Casters:** Four 4-inch heavy-duty swivel casters with dual locks ({{< product "four-inch-dual-locking-swivel-casters" >}}).
+- **Motor drive:** Power Twist 1/2-inch × 5-foot adjustable A-section link belt ({{< product "power-twist-a-section-link-belt" >}}) and a Terre Products 6-inch V-groove pulley with a 1/2-inch bore ({{< product "terre-products-six-inch-v-groove-pulley" >}}).
+- **Rip fence hardware and tools:** Kipp 04232-1011A1 cam lever with a #10-32 internal thread ({{< product "kipp-04232-1011a1-cam-lever" >}}), OMT SAE and metric tap-and-die set ({{< product "omt-sae-metric-tap-and-die-set" >}}), and 36-inch #10-32 stainless steel threaded rod ({{< product "stainless-ten-thirty-two-threaded-rod" >}}).
+- **Front safety switch:** Ortis 110 V single-phase on/off switch with a large stop paddle ({{< product "ortis-110v-paddle-switch" >}}).
+
 ## To Do List
 
-I'm excited to start using it, but first I want to do the following:
+My original checklist:
 
 - ✅ Disassemble
 - Clean (in progress)

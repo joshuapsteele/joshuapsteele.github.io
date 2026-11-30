@@ -96,7 +96,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 ### Phase 2: Pages that already get traffic and buying intent
 
 - [ ] **Q1 [agent, blocked by P0.5]** Hyper Tough post: Walmart affiliate links, disclosure, and a short "where to buy" line near the top. Keep the Harbor Freight comparison honest (and see R1).
-- [ ] **Q2 [agent, blocked by D4]** Table saw post: add links to the blade, fence, and accessories Josh actually uses.
 - [ ] **Q3 [agent, blocked by P0.3]** *Parachute* post: "get the current edition" link near the top, Bookshop first with Amazon as fallback.
 - [ ] **Q4 [agent, blocked by P0.3]** Bonhoeffer on stupidity: Bookshop link to *Letters and Papers from Prison*.
 - [ ] **Q5 [agent, blocked by P0.3]** *They Say / I Say*: confirm the current edition and add a Bookshop link beside the Amazon one.
@@ -122,7 +121,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 - **D2** Existing Amazon links in argument pieces (`you-cant-follow-jesus-and-hate-immigrants`, `what-is-fascism`, `romans-13`, etc.): leave, convert to Bookshop, or strip the tag?
 - **D3** Do you use Logos now? (Decides whether to apply.)
-- **D4** Which table saw blade, fence, and accessories do you actually use?
 - **D5** Gift guides: OK to move to evergreen URLs with aliases (E1)?
 
 ## Tinylytics click measurement (I5)
@@ -144,6 +142,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - 2026-11-30 (I3): Hugo and the build check share [disclosure text and recognized URL patterns](../data/affiliate/programs.json) for Bookshop, Walmart, Libro.fm, and Buttondown. For referral URLs the site cannot classify, such as an opaque Awin link or a Buttondown referral, use an HTML link with `data-affiliate-program="libro"` or `data-affiliate-program="buttondown"` and `rel="sponsored noopener"`.
 - 2026-11-30 (D6/I7): Josh approved affiliate-only Tinylytics Events. The existing embed uses `events` for explicitly tagged links. Reports use one `affiliate.<program>` event per program, with no event value. Add the matching `data-tinylytics-event` attribute when writing a paid link in raw HTML. After deployment, confirm that a paid click appears under Events for the source page. [Tinylytics event documentation](https://tinylytics.app/docs/analytics/events)
 - 2026-11-30 (D1): Josh chose Bookshop.org as the primary link for book recommendations, with Amazon as a fallback.
+- 2026-11-30 (D4/Q2): Josh identified nine restoration purchases. The saw keeps its original rip fence, and the parts list links to the hardware used to repair it and the post describing the work.
 
 ## Completed
 
@@ -154,6 +153,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I5 [agent]** Compared tagged and automatic outbound events against Tinylytics documentation and the existing embed. Recorded the implementation decision as D6. `npm run verify` passed.
 - [x] **I6 [agent]** Added `check-external-links.py --affiliate-retailers` for Bookshop and Walmart links in built pages. The scoped audit verified five unique URLs across the site and a Bookshop test page. `npm run verify` passed.
 - [x] **I7 [agent]** Added affiliate-only Tinylytics event tags and build validation. `npm run verify`, a dev preview, and a rendered fixture covering five programs and direct retailer links passed.
+- [x] **Q2 [agent]** Added nine catalog-backed links to the Craftsman saw post, including the Ortis front switch. Verified the affiliate tags and disclosures in rendered HTML, the dev preview, the internal link audit, and `npm run verify`.
 - [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
 - [x] **N1 [agent]** Blocked Amazon links before the issue builder saves a local draft and before Publish calls Buttondown. Mocked both Drafts actions and verified the clean Buttondown path still submits draft status. `npm run verify` passed.
 - [x] **N2 [agent]** Added the optional Recs section with direct-link, disclosure, and site-link instructions. The mocked issue builder and `npm run verify` passed.

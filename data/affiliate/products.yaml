@@ -5,7 +5,71 @@
 # edition. False covers both explicitly untried items and unconfirmed use.
 # verified is the date the item and its identifiers were checked. Live
 # availability and Amazon destination health are checked separately in Q6.
-# Add Q2 accessories after D4. Q7 uses whole-list links once those lists exist.
+# Q7 uses whole-list links once those lists exist.
+
+# Q2: Craftsman table saw restoration
+freud-lu83r008-combination-blade:
+  title: Freud LU83R008 8-Inch Thin Kerf Combination Blade
+  kind: product
+  amazon: B00020JOA0
+  used: true
+  verified: "2026-11-30"
+
+milescraft-7334-safety-bundle:
+  title: Milescraft 7334 Safety Bundle
+  kind: product
+  amazon: B07WKNLZNY
+  used: true
+  verified: "2026-11-30"
+
+four-inch-dual-locking-swivel-casters:
+  title: 4-Inch Heavy-Duty Dual-Locking Swivel Casters (Set of 4)
+  kind: product
+  amazon: B09L6JXJVK
+  used: true
+  verified: "2026-11-30"
+
+power-twist-a-section-link-belt:
+  title: Power Twist 1/2-Inch × 5-Foot Adjustable A-Section Link Belt
+  kind: product
+  amazon: B0875LPSYC
+  used: true
+  verified: "2026-11-30"
+
+terre-products-six-inch-v-groove-pulley:
+  title: Terre Products 6-Inch V-Groove Drive Pulley (1/2-Inch Bore)
+  kind: product
+  amazon: B07KMK3MQH
+  used: true
+  verified: "2026-11-30"
+
+kipp-04232-1011a1-cam-lever:
+  title: Kipp 04232-1011A1 Cam Lever (#10-32 Internal Thread)
+  kind: product
+  amazon: B013I9Z60S
+  used: true
+  verified: "2026-11-30"
+
+omt-sae-metric-tap-and-die-set:
+  title: OMT SAE and Metric Tap and Die Set
+  kind: product
+  amazon: B07SQQZFDC
+  used: true
+  verified: "2026-11-30"
+
+stainless-ten-thirty-two-threaded-rod:
+  title: 18-8 Stainless Steel #10-32 Threaded Rod (36 Inches)
+  kind: product
+  amazon: B000FN12TA
+  used: true
+  verified: "2026-11-30"
+
+ortis-110v-paddle-switch:
+  title: Ortis 110 V Single-Phase On/Off Switch with Stop Paddle
+  kind: product
+  amazon: B08PY8B8CZ
+  used: true
+  verified: "2026-11-30"
 
 # Q1 and Q6: Hyper Tough and mini toolkits
 hyper-tough-hyper-stack-52-piece:
