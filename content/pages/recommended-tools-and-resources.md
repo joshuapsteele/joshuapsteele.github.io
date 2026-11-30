@@ -24,6 +24,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 
 - Toolbox: [AWP TrapJaw 3-in-1 Electrician Tool Pouch](https://amzn.to/3XK2khQ)
   - Previous: [Hyper Tough 16-inch Open Top Tool Tote](https://www.walmart.com/ip/Hyper-Tough-16-inch-Open-Top-Tool-Tote/3183302817)
+- Mini toolkits ([my Hyper Tough vs. ICON 52-piece socket set comparison](/hyper-tough-hyper-stack-meme-tool-for-half-price/))
 - Tool Bag: [Veto Pro Pac SP-MC](https://amzn.to/4n59hW3)
 - Drill and Driver Set: [BOSCH CLPK22–120 12V Max Cordless 2-Tool 3/8 in. Drill/Driver and 1/4 in. Impact Driver Combo Kit](https://amzn.to/3ZMf6wm)
 - Utility Knives: 
@@ -55,7 +56,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
   - Demolition Bars: [Stanley FuBar III](https://amzn.to/3ZJ0BZT) and [Marshalltown "Burke bar" (Monster Pry Bar)](https://marshalltown.com/pro-2152-monster-pry-bar)
 - Hex / Allen Wrenches: [TEKTON Ball End Hex Key Wrench Set, 26-Piece](https://amzn.to/3Nx5jWH)
 - Tire Pressure Gauge: [ETENWOLF Digital Tire Pressure Gauge, 2 Pack](https://www.amazon.com/dp/B0CKYZB8KL?tag=joshuapsteele-20)
-- Saws: [Miter saw](https://amzn.to/3XzmOrA), [reciprocating saw (AKA "Sawzall")](https://amzn.to/3CWkjYp), and a table saw
+- Saws: [Miter saw](https://amzn.to/3XzmOrA), [reciprocating saw (AKA "Sawzall")](https://amzn.to/3CWkjYp), and a vintage Craftsman table saw ([parts I bought for the restoration](/vintage-craftsman-table-saw/#parts-i-bought-for-the-restoration))
 - Pocket Hole Jig: [Pocket hole jig](https://amzn.to/3iLeFBI)
 - Jacks and Lifting:
   - Floor Jack: [Harbor Freight 3-Ton Low-Profile Floor Jack with Rapid Pump](https://www.harborfreight.com/automotive/jacks-jack-stands/floor-jacks/3-ton-low-profile-floor-jack-with-rapid-pump-red-56617.html)
