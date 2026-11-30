@@ -314,6 +314,16 @@ See `drafts-actions/` directory for Drafts action setup and usage.
 4. Test locally with `npm run dev`
 5. Deploy with `npm run deploy "Add new post: Post Title"`
 
+### Writing Pipeline (Ideas → Posts → Steele Notes)
+Unpublished writing does not live in this repo, because its Git history is public. The pipeline lives in the private Obsidian vault (`/Users/joshuapsteele/git/joshuapsteele`):
+- `2. AREAS/WRITE/Publishing Workflow.md` — the runbook (stages, cadence, ready check, how Claude helps)
+- `2. AREAS/WRITE/Idea Bank.md` — one-line ideas; Drafts appends here via `Idea: Save to Obsidian`
+- `2. AREAS/WRITE/Pipeline/` — one note per piece, `status: seed | drafting | ready | published | parked`
+- Pipeline notes carry `destination: post`, `description`, and `categories` properties and a `# Title` first line, so copying one into Drafts routes it through `Publish` → `Publish: Blog`.
+- Steele Notes issues start from the `Steele Notes: Start Issue` Drafts action (`drafts-actions/08-steele-notes-start-issue.js`) and always land in Buttondown as drafts.
+
+Agents never run `Publish` or push a post without Josh's explicit go-ahead for that piece.
+
 ### Editing an Existing Post
 1. Find the post in `content/blog/` or `content/pages/`
 2. Edit the markdown file directly

@@ -18,6 +18,8 @@ Six core Drafts actions replace your current Hugo / LinkLog / Buttondown scripts
 | `04-publish-newsletter.js` | `Publish: Newsletter` | Buttondown issue, always created as a draft. |
 | `05-publish-note.js` | `Publish: Note` | Hugo shortform → `content/notes/` on joshuapsteele.com. Micro.Blog polls the feed and crossposts to Mastodon + Threads. |
 | `06-publish-help.js` | `Publish: Help` | Optional helper. Creates starter drafts for each format or copies a cheat sheet. Does not publish. |
+| `07-capture-idea.js` | `Idea: Save to Obsidian` | Appends the draft as a dated one-line idea to `2. AREAS/WRITE/Idea Bank.md` in the Obsidian vault (via `obsidian://` URI), tags it `idea`, archives it. Does not publish. |
+| `08-steele-notes-start-issue.js` | `Steele Notes: Start Issue` | Builds a new Steele Notes draft from blog posts, notes, and LinkLog links published since a chosen date. Tagged `newsletter` + `drafting`; run `Publish` when it's ready. Does not publish. |
 
 Not created here, retained as a manual fast path:
 - `Post to Micro.blog` (Drafts built-in). After the POSSE pivot this action bypasses Hugo and posts directly to Micro.Blog, so its content only lives at social.joshuapsteele.com. Use it sparingly, only when you need something on Mastodon/Threads in the next minute and are OK with it not being on joshuapsteele.com.
@@ -64,6 +66,19 @@ Recommended settings per action:
 - `Publish: Help`: show in action bar until the formats feel automatic.
 - `Publish: Blog`, `Publish: Link`, `Publish: Note`, `Publish: Newsletter`: include in action bar for the rare case you want to force a destination without touching frontmatter or tags.
 
+## Writing pipeline actions (07–08)
+
+These two support the idea → draft → publish loop documented in the Obsidian vault at `2. AREAS/WRITE/Publishing Workflow.md`. Neither publishes anything.
+
+Install each the same way as the others (one Script step, exact name):
+
+1. `Idea: Save to Obsidian` from `07-capture-idea.js`. No credential. If the vault has a different name on a device, edit `VAULT` at the top of the script. On iOS, Drafts hands off to Obsidian for a moment to write the line.
+2. `Steele Notes: Start Issue` from `08-steele-notes-start-issue.js`. No credential; it reads the public JSON Feeds for the blog, notes, and LinkLog.
+
+Test: run `Idea: Save to Obsidian` on a throwaway one-liner and confirm it appears at the bottom of the Idea Bank. Run `Steele Notes: Start Issue` with a date a few months back and confirm the sections fill in, then trash the draft.
+
+Pipeline notes in the vault use `destination: post` plus `description` and `categories` properties, so a pipeline note copied into Drafts (properties included) routes straight to `Publish: Blog`. Extra properties such as `status`, `lane`, and `point` are ignored by the parser.
+
 ## Routing signals
 
 The router picks a destination using three signals, in this order of priority:
@@ -93,6 +108,7 @@ Add these to your tag list (they are referenced by the router and by other Draft
 | `newsletter` | Route to Buttondown (also what your Obsidian Micro.Blog plugin syncs). |
 | `published` | Applied automatically on successful publish. Safe to filter by. |
 | `drafting` | Apply by hand for multi-session work. |
+| `idea` | Applied by `Idea: Save to Obsidian` to captures already copied into the Idea Bank. |
 
 Your existing `8020tools`, `revdev`, `work`, `wordpress`, and the auto-managed `domain:*` / `post:*` tags are untouched.
 
