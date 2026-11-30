@@ -111,7 +111,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 4: Newsletter and social
 
-- [ ] **N2 [agent]** Add an optional "Recs" section to the Steele Notes issue template: Bookshop/Libro.fm/Buttondown links directly; Amazon items via the site page.
 - [ ] **N3 [Josh]** Social habit: share the joshuapsteele.com post, not raw affiliate links. If posting an Amazon link directly, use the social tracking ID from P0.2.
 
 ### Phase 5: Measure and decide
@@ -155,6 +154,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I6 [agent]** Added `check-external-links.py --affiliate-retailers` for Bookshop and Walmart links in built pages. The scoped audit verified five unique URLs across the site and a Bookshop test page. `npm run verify` passed.
 - [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
 - [x] **N1 [agent]** Blocked Amazon links before the issue builder saves a local draft and before Publish calls Buttondown. Mocked both Drafts actions and verified the clean Buttondown path still submits draft status. `npm run verify` passed.
+- [x] **N2 [agent]** Added the optional Recs section with direct-link, disclosure, and site-link instructions. The mocked issue builder and `npm run verify` passed.
 
 ## References
 

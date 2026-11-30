@@ -126,8 +126,8 @@ function buildIssue(feeds, since) {
         out += "[Nothing new was published since " + prettyDate(since) + ". That's fine. Lead with what's on your mind and keep it short.]\n\n";
     }
 
-    out += "## One Recommendation\n\n";
-    out += "[A book, tool, habit, or recipe, and one sentence on why.]\n\n";
+    out += "## Recs\n\n";
+    out += "[Optional. Share a book, tool, habit, or recipe and why it's worth trying, or delete this section. Link directly to Bookshop.org, Libro.fm, or Buttondown and disclose paid links. For Amazon items, link to the related joshuapsteele.com post.]\n\n";
     out += "## A Question for You\n\n";
     out += "[One question readers can answer by hitting reply.]\n\n";
     out += "Thanks for reading,\n";

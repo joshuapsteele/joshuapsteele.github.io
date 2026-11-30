@@ -109,3 +109,10 @@ test("issue builder refuses Amazon links from LinkLog before saving a draft", ()
     assert.match(body, /destination: newsletter/);
     assert.match(body, /\[A recommendation\]\(https:\/\/joshuapsteele\.com\/recommendation\/\)/);
 });
+
+test("issue builder includes optional recommendations and link guidance", () => {
+    const [body] = startIssue("https://joshuapsteele.com/recommendation/");
+    assert.match(body, /## Recs\n\n\[Optional\./);
+    assert.match(body, /Bookshop\.org, Libro\.fm, or Buttondown and disclose paid links/);
+    assert.match(body, /For Amazon items, link to the related joshuapsteele\.com post/);
+});

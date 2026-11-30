@@ -19,7 +19,7 @@ Six core Drafts actions replace your current Hugo / LinkLog / Buttondown scripts
 | `05-publish-note.js` | `Publish: Note` | Hugo shortform → `content/notes/` on joshuapsteele.com. Micro.Blog polls the feed and crossposts to Mastodon + Threads. |
 | `06-publish-help.js` | `Publish: Help` | Optional helper. Creates starter drafts for each format or copies a cheat sheet. Does not publish. |
 | `07-capture-idea.js` | `Idea: Save to Obsidian` | Appends the draft as a dated one-line idea to `2. AREAS/WRITE/Idea Bank.md` in the Obsidian vault (via `obsidian://` URI), tags it `idea`, archives it. Does not publish. |
-| `08-steele-notes-start-issue.js` | `Steele Notes: Start Issue` | Builds a new Steele Notes draft from blog posts, notes, and LinkLog links published since a chosen date. Blocks Amazon links in the assembled issue. Tagged `newsletter` + `drafting`; run `Publish` when it's ready. |
+| `08-steele-notes-start-issue.js` | `Steele Notes: Start Issue` | Builds a new Steele Notes draft from recent posts, notes, and LinkLog links. Includes an optional Recs section and blocks Amazon links in the assembled issue. Tagged `newsletter` + `drafting`; run `Publish` when it's ready. |
 
 Not created here, retained as a manual fast path:
 - `Post to Micro.blog` (Drafts built-in). After the POSSE pivot this action bypasses Hugo and posts directly to Micro.Blog, so its content only lives at social.joshuapsteele.com. Use it sparingly, only when you need something on Mastodon/Threads in the next minute and are OK with it not being on joshuapsteele.com.
