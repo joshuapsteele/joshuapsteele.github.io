@@ -97,10 +97,10 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 - [ ] **Q1 [agent, blocked by P0.5]** Hyper Tough post: Walmart affiliate links, disclosure, and a short "where to buy" line near the top. Keep the Harbor Freight comparison honest (and see R1).
 - [ ] **Q2 [agent, blocked by D4]** Table saw post: add links to the blade, fence, and accessories Josh actually uses.
-- [ ] **Q3 [agent, blocked by P0.3]** *Parachute* post: "get the current edition" link near the top, Bookshop first with Amazon as fallback (pending D1).
+- [ ] **Q3 [agent, blocked by P0.3]** *Parachute* post: "get the current edition" link near the top, Bookshop first with Amazon as fallback.
 - [ ] **Q4 [agent, blocked by P0.3]** Bonhoeffer on stupidity: Bookshop link to *Letters and Papers from Prison*.
 - [ ] **Q5 [agent, blocked by P0.3]** *They Say / I Say*: confirm the current edition and add a Bookshop link beside the Amazon one.
-- [ ] **Q7 [agent, blocked by P0.3 and D1]** Reading lists (women's ordination, Christianity and politics 2024, Barth/Bonhoeffer): create matching Bookshop lists (Josh creates them in Bookshop; agent links them) and add one "Get the whole list on Bookshop" link per post.
+- [ ] **Q7 [agent, blocked by P0.3 and Bookshop lists]** Reading lists (women's ordination, Christianity and politics 2024, Barth/Bonhoeffer): Josh creates the matching Bookshop lists, then the agent adds one "Get the whole list on Bookshop" link per post.
 
 ### Phase 3: Evergreen pages people search for
 
@@ -120,7 +120,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ## Open decisions (Josh)
 
-- **D1** Books: Bookshop-first with Amazon as fallback, Bookshop only, or both side by side?
 - **D2** Existing Amazon links in argument pieces (`you-cant-follow-jesus-and-hate-immigrants`, `what-is-fascism`, `romans-13`, etc.): leave, convert to Bookshop, or strip the tag?
 - **D3** Do you use Logos now? (Decides whether to apply.)
 - **D4** Which table saw blade, fence, and accessories do you actually use?
@@ -144,6 +143,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - 2026-11-30 (I2): Use `{{< product "catalog-slug" >}}` beside the item name for books and gear. ASINs use the site's Amazon tag. Bookshop ISBNs and the current Walmart and other retailer URLs render as direct links. Amazon affiliate URLs share the existing paid-link marker and use `rel="sponsored noopener"`. I3 handles the other affiliate programs as they are added. D1 still governs book links on published pages.
 - 2026-11-30 (I3): Hugo and the build check share [disclosure text and recognized URL patterns](../data/affiliate/programs.json) for Bookshop, Walmart, Libro.fm, and Buttondown. For referral URLs the site cannot classify, such as an opaque Awin link or a Buttondown referral, use an HTML link with `data-affiliate-program="libro"` or `data-affiliate-program="buttondown"` and `rel="sponsored noopener"`.
 - 2026-11-30 (D6/I7): Josh approved affiliate-only Tinylytics Events. The existing embed uses `events` for explicitly tagged links. Reports use one `affiliate.<program>` event per program, with no event value. Add the matching `data-tinylytics-event` attribute when writing a paid link in raw HTML. After deployment, confirm that a paid click appears under Events for the source page. [Tinylytics event documentation](https://tinylytics.app/docs/analytics/events)
+- 2026-11-30 (D1): Josh chose Bookshop.org as the primary link for book recommendations, with Amazon as a fallback.
 
 ## Completed
 
