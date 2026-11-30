@@ -10,7 +10,11 @@ url: /finding-a-hat-for-my-big-bald-head/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbnnc7f25"
 ---
 
-(TL;DR: If you've got a big head like me, I HIGHLY recommend trying the [Ankor Ultra Performance Water-Resistant UPF 50 Baseball Hat](https://amzn.to/3UzLvWa). It's my daily go-to hat, and I love it.)
+{{< callout "tip" >}}
+**What I'd buy today**
+
+If you've got a big head like me, I HIGHLY recommend trying the [Ankor Ultra Performance Water-Resistant UPF 50 Baseball Hat](https://amzn.to/3UzLvWa). It's my daily go-to hat, and I love it.
+{{< /callout >}}
 
 I’ve been on a lifelong journey to find hats that will fit my big ol’ head. Now that I’m bald, and the summer months are approaching, I figured it would be good to find one or two more hats to add to my rotation.
 

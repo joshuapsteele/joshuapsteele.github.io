@@ -12,6 +12,14 @@ url: /help-im-addicted-to-mini-toolkits-the-edc-tool-struggle-is-real/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbmviic23"
 ---
 
+{{< callout "tip" >}}
+**What I'd buy today**
+
+- **Starting from scratch?** The [Hyper Tough Hyper Stack 52-piece set](https://www.walmart.com/ip/Hyper-Tough-Hyper-Stack-1-4-Inch-Drive-Socket-Set-with-Hard-Carrying-Case-SAE-and-Metric-52-Pieces/20848018071) is a good deal, especially if you want a pass-through ratchet.
+- **Near a Harbor Freight?** The [ICON 52-piece set](https://www.harborfreight.com/14-in-drive-compact-socket-and-bit-set-52-piece-70695.html) is worth a look if you can catch a sale and want an in-store warranty.
+- **Want spline sockets?** I like the SAE and metric flexibility of the [Sunex 9732](https://amzn.to/3XVS6fv).
+{{< /callout >}}
+
 I don’t know what it is about mini toolkits, but I love them.
 
 Actually, scratch that. I know why. It’s the same reason I love buying tools and books, more generally: the illusion of control. I like how having tools (and a great personal library) makes me feel like I’m ready for whatever life throws at me (ha!).

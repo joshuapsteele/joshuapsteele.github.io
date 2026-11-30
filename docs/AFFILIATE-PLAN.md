@@ -100,7 +100,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [ ] **Q3 [agent, blocked by P0.3]** *Parachute* post: "get the current edition" link near the top, Bookshop first with Amazon as fallback (pending D1).
 - [ ] **Q4 [agent, blocked by P0.3]** Bonhoeffer on stupidity: Bookshop link to *Letters and Papers from Prison*.
 - [ ] **Q5 [agent, blocked by P0.3]** *They Say / I Say*: confirm the current edition and add a Bookshop link beside the Amazon one.
-- [ ] **Q6 [agent]** Hats and EDC posts: run `check-amazon-links.py` on them, fix dead links, and add a short "What I'd buy today" box at the top using Josh's existing TL;DR picks. Don't change the picks.
 - [ ] **Q7 [agent, blocked by P0.3 and D1]** Reading lists (women's ordination, Christianity and politics 2024, Barth/Bonhoeffer): create matching Bookshop lists (Josh creates them in Bookshop; agent links them) and add one "Get the whole list on Bookshop" link per post.
 
 ### Phase 3: Evergreen pages people search for
@@ -155,6 +154,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I4 [agent]** Added `rel="sponsored"` to Amazon affiliate Markdown links. `npm run verify`, a dev preview, and a comparison of 550 sponsored links confirmed that URLs, text, and paid-link markers were preserved.
 - [x] **I5 [agent]** Compared tagged and automatic outbound events against Tinylytics documentation and the existing embed. Recorded the implementation decision as D6. `npm run verify` passed.
 - [x] **I6 [agent]** Added `check-external-links.py --affiliate-retailers` for Bookshop and Walmart links in built pages. The scoped audit verified five unique URLs across the site and a Bookshop test page. `npm run verify` passed.
+- [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
 
 ## References
 
