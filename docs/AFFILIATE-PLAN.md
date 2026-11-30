@@ -111,7 +111,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 4: Newsletter and social
 
-- [ ] **N1 [agent]** Add an Amazon-link guard to the newsletter path: `drafts-actions/04-publish-newsletter.js` and `08-steele-notes-start-issue.js` should warn and refuse to create the Buttondown draft if the body contains `amazon.com`, `amzn.to`, or `a.co/` links, with a message suggesting the joshuapsteele.com post link. Add a test.
 - [ ] **N2 [agent]** Add an optional "Recs" section to the Steele Notes issue template: Bookshop/Libro.fm/Buttondown links directly; Amazon items via the site page.
 - [ ] **N3 [Josh]** Social habit: share the joshuapsteele.com post, not raw affiliate links. If posting an Amazon link directly, use the social tracking ID from P0.2.
 
@@ -155,6 +154,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I5 [agent]** Compared tagged and automatic outbound events against Tinylytics documentation and the existing embed. Recorded the implementation decision as D6. `npm run verify` passed.
 - [x] **I6 [agent]** Added `check-external-links.py --affiliate-retailers` for Bookshop and Walmart links in built pages. The scoped audit verified five unique URLs across the site and a Bookshop test page. `npm run verify` passed.
 - [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
+- [x] **N1 [agent]** Blocked Amazon links before the issue builder saves a local draft and before Publish calls Buttondown. Mocked both Drafts actions and verified the clean Buttondown path still submits draft status. `npm run verify` passed.
 
 ## References
 

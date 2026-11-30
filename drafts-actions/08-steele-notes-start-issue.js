@@ -21,6 +21,11 @@ const FEEDS = {
 const DEFAULT_DAYS = 14;
 const EXCERPT_MAX  = 200;
 
+// Keep in sync with 04-publish-newsletter.js. Drafts installs these as standalone scripts.
+function containsAmazonLink(body) {
+    return /(?:^|[\s(<[="'\x60])(?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:(?:amazon\.com|amzn\.to)(?=$|[/:?#\s)\]>"',;!]|\.(?![a-z0-9-]))|a\.co\/)/i.test(body);
+}
+
 function fetchItems(url) {
     const http = HTTP.create();
     http.timeout = 30;
@@ -132,7 +137,7 @@ function buildIssue(feeds, since) {
 
 // ---------------------------------------------------------------------------
 // Drafts entry point (skipped when this file is loaded by a test harness).
-if (typeof Prompt !== "undefined") {
+function startIssue() {
     const defaultSince = new Date();
     defaultSince.setDate(defaultSince.getDate() - DEFAULT_DAYS);
     defaultSince.setHours(0, 0, 0, 0);
@@ -157,8 +162,15 @@ if (typeof Prompt !== "undefined") {
         };
         const errors = [feeds.blog.error, feeds.notes.error, feeds.links.error].filter(Boolean);
 
+        const body = buildIssue(feeds, since);
+        if (containsAmazonLink(body)) {
+            app.displayErrorMessage("The collected issue contains an Amazon link. Replace the source link with the related joshuapsteele.com post link before building the issue.");
+            context.fail();
+            return;
+        }
+
         const d = Draft.create();
-        d.content = buildIssue(feeds, since);
+        d.content = body;
         d.addTag("newsletter");
         d.addTag("drafting");
         d.update();
@@ -171,3 +183,5 @@ if (typeof Prompt !== "undefined") {
         }
     }
 }
+
+if (typeof Prompt !== "undefined") startIssue();

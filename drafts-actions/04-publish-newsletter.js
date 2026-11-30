@@ -68,9 +68,15 @@ function httpWithRetry(req, maxAttempts) {
 }
 // -------------------------------------
 
-const raw = draft.content.trim();
-if (!raw) { app.displayErrorMessage("Draft is empty."); context.cancel(); }
-else {
+// Keep in sync with 08-steele-notes-start-issue.js. Drafts installs these as standalone scripts.
+function containsAmazonLink(body) {
+    return /(?:^|[\s(<[="'\x60])(?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:(?:amazon\.com|amzn\.to)(?=$|[/:?#\s)\]>"',;!]|\.(?![a-z0-9-]))|a\.co\/)/i.test(body);
+}
+
+function publishNewsletter() {
+    const raw = draft.content.trim();
+    if (!raw) { app.displayErrorMessage("Draft is empty."); context.cancel(); return; }
+
     const parsed  = parseFrontmatter(raw);
     const fm      = parsed.frontmatter;
     const afterFM = parsed.body;
@@ -84,6 +90,12 @@ else {
         while (idx < lines.length && !lines[idx].trim()) idx++;
         subject = (lines[idx] || "").replace(/^#+\s*/, "").trim();
         body = lines.slice(idx + 1).join("\n").trim();
+    }
+
+    if (containsAmazonLink(body)) {
+        app.displayErrorMessage("This newsletter contains an Amazon link. Replace it with the related joshuapsteele.com post link before creating a Buttondown draft.");
+        context.fail();
+        return;
     }
 
     // Confirm subject with the user.
@@ -146,3 +158,5 @@ else {
         }
     }
 }
+
+publishNewsletter();
