@@ -1,5 +1,4 @@
 {{- $destination := .Destination -}}
 {{- $program := partial "affiliate_program.html" $destination -}}
-{{- $amazon := partial "amazon_is_affiliate_link.html" $destination -}}
-<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $program }} rel="sponsored noopener"{{ else if $amazon }} rel="sponsored"{{ end }}>{{ .Text | safeHTML }}</a>
-{{- if or $program $amazon -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
+<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with $program }} rel="sponsored{{ if ne . "amazon" }} noopener{{ end }}" data-tinylytics-event="affiliate.{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- if $program -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}

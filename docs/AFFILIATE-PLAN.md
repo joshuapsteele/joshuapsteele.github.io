@@ -125,7 +125,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - **D3** Do you use Logos now? (Decides whether to apply.)
 - **D4** Which table saw blade, fence, and accessories do you actually use?
 - **D5** Gift guides: OK to move to evergreen URLs with aliases (E1)?
-- **D6** Affiliate click measurement: enable tagged click events in the existing Tinylytics embed? See I5 findings.
 
 ## Tinylytics click measurement (I5)
 
@@ -144,6 +143,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - 2026-11-30 (I1): Catalog entries use optional retailer fields. `used: true` requires documented firsthand use of the item or edition. `verified` records the identifier check date. Q2 accessories await D4, and Q7 uses whole-list links when the Bookshop lists exist.
 - 2026-11-30 (I2): Use `{{< product "catalog-slug" >}}` beside the item name for books and gear. ASINs use the site's Amazon tag. Bookshop ISBNs and the current Walmart and other retailer URLs render as direct links. Amazon affiliate URLs share the existing paid-link marker and use `rel="sponsored noopener"`. I3 handles the other affiliate programs as they are added. D1 still governs book links on published pages.
 - 2026-11-30 (I3): Hugo and the build check share [disclosure text and recognized URL patterns](../data/affiliate/programs.json) for Bookshop, Walmart, Libro.fm, and Buttondown. For referral URLs the site cannot classify, such as an opaque Awin link or a Buttondown referral, use an HTML link with `data-affiliate-program="libro"` or `data-affiliate-program="buttondown"` and `rel="sponsored noopener"`.
+- 2026-11-30 (D6/I7): Josh approved affiliate-only Tinylytics Events. The existing embed uses `events` for explicitly tagged links. Reports use one `affiliate.<program>` event per program, with no event value. Add the matching `data-tinylytics-event` attribute when writing a paid link in raw HTML. After deployment, confirm that a paid click appears under Events for the source page. [Tinylytics event documentation](https://tinylytics.app/docs/analytics/events)
 
 ## Completed
 
@@ -153,6 +153,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I4 [agent]** Added `rel="sponsored"` to Amazon affiliate Markdown links. `npm run verify`, a dev preview, and a comparison of 550 sponsored links confirmed that URLs, text, and paid-link markers were preserved.
 - [x] **I5 [agent]** Compared tagged and automatic outbound events against Tinylytics documentation and the existing embed. Recorded the implementation decision as D6. `npm run verify` passed.
 - [x] **I6 [agent]** Added `check-external-links.py --affiliate-retailers` for Bookshop and Walmart links in built pages. The scoped audit verified five unique URLs across the site and a Bookshop test page. `npm run verify` passed.
+- [x] **I7 [agent]** Added affiliate-only Tinylytics event tags and build validation. `npm run verify`, a dev preview, and a rendered fixture covering five programs and direct retailer links passed.
 - [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
 - [x] **N1 [agent]** Blocked Amazon links before the issue builder saves a local draft and before Publish calls Buttondown. Mocked both Drafts actions and verified the clean Buttondown path still submits draft status. `npm run verify` passed.
 - [x] **N2 [agent]** Added the optional Recs section with direct-link, disclosure, and site-link instructions. The mocked issue builder and `npm run verify` passed.

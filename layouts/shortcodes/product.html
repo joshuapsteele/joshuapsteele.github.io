@@ -16,7 +16,7 @@
     {{- if findRE `^[A-Z0-9]{10}$` $url -}}
       {{- $url = printf "https://www.amazon.com/dp/%s?tag=joshuapsteele-20" $url -}}
     {{- end -}}
-    {{- $links = $links | append (dict "label" "Amazon" "url" $url "paid" (partial "amazon_is_affiliate_link.html" $url)) -}}
+    {{- $links = $links | append (dict "label" "Amazon" "url" $url) -}}
   {{- end -}}
   {{- with $product.walmart -}}
     {{- $links = $links | append (dict "label" "Walmart" "url" .) -}}
@@ -31,8 +31,8 @@
   {{- end -}}
   {{- range $index, $link := $links -}}
     {{- if $index }} · {{ end -}}
-    {{- $paid := or $link.paid (partial "affiliate_program.html" $link.url) -}}
-    <a href="{{ $link.url }}" rel="{{ if $paid }}sponsored {{ end }}noopener">{{ $link.label }}</a>
-    {{- if $paid -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
+    {{- $program := partial "affiliate_program.html" $link.url -}}
+    <a href="{{ $link.url }}" rel="{{ if $program }}sponsored {{ end }}noopener"{{ with $program }} data-tinylytics-event="affiliate.{{ . }}"{{ end }}>{{ $link.label }}</a>
+    {{- if $program -}}{{ partial "amazon_paid_link.html" . }}{{- end -}}
   {{- end -}}
 {{- end -}}

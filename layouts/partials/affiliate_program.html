@@ -1,8 +1,12 @@
 {{- $program := "" -}}
-{{- range $id, $details := hugo.Data.affiliate.programs -}}
-  {{- with $details.pattern -}}
-    {{- if findRE . $ -}}
-      {{- $program = $id -}}
+{{- if partial "amazon_is_affiliate_link.html" . -}}
+  {{- $program = "amazon" -}}
+{{- else -}}
+  {{- range $id, $details := hugo.Data.affiliate.programs -}}
+    {{- with $details.pattern -}}
+      {{- if findRE . $ -}}
+        {{- $program = $id -}}
+      {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

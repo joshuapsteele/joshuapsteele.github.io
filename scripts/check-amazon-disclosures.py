@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify affiliate disclosures in the built Hugo site."""
+"""Verify affiliate disclosures and click event tags in the built Hugo site."""
 
 from __future__ import annotations
 
@@ -49,7 +49,12 @@ def is_affiliate_link(anchor_html: str) -> bool:
 
 
 def is_amazon_affiliate_url(url: str) -> bool:
-    parsed = urlsplit(url)
+    if not url.lower().startswith(("https://", "http://")):
+        return False
+    try:
+        parsed = urlsplit(url)
+    except ValueError:
+        return False
     hostname = (parsed.hostname or "").lower()
 
     if hostname in {"amzn.to", "a.co"}:
@@ -83,7 +88,7 @@ class ProgramDisclosureParser(HTMLParser):
             self.disclosure = None
 
 
-def check_other_programs(html: str) -> list[str]:
+def check_program_links(html: str) -> list[str]:
     parser = ProgramDisclosureParser()
     parser.feed(html)
     parser.close()
@@ -92,20 +97,31 @@ def check_other_programs(html: str) -> list[str]:
     for link in parser.links:
         url = link["href"]
         declared = link.get("data-affiliate-program")
-        detected = next(
+        detected = "amazon" if is_amazon_affiliate_url(url) else next(
             (name for name, pattern in PROGRAM_PATTERNS.items() if pattern.search(url)),
             None,
         )
         sponsored = "sponsored" in (link.get("rel") or "").lower().split()
         if declared and declared not in PROGRAMS:
             failures.append(f"unknown affiliate program {declared!r} on {url}")
+            continue
         elif declared and detected and declared != detected:
             failures.append(f"affiliate program {declared!r} conflicts with {detected!r} on {url}")
-        elif program := detected or declared:
+            continue
+
+        program = detected or declared
+        event = link.get("data-tinylytics-event") or ""
+        if program:
+            if event != f"affiliate.{program}":
+                failures.append(f"{program} affiliate link requires the affiliate.{program} click event on {url}")
+        elif event.startswith("affiliate."):
+            failures.append(f"affiliate click event on a link without a recognized affiliate program: {url}")
+
+        if program and program != "amazon":
             linked_programs.add(program)
             if not sponsored:
                 failures.append(f"{program} affiliate link is missing rel=sponsored on {url}")
-        elif sponsored and not is_amazon_affiliate_url(url):
+        elif sponsored and not program:
             failures.append(f"sponsored link has no recognized affiliate program on {url}")
 
     for program in sorted(linked_programs):
@@ -128,7 +144,7 @@ def main() -> int:
     for path in sorted(PUBLIC_DIR.rglob("*.html")):
         html = path.read_text(encoding="utf-8")
         relative_path = path.relative_to(PUBLIC_DIR)
-        failures.extend(f"{relative_path}: {failure}" for failure in check_other_programs(html))
+        failures.extend(f"{relative_path}: {failure}" for failure in check_program_links(html))
         links = [
             match
             for match in AMAZON_LINK_RE.finditer(html)
@@ -152,7 +168,7 @@ def main() -> int:
 
     if failures:
         print(
-            f"FAIL: {len(failures)} disclosure issue(s) across "
+            f"FAIL: {len(failures)} affiliate link issue(s) across "
             f"{pages_with_links} page(s) and {amazon_links} Amazon affiliate link(s):"
         )
         for failure in failures:
@@ -161,7 +177,7 @@ def main() -> int:
 
     print(
         f"PASS: {pages_with_links} page(s) with {amazon_links} Amazon affiliate link(s) "
-        "have page-level and adjacent disclosures. Other affiliate disclosures passed."
+        "have page-level and adjacent disclosures. Program disclosures and click event tags passed."
     )
     return 0
 
