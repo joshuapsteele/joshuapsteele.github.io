@@ -74,7 +74,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 | Bookshop.org | Sign-up in progress, verification pending | Direct (payouts via Stripe) | 10%; 48-hr cookie, last click | Yes | P0.3 |
 | Buttondown referral | Not set up | Direct | 25% lifetime on referred paid accounts | Yes | P0.4 |
 | Walmart | Impact sign-up in progress, verification pending | Impact | ~1–4% (rates not published by Walmart); ~3-day cookie | Check terms | P0.5 |
-| Harbor Freight | Unknown | ? | ? | ? | R1 |
+| Harbor Freight | No active sales program verified | FlexOffers listing inactive | Historical listing: 3.2%, 7 days | Unverified | Keep retailer links direct (R1) |
 | Libro.fm | Later | Awin | 10% purchases, 30% first monthly membership; 30-day cookie | Yes | After traffic case is ready |
 | Logos | Later | Impact | 10% subscriptions + renewals up to 3 years | Check terms | Only if Josh uses Logos (D3) |
 | COROS / TrackBetter | Later | FlexOffers / direct | 7.2% / 10% | Check terms | After Dad of Steele posts are publishing |
@@ -118,10 +118,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [ ] **M1 [Josh + agent]** Monthly check (first week of the month): Josh records earnings per program/tracking ID in the vault. An agent can pull Tinylytics top pages and referrers and update the traffic snapshot above.
 - [ ] **M2 [Josh]** 2027-03-01: decide keep, expand, or pare back. Record the decision in the log.
 
-### Research
-
-- [ ] **R1 [agent]** Find out whether Harbor Freight has an affiliate program, on which network, and its terms. Report here; don't apply.
-
 ## Open decisions (Josh)
 
 - **D1** Books: Bookshop-first with Amazon as fallback, Bookshop only, or both side by side?
@@ -136,6 +132,11 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - The site's existing Tinylytics embed already supports Events by adding `events` to its query string. The Events dashboard requires an active plan or trial. No extra script is needed. [Tinylytics widget parameters](https://tinylytics.app/docs/widgets), [Event tracking](https://tinylytics.app/docs/analytics/events)
 - Tag paid anchors with `data-tinylytics-event="affiliate.amazon"` (one name per program) and use Tinylytics path segments for page-level reporting. Start without event values. The automatic outbound mode groups clicks by destination host, so it mixes direct and affiliate links to the same store and splits Amazon across its short-link domains.
 - Use beacon delivery if the test shows clicks getting dropped during navigation. Treat clicks as an estimate because middle-clicks and some browsers bypass collection. Use program reports for orders and earnings. [Tinylytics click delivery and reporting](https://tinylytics.app/docs/analytics/events#clicks-that-leave-the-page)
+
+## Harbor Freight affiliate research (R1)
+
+- FlexOffers lists historical terms of 3.2% on sales and a seven-day cookie, and says the program is currently unavailable. No active sales affiliate offer or current commission terms could be verified from public merchant or network sources. [FlexOffers program listing](https://www.flexoffers.com/affiliate-programs/harbor-freight-tools-affiliate-program/)
+- Harbor Freight's official partnership page points to its Creator and Influencer Program. The public program describes product access, occasional review samples, and potential exposure. Keep direct Harbor Freight links in the toolkit comparisons until an active commission program is verified. [Harbor Freight partnership page](https://www.harborfreight.com/customer-support/marketing/partenering), [Creator and Influencer Program](https://creators.harborfreight.com/)
 
 ## Decisions log
 
@@ -155,6 +156,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **Q6 [agent]** Added “What I'd buy today” boxes to the hat and EDC posts using their existing picks. The Amazon checker found no confirmed dead URLs among 12 checked. Six were inconclusive due to Amazon challenges. `npm run verify` and both dev previews passed.
 - [x] **N1 [agent]** Blocked Amazon links before the issue builder saves a local draft and before Publish calls Buttondown. Mocked both Drafts actions and verified the clean Buttondown path still submits draft status. `npm run verify` passed.
 - [x] **N2 [agent]** Added the optional Recs section with direct-link, disclosure, and site-link instructions. The mocked issue builder and `npm run verify` passed.
+- [x] **R1 [agent]** Checked Harbor Freight and public affiliate-network listings, documented the inactive FlexOffers listing and Creator Program, and ran `npm run verify`.
 
 ## References
 
