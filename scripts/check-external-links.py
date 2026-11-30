@@ -23,6 +23,7 @@ import random
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
+from html.parser import HTMLParser
 from pathlib import Path
 from threading import Lock
 from urllib.error import HTTPError, URLError
@@ -50,6 +51,7 @@ BROWSER_HEADERS = {
 MIN_DOMAIN_INTERVAL = 1.5   # seconds between requests to the same host
 DEFAULT_TIMEOUT = 15
 DEFAULT_RETRIES = 2
+RETAILER_DOMAINS = ('bookshop.org', 'walmart.com', 'walmrt.us')
 
 # Per-domain locks/timestamps for polite throttling across worker threads.
 _locks_guard = Lock()
@@ -101,6 +103,39 @@ def extract_external_links(content_dir):
             for url in html_links:
                 external_links[rel_path].append(('html', '', url))
     return external_links
+
+
+class RetailerLinkParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = set()
+
+    def handle_starttag(self, tag, attrs):
+        if tag != 'a':
+            return
+        attributes = dict(attrs)
+        url = attributes.get('href')
+        if not url:
+            return
+        parsed = urlparse(url)
+        host = parsed.hostname or ''
+        known_host = any(host == domain or host.endswith('.' + domain) for domain in RETAILER_DOMAINS)
+        declared_retailer = attributes.get('data-affiliate-program') in ('bookshop', 'walmart')
+        if parsed.scheme in ('http', 'https') and (known_host or declared_retailer):
+            self.urls.add(parsed._replace(fragment='').geturl())
+
+
+def extract_retailer_links(public_dir):
+    links = {}
+    for page in sorted(public_dir.rglob('*.html')):
+        parser = RetailerLinkParser()
+        parser.feed(page.read_text(encoding='utf-8'))
+        parser.close()
+        if parser.urls:
+            links[str(page.relative_to(public_dir))] = [
+                ('html', '', url) for url in sorted(parser.urls)
+            ]
+    return links
 
 
 def _open(url, method, timeout):
@@ -213,7 +248,7 @@ def _write_section(f, title, items, blurb):
     f.write('\n')
 
 
-def write_outputs(meta, buckets, skipped_urls):
+def write_outputs(meta, buckets, skipped_urls, retailer_only=False):
     """Write the markdown report and JSON data from classified buckets."""
     REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -221,12 +256,16 @@ def write_outputs(meta, buckets, skipped_urls):
         f.write('# External Links Audit Report\n')
         f.write('## joshuapsteele.com Hugo Site\n\n')
         f.write(f'**Audit Date:** {meta["date"]}\n\n')
-        f.write('Amazon and self (joshuapsteele.com) links are checked by '
-                '`check-amazon-links.py` and `convert-internal-links.py`.\n\n')
+        if retailer_only:
+            f.write('Scope: Bookshop.org and Walmart links in rendered HTML.\n\n')
+        else:
+            f.write('Amazon and self (joshuapsteele.com) links are checked by '
+                    '`check-amazon-links.py` and `convert-internal-links.py`.\n\n')
         f.write('---\n\n## Summary\n\n')
         f.write(f'- Total external links: {meta["total_links"]}\n')
         f.write(f'- Unique URLs checked: {meta["unique_urls_checked"]}\n')
-        f.write(f'- Skipped (Amazon/self): {meta["skipped_count"]}\n')
+        if not retailer_only:
+            f.write(f'- Skipped (Amazon/self): {meta["skipped_count"]}\n')
         f.write(f'- Working: {len(buckets["working"])}\n')
         f.write(f'- **Dead (action needed): {len(buckets["dead"])}**\n')
         f.write(f'- Blocked / manual-verify: {len(buckets["blocked"])}\n\n')
@@ -281,14 +320,22 @@ def reclassify_existing():
 
 
 def main():
-    global REPORT_PATH
+    global REPORT_PATH, DATA_PATH
     import argparse
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--reclassify', action='store_true',
-                    help='re-bucket the saved results with current rules; no network')
-    ap.add_argument("--report", type=Path, default=REPORT_PATH)
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument('--reclassify', action='store_true',
+                      help='re-bucket the saved results with current rules; no network')
+    mode.add_argument('--affiliate-retailers', type=Path, nargs='?', const=Path('public'),
+                      metavar='BUILD_DIR', help='check Bookshop and Walmart links in built HTML')
+    ap.add_argument("--report", type=Path)
     args = ap.parse_args()
-    REPORT_PATH = args.report
+    if args.affiliate_retailers:
+        if not (args.affiliate_retailers / 'index.html').is_file():
+            ap.error('Built HTML not found. Run npm run build or supply BUILD_DIR.')
+        REPORT_PATH = Path(f'docs/AUDIT-affiliate-retailers-{date.today().isoformat()}.md')
+        DATA_PATH = DATA_PATH.with_name('audit-affiliate-retailers.json')
+    REPORT_PATH = args.report or REPORT_PATH
     if REPORT_PATH.exists():
         ap.error("Report already exists; choose a new --report path.")
 
@@ -300,8 +347,12 @@ def main():
     print("EXTERNAL LINKS CHECKER")
     print("=" * 70)
 
-    print("\nExtracting external links from content...")
-    external_links = extract_external_links('content/')
+    if args.affiliate_retailers:
+        print("\nExtracting Bookshop and Walmart links from rendered HTML...")
+        external_links = extract_retailer_links(args.affiliate_retailers)
+    else:
+        print("\nExtracting external links from content...")
+        external_links = extract_external_links('content/')
     total_links = sum(len(v) for v in external_links.values())
 
     all_urls = set()
@@ -309,7 +360,9 @@ def main():
         for _t, _text, url in links:
             all_urls.add(url)
 
-    skipped = {u for u in all_urls if any(s in u for s in EXCLUDE_SUBSTRINGS)}
+    skipped = set() if args.affiliate_retailers else {
+        url for url in all_urls if any(part in url for part in EXCLUDE_SUBSTRINGS)
+    }
     to_check = sorted(all_urls - skipped)
     print(f"Found {total_links} external links across {len(external_links)} files")
     print(f"Unique URLs: {len(all_urls)} | checking: {len(to_check)} | "
@@ -335,7 +388,7 @@ def main():
         'unique_urls_checked': len(to_check),
         'skipped_count': len(skipped),
     }
-    write_outputs(meta, buckets, skipped)
+    write_outputs(meta, buckets, skipped, retailer_only=bool(args.affiliate_retailers))
 
     print("\n" + "=" * 70)
     print(f"Working: {len(buckets['working'])} | DEAD: {len(buckets['dead'])} | "

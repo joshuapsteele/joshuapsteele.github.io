@@ -92,7 +92,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 1: Infrastructure [agent]
 
-- [ ] **I6** Extend link-health checking to Bookshop and Walmart URLs (reuse the throttling/blocked-vs-dead logic in `check-external-links.py`).
 
 ### Phase 2: Pages that already get traffic and buying intent
 
@@ -155,6 +154,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I3 [agent]** Added program disclosures and regression tests. `npm run verify`, post and note previews, and a byte-for-byte comparison of 109 existing Amazon disclosure blocks passed.
 - [x] **I4 [agent]** Added `rel="sponsored"` to Amazon affiliate Markdown links. `npm run verify`, a dev preview, and a comparison of 550 sponsored links confirmed that URLs, text, and paid-link markers were preserved.
 - [x] **I5 [agent]** Compared tagged and automatic outbound events against Tinylytics documentation and the existing embed. Recorded the implementation decision as D6. `npm run verify` passed.
+- [x] **I6 [agent]** Added `check-external-links.py --affiliate-retailers` for Bookshop and Walmart links in built pages. The scoped audit verified five unique URLs across the site and a Bookshop test page. `npm run verify` passed.
 
 ## References
 
