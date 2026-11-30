@@ -92,7 +92,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 1: Infrastructure [agent]
 
-- [ ] **I5** Investigate Tinylytics Events for outbound affiliate click tracking. Write findings here before implementing. No new third-party scripts without Josh's approval.
 - [ ] **I6** Extend link-health checking to Bookshop and Walmart URLs (reuse the throttling/blocked-vs-dead logic in `check-external-links.py`).
 
 ### Phase 2: Pages that already get traffic and buying intent
@@ -134,6 +133,13 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - **D3** Do you use Logos now? (Decides whether to apply.)
 - **D4** Which table saw blade, fence, and accessories do you actually use?
 - **D5** Gift guides: OK to move to evergreen URLs with aliases (E1)?
+- **D6** Affiliate click measurement: enable tagged click events in the existing Tinylytics embed? See I5 findings.
+
+## Tinylytics click measurement (I5)
+
+- The site's existing Tinylytics embed already supports Events by adding `events` to its query string. The Events dashboard requires an active plan or trial. No extra script is needed. [Tinylytics widget parameters](https://tinylytics.app/docs/widgets), [Event tracking](https://tinylytics.app/docs/analytics/events)
+- Tag paid anchors with `data-tinylytics-event="affiliate.amazon"` (one name per program) and use Tinylytics path segments for page-level reporting. Start without event values. The automatic outbound mode groups clicks by destination host, so it mixes direct and affiliate links to the same store and splits Amazon across its short-link domains.
+- Use beacon delivery if the test shows clicks getting dropped during navigation. Treat clicks as an estimate because middle-clicks and some browsers bypass collection. Use program reports for orders and earnings. [Tinylytics click delivery and reporting](https://tinylytics.app/docs/analytics/events#clicks-that-leave-the-page)
 
 ## Decisions log
 
@@ -148,6 +154,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - [x] **I2 [agent]** Added the [product shortcode](../layouts/shortcodes/product.html). `npm run verify` passed, a dev preview confirmed labels and disclosures, and an unknown slug failed the build with its source position.
 - [x] **I3 [agent]** Added program disclosures and regression tests. `npm run verify`, post and note previews, and a byte-for-byte comparison of 109 existing Amazon disclosure blocks passed.
 - [x] **I4 [agent]** Added `rel="sponsored"` to Amazon affiliate Markdown links. `npm run verify`, a dev preview, and a comparison of 550 sponsored links confirmed that URLs, text, and paid-link markers were preserved.
+- [x] **I5 [agent]** Compared tagged and automatic outbound events against Tinylytics documentation and the existing embed. Recorded the implementation decision as D6. `npm run verify` passed.
 
 ## References
 
