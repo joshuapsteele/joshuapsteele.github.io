@@ -274,6 +274,7 @@ The site uses a taxonomy consolidation system to maintain consistent categories 
 - `docs/AUDIT-*.md` - Various audit reports (structure, frontmatter, internal links, external links, taxonomy, action plan)
 - `docs/AUDIT-2026-10-12.md` - Current audit baseline (historical master report archived)
 - `docs/CLEANUP-CHECKLIST.md` - Checklist for site maintenance
+- `docs/AFFILIATE-PLAN.md` - Living affiliate marketing plan and task tracker (read its "How to use this file" section before affiliate work)
 - `docs/archive/AUDIENCE_GROWTH_STRATEGY.md` - Archived strategy document
 
 ## Common Workflows

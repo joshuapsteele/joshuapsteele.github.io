@@ -1,0 +1,158 @@
+# Affiliate marketing plan
+
+**Created:** 2026-11-30 · **Updated:** 2026-11-30 · **Owner:** Josh · **Review by:** 2027-03-01
+
+A living plan for earning modest, honest affiliate income from joshuapsteele.com, Steele Notes, and social posts. Claude and Codex both work from this file. It is a tracker, not a changelog: `git log` is the history of record.
+
+> This repository is public, so this file is public. Keep earnings, account IDs other than public link tags, payout details, and anything about income in the private Obsidian vault, not here.
+
+## How to use this file (agents read first)
+
+1. Read `CLAUDE.md` for repo conventions, then this whole file.
+2. Pick the highest unchecked task tagged **[agent]** whose blockers are cleared. Tasks tagged **[Josh]** need accounts, sign-ups, terms, money, or his judgment. Never do those, and never sign up for a program, accept terms, or enter credentials.
+3. Do one task per commit or PR. Put the task ID in the commit subject, e.g. `affiliate: I2 add product shortcode`.
+4. In the same commit, check the task off, move it to **Completed** with a one-line verification note (what you ran, what passed), and add any new decision to the **Decisions log**.
+5. Only mark a task done after verifying it: `npm run verify` passes, and for template or content changes, a visual check in `npm run dev`.
+6. Never publish, push, or send without Josh's explicit go-ahead for that change. Newsletter work always lands in Buttondown as a draft.
+7. If a task turns out to need a decision, add it to **Open decisions** and stop rather than guessing.
+
+## Goal and how we'll judge it
+
+- **Goal:** turn existing reader intent into income without costing reader trust. Affiliate income should come from writing Josh would do anyway (reading lists, tools/DIY, running gear), not reshape what he writes.
+- **Measures:** monthly earnings by program and by channel (site, social, newsletter, LinkLog); clicks per affiliate page. Recorded privately in the vault.
+- **Decision point (2027-03-01):** compare three months of earnings against time spent. Keep, expand, or pare back. Josh earlier judged technical writing (OpenFGA/authorization) a more efficient side-income path, so this plan should stay low-effort unless the numbers say otherwise.
+
+## Guardrails
+
+These hold for every task.
+
+- **No Amazon links in email.** Amazon's Operating Agreement does not allow Special Links in emails, offline promotions, PDFs, or email attachments. Steele Notes links to the post on joshuapsteele.com, and the post links to Amazon. Bookshop.org, Libro.fm, and Buttondown links are fine in email.
+- **No RSS-to-email automation** of full-text posts while posts contain Amazon links (`showFullTextInRSS: true` in `hugo.yaml`).
+- **Recommend only what Josh has used or read.** If something is listed but untried (e.g., hats he's testing), say so in the text.
+- **No affiliate links on pastoral or prayer pages:** `prayers-for-the-sick`, `12-prayers-for-tough-days`, `prayer-of-st-thomas-aquinas-before-study`, sermons, wedding vows, death/grief pages, and similar.
+- **Argument pieces** (theology, ethics, politics) default to plain, untagged links. Reading-list posts and book recommendations are fine. See Open decision D2 for existing links.
+- **Disclose every program** on every page that uses it, and keep the build check covering it (see I3). Mark affiliate links `rel="sponsored"`.
+- **Per-channel tracking IDs** for Amazon so channels can be compared. Every site or social account that carries Amazon links must be listed in the Associates account.
+
+## Current state (snapshot 2026-11-30)
+
+### Affiliate setup
+
+- Amazon Associates only, tag `joshuapsteele-20`. About 111 content files contain Amazon links. The heaviest are `pages/recommended-tools-and-resources.md` (58), the women's ordination reading list (46), the Christianity and politics 2024 reading list (25), `/carry`, and the wish lists.
+- Compliance tooling already exists: `layouts/partials/amazon_disclosure.html` (Associate statement), `layouts/_default/_markup/render-link.html` (inline `(paid link)` marker), `scripts/check-amazon-disclosures.py` (runs in `npm run build`), `scripts/check-amazon-links.py` (link health), and the `/amazon-purchases` pipeline in `scripts/amazon/`.
+- No other programs are joined yet.
+
+### Traffic (Tinylytics, Oct 31 to Nov 30, 2026)
+
+5,503 views / 5,025 unique (+70.7% / +79.1% vs. prior 30 days). Lifetime: 124,496 views.
+
+| Page | Views/Unique | Affiliate links today | Buying intent |
+|---|---|---|---|
+| `/romans-13/` | 456/398 | Amazon (4) | Low |
+| `/hyper-tough-hyper-stack-meme-tool-for-half-price/` | 335/330 | **None** (plain Walmart + Harbor Freight links) | **High** |
+| `/14-characteristics-of-fascism/` | 211/191 | Amazon (3) | Low |
+| `/bonhoeffer-on-stupidity/` | 193/156 | None | Medium (book) |
+| `/what-color-is-my-parachute-the-flower-petal-exercise/` | 185/166 | Amazon (2) | High (book) |
+| `/prayers-for-the-sick/` | 170/153 | None (keep it that way) | n/a |
+| `/vintage-craftsman-table-saw/` | 106/87 | **None** | High |
+| `/they-say-i-say-writing-templates/` | 74/44 | Amazon (1) | High (book; students) |
+| `/finding-a-hat-for-my-big-bald-head/` | 69/64 | Amazon (6) | High |
+| `/help-im-addicted-to-mini-toolkits-the-edc-tool-struggle-is-real/` | 54/46 | Amazon (8) | High |
+| `/logos-bible-software-needs-an-mcp-server/` | 51/47 | None | Medium (Logos) |
+
+Referrers: Direct 3,390; Google 1,341; Kagi 314 (Tinylytics flags as possible spam); DuckDuckGo 85; Bing 75; Facebook ~65; Micro.blog 34; Google Classroom 34; Threads 19. Tracked sources: Evergreen Recycler 79, chatgpt.com 77.
+
+**Takeaway:** search, not social, drives readers. The money is in improving pages people already find through search and that carry buying intent, not in posting more links on social.
+
+## Programs
+
+Rates checked 2026-11-30. Recheck before relying on them.
+
+| Program | Status | Network | Terms (approx.) | OK in email? | Next step |
+|---|---|---|---|---|---|
+| Amazon Associates | Live | Direct | Books 4.5%, most other categories 4%; 24-hr cookie | **No** | P0.1, P0.2 |
+| Bookshop.org | Not joined | Direct (payouts via Stripe) | 10%; 48-hr cookie, last click | Yes | P0.3 |
+| Buttondown referral | Not set up | Direct | 25% lifetime on referred paid accounts | Yes | P0.4 |
+| Walmart | Not applied | Impact | ~1–4% (rates not published by Walmart); ~3-day cookie | Check terms | P0.5 |
+| Harbor Freight | Unknown | ? | ? | ? | R1 |
+| Libro.fm | Later | Awin | 10% purchases, 30% first monthly membership; 30-day cookie | Yes | After traffic case is ready |
+| Logos | Later | Impact | 10% subscriptions + renewals up to 3 years | Check terms | Only if Josh uses Logos (D3) |
+| COROS / TrackBetter | Later | FlexOffers / direct | 7.2% / 10% | Check terms | After Dad of Steele posts are publishing |
+
+## Tasks
+
+### Phase 0: Accounts and baseline
+
+- [ ] **P0.1 [Josh]** Record the Amazon Associates baseline (last 90 days: clicks, orders, earnings, by tracking ID) in the vault.
+- [ ] **P0.2 [Josh]** Create per-channel Amazon tracking IDs: site (`joshuapsteele-20`), social/Micro.blog, LinkLog. Record the tag names (they are public) in this file under Programs.
+- [ ] **P0.3 [Josh]** Join Bookshop.org (bookshop.org → "Become an Affiliate"), fill in the storefront profile, set up Stripe payouts. Add the public affiliate/storefront slug here.
+- [ ] **P0.4 [Josh]** Turn on the Buttondown referral program, set the PayPal/Venmo payout, and add the public referral link here.
+- [ ] **P0.5 [Josh]** Create an Impact account and apply to Walmart. Time-sensitive: the Hyper Tough post is the #2 page during holiday tool-buying season.
+- [ ] **P0.6 [Josh]** Confirm every site and social account carrying Amazon links is listed in the Associates account (joshuapsteele.com, social.joshuapsteele.com, links.joshuapsteele.com, Mastodon, Threads, Facebook).
+
+### Phase 1: Infrastructure [agent]
+
+- [ ] **I1** Create `data/affiliate/products.yaml`: one entry per recommended item, keyed by slug, with `title`, `kind` (book | product | service), `amazon` (URL or ASIN), `bookshop` (URL or ISBN-13), `walmart`, `other`, `used: true|false`, `verified: YYYY-MM-DD`. Seed it with the items in the Phase 2 posts only. Do not bulk-migrate all 111 files.
+- [ ] **I2** Add a `product` shortcode (and `book` if it reads better) that renders links from I1 with program labels (e.g., "Bookshop · Amazon"), `rel="sponsored noopener"`, and the same `(paid link)` marker that `render-link.html` produces for Amazon. Unknown slugs must fail the build, not render empty.
+- [ ] **I3** Generalize disclosure: extend `amazon_disclosure.html` (or add `affiliate_disclosure.html`) so a page using Bookshop, Walmart, Libro.fm, etc. gets the right statement, and the Amazon Associate statement is unchanged. Extend `scripts/check-amazon-disclosures.py` (or add `check-affiliate-disclosures.py` wired into `npm run build`) to fail when any program's links lack disclosure. Add a regression test. Acceptance: `npm run verify` passes, existing Amazon pages render byte-identical disclosure text.
+- [ ] **I4** Add `rel="sponsored"` to Amazon links in `render-link.html` without changing link text or the `(paid link)` marker.
+- [ ] **I5** Investigate Tinylytics Events for outbound affiliate click tracking. Write findings here before implementing. No new third-party scripts without Josh's approval.
+- [ ] **I6** Extend link-health checking to Bookshop and Walmart URLs (reuse the throttling/blocked-vs-dead logic in `check-external-links.py`).
+
+### Phase 2: Pages that already get traffic and buying intent
+
+- [ ] **Q1 [agent, blocked by P0.5]** Hyper Tough post: Walmart affiliate links, disclosure, and a short "where to buy" line near the top. Keep the Harbor Freight comparison honest (and see R1).
+- [ ] **Q2 [agent, blocked by D4]** Table saw post: add links to the blade, fence, and accessories Josh actually uses.
+- [ ] **Q3 [agent, blocked by P0.3]** *Parachute* post: "get the current edition" link near the top, Bookshop first with Amazon as fallback (pending D1).
+- [ ] **Q4 [agent, blocked by P0.3]** Bonhoeffer on stupidity: Bookshop link to *Letters and Papers from Prison*.
+- [ ] **Q5 [agent, blocked by P0.3]** *They Say / I Say*: confirm the current edition and add a Bookshop link beside the Amazon one.
+- [ ] **Q6 [agent]** Hats and EDC posts: run `check-amazon-links.py` on them, fix dead links, and add a short "What I'd buy today" box at the top using Josh's existing TL;DR picks. Don't change the picks.
+- [ ] **Q7 [agent, blocked by P0.3 and D1]** Reading lists (women's ordination, Christianity and politics 2024, Barth/Bonhoeffer): create matching Bookshop lists (Josh creates them in Bookshop; agent links them) and add one "Get the whole list on Bookshop" link per post.
+
+### Phase 3: Evergreen pages people search for
+
+- [ ] **E1 [Josh decides, agent implements]** Consolidate dated gift guides (`fathers-day-gift-ideas-2026`, `birthday-wishlist-2025`) into evergreen URLs (e.g., `/gifts/fathers-day/`) that get updated each year. Preserve old URLs with aliases.
+- [ ] **E2 [agent, blocked by P0.4]** Add the Buttondown referral link to `/colophon`, `/uses`, and `/subscriptions`, with disclosure.
+- [ ] **E3 [agent, blocked by P0.3]** Link the Bookshop storefront from `/resources` and `/canon`.
+- [ ] **E4 [later]** Dad of Steele gear page once that series is publishing (only gear Josh uses).
+
+### Phase 4: Newsletter and social
+
+- [ ] **N1 [agent]** Add an Amazon-link guard to the newsletter path: `drafts-actions/04-publish-newsletter.js` and `08-steele-notes-start-issue.js` should warn and refuse to create the Buttondown draft if the body contains `amazon.com`, `amzn.to`, or `a.co/` links, with a message suggesting the joshuapsteele.com post link. Add a test.
+- [ ] **N2 [agent]** Add an optional "Recs" section to the Steele Notes issue template: Bookshop/Libro.fm/Buttondown links directly; Amazon items via the site page.
+- [ ] **N3 [Josh]** Social habit: share the joshuapsteele.com post, not raw affiliate links. If posting an Amazon link directly, use the social tracking ID from P0.2.
+
+### Phase 5: Measure and decide
+
+- [ ] **M1 [Josh + agent]** Monthly check (first week of the month): Josh records earnings per program/tracking ID in the vault. An agent can pull Tinylytics top pages and referrers and update the traffic snapshot above.
+- [ ] **M2 [Josh]** 2027-03-01: decide keep, expand, or pare back. Record the decision in the log.
+
+### Research
+
+- [ ] **R1 [agent]** Find out whether Harbor Freight has an affiliate program, on which network, and its terms. Report here; don't apply.
+
+## Open decisions (Josh)
+
+- **D1** Books: Bookshop-first with Amazon as fallback, Bookshop only, or both side by side?
+- **D2** Existing Amazon links in argument pieces (`you-cant-follow-jesus-and-hate-immigrants`, `what-is-fascism`, `romans-13`, etc.): leave, convert to Bookshop, or strip the tag?
+- **D3** Do you use Logos now? (Decides whether to apply.)
+- **D4** Which table saw blade, fence, and accessories do you actually use?
+- **D5** Gift guides: OK to move to evergreen URLs with aliases (E1)?
+
+## Decisions log
+
+- 2026-11-30: Plan created. Search-driven buying-intent pages come before social distribution. No Amazon links in email. No affiliate links on pastoral/prayer pages.
+
+## Completed
+
+_(Move finished tasks here with a one-line verification note.)_
+
+## References
+
+- Amazon Associates: [Operating Agreement](https://affiliate-program.amazon.com/help/operating/agreement), [commission rates](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ), [offline/email use](https://associates.amazon.ca/help/node/topic/GQ5CMSPVXBXSFDFV)
+- Bookshop.org: [become an affiliate](https://bookshop.org/affiliates/profile/introduction), [program explainer](https://support.bookshop.org/en/support/solutions/articles/65000191390-can-you-explain-bookshop-org-s-affiliate-program-)
+- Buttondown: [referral program](https://docs.buttondown.com/affiliate-program)
+- Walmart: [affiliate FAQ](https://affiliates.walmart.com/faqs)
+- Libro.fm: [affiliate program](https://libro.fm/affiliate), [earnings](https://support.libro.fm/support/solutions/articles/48001200239-how-much-do-libro-fm-affiliates-earn-)
+- Logos: [how the program works](https://support.logos.com/hc/en-us/articles/20469836224397-How-the-Logos-Affiliate-Program-works), [apply](https://www.logos.com/apply-to-partner)
+- COROS: [FlexOffers listing](https://www.flexoffers.com/affiliate-programs/coros-affiliate-program/); [TrackBetter partners](https://trackbetter.com/pages/partners)
