@@ -1,0 +1,161 @@
+# Seed catalog for the individual products and books in Phase 2.
+# Retailer fields are optional. Amazon stores a URL or ASIN, Bookshop a URL
+# or ISBN-13, and Walmart and other stores use plain product URLs.
+# used is true when Josh's writing confirms firsthand use of the item or
+# edition. False covers both explicitly untried items and unconfirmed use.
+# verified is the date the item and its identifiers were checked. Live
+# availability and Amazon destination health are checked separately in Q6.
+# Add Q2 accessories after D4. Q7 uses whole-list links once those lists exist.
+
+# Q1 and Q6: Hyper Tough and mini toolkits
+hyper-tough-hyper-stack-52-piece:
+  title: Hyper Tough Hyper Stack 52-Piece 1/4 in. Drive Socket Set
+  kind: product
+  walmart: https://www.walmart.com/ip/Hyper-Tough-Hyper-Stack-1-4-Inch-Drive-Socket-Set-with-Hard-Carrying-Case-SAE-and-Metric-52-Pieces/20848018071
+  used: true
+  verified: "2026-11-30"
+
+icon-compact-socket-and-bit-set-52-piece:
+  title: ICON 52-Piece 1/4 in. Drive Compact Socket and Bit Set
+  kind: product
+  other: https://www.harborfreight.com/14-in-drive-compact-socket-and-bit-set-52-piece-70695.html
+  used: true
+  verified: "2026-11-30"
+
+icon-locking-flex-head-ratchet-and-bit-set-35-piece:
+  title: ICON 35-Piece Locking Flex Head Ratchet and Bit Set
+  kind: product
+  other: https://www.harborfreight.com/locking-flex-head-ratchet-and-bit-set-35-piece-58074.html
+  used: true
+  verified: "2026-11-30"
+
+icon-mini-ratchet-and-socket-set-45-piece:
+  title: ICON 45-Piece 1/4 in. Drive Mini Ratchet and Socket Set
+  kind: product
+  other: https://www.harborfreight.com/14-in-drive-mini-ratchet-and-socket-set-45-piece-70696.html
+  used: false
+  verified: "2026-11-30"
+
+icon-mini-ratchet-edc-case:
+  title: 3D-Printed EDC Case for the ICON 35-Piece Ratchet Set
+  kind: product
+  other: https://www.etsy.com/listing/1801021117/harbor-freight-icon-mini-ratchet-set-edc
+  used: true
+  verified: "2026-11-30"
+
+knipex-cobra-xs:
+  title: KNIPEX Cobra XS Water Pump Pliers (87 00 100)
+  kind: product
+  amazon: B08DL764J3
+  used: true
+  verified: "2026-11-30"
+
+knipex-pliers-wrench-xs:
+  title: KNIPEX Pliers Wrench XS (86 04 100)
+  kind: product
+  amazon: B0B22Y62TX
+  used: true
+  verified: "2026-11-30"
+
+gordon-20-in-1-multi-tool:
+  title: GORDON 20-in-1 Multi-Tool
+  kind: product
+  other: https://www.harborfreight.com/20-in-1-multi-tool-59617.html
+  used: true
+  verified: "2026-11-30"
+
+wera-tool-check-plus:
+  title: Wera Tool-Check Plus
+  kind: product
+  amazon: B00I8MYMT2
+  used: true
+  verified: "2026-11-30"
+
+labear-29-piece-kit:
+  title: LaBear 29-Piece Kit
+  kind: product
+  amazon: B08NV5FLHF
+  used: false
+  verified: "2026-11-30"
+
+sunex-9732-mini-ratchet-kit:
+  title: Sunex Tools 44-Piece Mini Dual Flex Head Ratchet Kit (9732)
+  kind: product
+  amazon: B01N4MA7MM
+  used: true
+  verified: "2026-11-30"
+
+wiha-74984-gobox:
+  title: Wiha 32-Piece GoBox (74984)
+  kind: product
+  amazon: B0C5FXSBHL
+  used: false
+  verified: "2026-11-30"
+
+llndei-48-piece-kit:
+  title: LLNDEI 48-Piece Kit
+  kind: product
+  amazon: B0DDKTXLFK
+  used: false
+  verified: "2026-11-30"
+
+# Q3–Q5: Keep the fourth edition cited in the post distinct from the
+# currently available sixth edition. Norton's seventh edition is due in 2027.
+what-color-is-your-parachute:
+  title: What Color Is Your Parachute?
+  kind: book
+  amazon: "1984861204"
+  bookshop: "9781984861207"
+  used: true
+  verified: "2026-11-30"
+
+letters-and-papers-from-prison-dbwe-8:
+  title: "Letters and Papers from Prison (Dietrich Bonhoeffer Works, Vol. 8)"
+  kind: book
+  amazon: "0800697030"
+  bookshop: "9780800697037"
+  used: true
+  verified: "2026-11-30"
+
+they-say-i-say-4th-edition:
+  title: They Say / I Say (4th Edition)
+  kind: book
+  amazon: "0393631672"
+  used: true
+  verified: "2026-11-30"
+
+they-say-i-say-6th-edition:
+  title: They Say / I Say (6th Edition)
+  kind: book
+  bookshop: "9781324070030"
+  used: false
+  verified: "2026-11-30"
+
+# Q6: Hats discussed as candidates in the post.
+ankor-ultra-performance-hat:
+  title: Ankor Ultra Performance Water-Resistant UPF 50 Baseball Hat
+  kind: product
+  amazon: B0BV8F9VGJ
+  used: true
+  verified: "2026-11-30"
+
+carhartt-odessa-ball-cap:
+  title: Carhartt Odessa Ball Cap (100289)
+  kind: product
+  amazon: B00B354UUC
+  used: true
+  verified: "2026-11-30"
+
+flexfit-delta-seamless-cap:
+  title: Flexfit Delta Seamless Cap
+  kind: product
+  amazon: B0BNP19HKF
+  used: true
+  verified: "2026-11-30"
+
+flexfit-cool-and-dry-sport-cap:
+  title: Flexfit Cool & Dry Sport Cap
+  kind: product
+  amazon: B0CP8FB4GH
+  used: false
+  verified: "2026-11-30"

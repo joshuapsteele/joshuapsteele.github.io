@@ -92,7 +92,6 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 ### Phase 1: Infrastructure [agent]
 
-- [ ] **I1** Create `data/affiliate/products.yaml`: one entry per recommended item, keyed by slug, with `title`, `kind` (book | product | service), `amazon` (URL or ASIN), `bookshop` (URL or ISBN-13), `walmart`, `other`, `used: true|false`, `verified: YYYY-MM-DD`. Seed it with the items in the Phase 2 posts only. Do not bulk-migrate all 111 files.
 - [ ] **I2** Add a `product` shortcode (and `book` if it reads better) that renders links from I1 with program labels (e.g., "Bookshop · Amazon"), `rel="sponsored noopener"`, and the same `(paid link)` marker that `render-link.html` produces for Amazon. Unknown slugs must fail the build, not render empty.
 - [ ] **I3** Generalize disclosure: extend `amazon_disclosure.html` (or add `affiliate_disclosure.html`) so a page using Bookshop, Walmart, Libro.fm, etc. gets the right statement, and the Amazon Associate statement is unchanged. Extend `scripts/check-amazon-disclosures.py` (or add `check-affiliate-disclosures.py` wired into `npm run build`) to fail when any program's links lack disclosure. Add a regression test. Acceptance: `npm run verify` passes, existing Amazon pages render byte-identical disclosure text.
 - [ ] **I4** Add `rel="sponsored"` to Amazon links in `render-link.html` without changing link text or the `(paid link)` marker.
@@ -142,10 +141,11 @@ Rates checked 2026-11-30. Recheck before relying on them.
 ## Decisions log
 
 - 2026-11-30: Plan created. Search-driven buying-intent pages come before social distribution. No Amazon links in email. No affiliate links on pastoral/prayer pages.
+- 2026-11-30 (I1): Catalog entries use optional retailer fields. `used: true` requires documented firsthand use of the item or edition. `verified` records the identifier check date. Q2 accessories await D4, and Q7 uses whole-list links when the Bookshop lists exist.
 
 ## Completed
 
-_(Move finished tasks here with a one-line verification note.)_
+- [x] **I1 [agent]** Seeded [the product catalog](../data/affiliate/products.yaml) with 21 Phase 2 items and editions. Verified the YAML fields, ISBN-13 checksums, ASIN formats, and retailer URL formats, and ran `npm run verify`.
 
 ## References
 
