@@ -14,6 +14,8 @@ A "tool" is "anything that can make your life better." I love tools, whether phy
 
 (For my personal "tech stack" recommendations, including what I use for email, social media, etc., see [my `/tech-stack` page](/tech-stack/).)
 
+(For things I don't have yet but want, see [my wish list](/wishlist/).)
+
 {{< callout "note" >}}
 As an Amazon Associate I earn from qualifying purchases. If you buy through these links, I may earn a small commission at no extra cost to you. I only list things I actually use and recommend.
 {{< /callout >}}
@@ -22,6 +24,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 
 - Toolbox: [AWP TrapJaw 3-in-1 Electrician Tool Pouch](https://amzn.to/3XK2khQ)
   - Previous: [Hyper Tough 16-inch Open Top Tool Tote](https://www.walmart.com/ip/Hyper-Tough-16-inch-Open-Top-Tool-Tote/3183302817)
+- Tool Bag: [Veto Pro Pac SP-MC](https://amzn.to/4n59hW3)
 - Drill and Driver Set: [BOSCH CLPK22–120 12V Max Cordless 2-Tool 3/8 in. Drill/Driver and 1/4 in. Impact Driver Combo Kit](https://amzn.to/3ZMf6wm)
 - Utility Knives: 
   - [Gear Infusion GhostTi Utility Knife](https://www.gearinfusion.com/products/ghostti)
@@ -35,6 +38,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
   - [WORKPRO 12-in-1 Ratcheting Multi-Bit Screwdriver](https://www.amazon.com/dp/B0761K3H82?tag=joshuapsteele-20)
   - [Wera 838 RA-R M Ratcheting Screwdriver](https://amzn.to/3UKb1Yo)
   - [HOTO 24-in-1 Precision Screwdriver](https://amzn.to/4enkfAW)
+  - [Wera Kraftform Kompakt 26 RA-R Ratcheting Screwdriver](https://amzn.to/41WmQyt), with onboard bit storage
 - Pliers / Wrenches:
   - [KNIPEX Tools - Pliers Wrench, Chrome (8603250), 10-Inch](https://amzn.to/3Jissd3)
   - [KNIPEX Tools - Cobra Water Pump Pliers (8701250),10-Inch](https://www.amazon.com/dp/B000X4J2H0?tag=joshuapsteele-20)
@@ -48,8 +52,17 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 - Pry Bar / Nail Puller: [ESTWING Pro Claw Moulding Puller - 10" Pry Bar](https://amzn.to/4pqQ9T8)
   - SMALL Pry Bar: [Lisle 35100 1/4" Pry Bar with Strike Cap](https://amzn.to/4rdrjYx)
   - Ridiculously Useful Pry Bar: [4140 Pry Tool](https://amzn.to/4iaZ74e) (I guess these are used for sheet metal and airplane work, but you can use them for a TON of other stuff, too.)
+  - Demolition Bars: [Stanley FuBar III](https://amzn.to/3ZJ0BZT) and [Marshalltown "Burke bar" (Monster Pry Bar)](https://marshalltown.com/pro-2152-monster-pry-bar)
 - Hex / Allen Wrenches: [TEKTON Ball End Hex Key Wrench Set, 26-Piece](https://amzn.to/3Nx5jWH)
 - Tire Pressure Gauge: [ETENWOLF Digital Tire Pressure Gauge, 2 Pack](https://www.amazon.com/dp/B0CKYZB8KL?tag=joshuapsteele-20)
+- Saws: [Miter saw](https://amzn.to/3XzmOrA), [reciprocating saw (AKA "Sawzall")](https://amzn.to/3CWkjYp), and a table saw
+- Pocket Hole Jig: [Pocket hole jig](https://amzn.to/3iLeFBI)
+- Jacks and Lifting:
+  - Floor Jack: [Harbor Freight 3-Ton Low-Profile Floor Jack with Rapid Pump](https://www.harborfreight.com/automotive/jacks-jack-stands/floor-jacks/3-ton-low-profile-floor-jack-with-rapid-pump-red-56617.html)
+  - Jack Stands: [Harbor Freight 6-Ton Heavy-Duty Ratcheting Jack Stands](https://www.harborfreight.com/automotive/jacks-jack-stands/jack-stands/6-ton-heavy-duty-ratcheting-jack-stands-black-58342.html)
+  - Also: a Hi-Lift jack, a bottle jack, and a come-along winch (with chain)
+- Hand Truck: [Harbor Freight 800 lb. Capacity Hand Truck](https://www.harborfreight.com/material-handling/hand-trucks-carts-dollies/800-lb-capacity-hand-truck-58294.html)
+- Also in the shop: router, workbench, extension ladder, wheelbarrow, post hole digger, chalk line, and calipers
 
 ## Home
 
@@ -66,6 +79,8 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 - Squat Rack: [REP Fitness PR-1100 Power Rack](https://repfitness.com/products/pr-1100-power-rack?variant=41268793835678&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gbraid=0AAAAADGahfSVB3Fm46rsTlYrlFDFoYvQW&gclid=CjwKCAjwyo60BhBiEiwAHmVLJeL6t8gJJ4FwALzzSBjuRmv7mkM5U42NnxtUn2mHjYaA7pHiw55FpRoCy_sQAvD_BwE)
   - Previous: [Valor Fitness BD–9 Squat Stands](https://amzn.to/3UCxeVS)
 - Bench: [Amazon Basics Flat Weight Bench](https://amzn.to/3EiGRE1)
+- Trap Bar (Hex Bar): [CAP Barbell Hex Bar](https://amzn.to/3VlhRUe)
+- Deadlift Platform: DIY, built with [horse stall mats from Tractor Supply Co.](https://www.tractorsupply.com/tsc/product/4-ft-x-6-ft-x-3-4-in-thick-rubber-stall-mat)
 - Barbell and Weights: [Fitness Gear 300lb. Olympic Weight Set](https://www.dickssportinggoods.com/p/fitness-gear-300-lbolympic-weight-set-16fgeu300lbstwth7brb/16fgeu300lbstwth7brb)
 - Kettlebell(s): [CAP Barbell Cast Iron Kettlebells](https://amzn.to/3EfZhFb)
 - Steel Mace(s): [Retrospec Steel Macebells](https://amzn.to/3JcIXXN)
@@ -75,8 +90,10 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 
 ## Office
 
-- Computer: Mac Mini (2024, Apple M4 chip)
+- Computer: Mac Mini (2024, Apple M4 chip, 32GB)
   - Previous: MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports)
+- Phone: iPhone 16e
+  - Previous: iPhone XR
 - Notebook: [Leuchtturm1917 Medium Size Hardcover A5 Notebook - Dotted Pages](http://amzn.to/2tvaejo)
   - Pocket Notebook: [Field Notes](https://www.amazon.com/dp/B071Y41YY3?tag=joshuapsteele-20)
 - Pen: [Uni-ball Power Tank 0.7mm, Blue or Black](https://amzn.to/3DROD6d)
