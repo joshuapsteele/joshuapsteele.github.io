@@ -84,6 +84,8 @@ It doesn't have the same build quality as the ICON or Hyper Tough cases. It's a 
 - [KNIPEX 87 00 100 Cobra XS 4 in. Water Pump Pliers](https://www.amazon.com/dp/B08DL764J3?tag=joshuapsteele-20)
 - [KNIPEX 86 04 100 Pliers Wrench XS, 4 in.](https://www.amazon.com/dp/B0B22Y62TX?tag=joshuapsteele-20)
 
+For more on when I reach for each one, see [my Cobra XS vs. Pliers Wrench XS comparison](/knipex-cobra-xs-vs-pliers-wrench-xs/).
+
 Those two little pliers fill the biggest gap in the Meme Tool style of kit, so having them ride along in the same case is a big win. And at 6.75 x 3.75 x 1.5 in., the whole thing is still slimmer than the Hyper Stack case.
 
 ## The Case for Paying More at Harbor Freight

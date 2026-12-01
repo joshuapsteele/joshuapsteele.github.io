@@ -1,7 +1,7 @@
 ---
 title: "Knipex Cobra XS vs. Pliers Wrench XS: Which Would I Buy First?"
 date: 2026-12-01T17:12:27Z
-draft: true
+draft: false
 description: "I used both four-inch Knipex pliers under my kitchen sink. Here's which one I'd buy first and where I'd rather have the full-size tool."
 tags: ["tools", "edc", "home-improvement"]
 categories: ["diy"]
