@@ -77,17 +77,38 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 
 ## Health/Fitness
 
-- Squat Rack: [REP Fitness PR-1100 Power Rack](https://repfitness.com/products/pr-1100-power-rack?variant=41268793835678&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gbraid=0AAAAADGahfSVB3Fm46rsTlYrlFDFoYvQW&gclid=CjwKCAjwyo60BhBiEiwAHmVLJeL6t8gJJ4FwALzzSBjuRmv7mkM5U42NnxtUn2mHjYaA7pHiw55FpRoCy_sQAvD_BwE)
-  - Previous: [Valor Fitness BD–9 Squat Stands](https://amzn.to/3UCxeVS)
+### Running
+
+- Road shoes: [Brooks Ghost Max 4](https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-max-4/110496.html) with [CURREX RUNPRO insoles](https://currex.com/products/runpro)
+- GPS watch: [COROS PACE 3](https://www.amazon.com/dp/B0CFQQ9FDL?tag=joshuapsteele-20) ([COROS](https://coros.com/pace3))
+- Heart-rate armband: [COROS Heart Rate Monitor](https://coros.com/heart-rate-monitor)
+
+### Home Gym and Indoor Cardio
+
+- Treadmill: [SOLE F85](https://www.soletreadmills.com/products/sole-f85-treadmill)
+- Rower: [Concept2 RowErg](https://www.concept2.com/ergs/rowerg), which I bought used
+- Indoor cycling: [Wahoo KICKR smart trainer](https://www.wahoofitness.com/devices/indoor-cycling/bike-trainers/kickr-buy) with my Trek FX 2
+- Air bike: Schwinn Airdyne
+- Squat rack: [REP Fitness PR-1100 Power Rack](https://repfitness.com/products/pr-1100-power-rack)
+  - Previous: [Valor Fitness BD-9 Squat Stands](https://valorfitness.com/products/bd-9-independent-power-squat-stands)
 - Bench: [Amazon Basics Flat Weight Bench](https://amzn.to/3EiGRE1)
 - Trap Bar (Hex Bar): [CAP Barbell Hex Bar](https://amzn.to/3VlhRUe)
 - Deadlift Platform: DIY, built with [horse stall mats from Tractor Supply Co.](https://www.tractorsupply.com/tsc/product/4-ft-x-6-ft-x-3-4-in-thick-rubber-stall-mat)
 - Barbell and Weights: [Fitness Gear 300lb. Olympic Weight Set](https://www.dickssportinggoods.com/p/fitness-gear-300-lbolympic-weight-set-16fgeu300lbstwth7brb/16fgeu300lbstwth7brb)
 - Kettlebell(s): [CAP Barbell Cast Iron Kettlebells](https://amzn.to/3EfZhFb)
 - Steel Mace(s): [Retrospec Steel Macebells](https://amzn.to/3JcIXXN)
+- [How my home gym went from a basement apartment to a garage](/home-gym-upgrades/)
+
+### Soccer and Rucking
+
+- Rec soccer: [my soccer kit](/my-soccer-kit/) and [the turf shoes I found for wide feet](/i-finally-found-wide-soccer-cleats/)
+- Rucking: [the budget setup I used](/hate-running-try-rucking-instead/#want-to-get-started-heres-how-to-ruck-on-a-budget), including the [LA Police Gear 3-Day Backpack](https://lapolicegear.com/diplomat-3-day-backpack1.html)
+
+### Training Books and Resources
+
 - [_Starting Strength: Basic Barbell Training_](https://amzn.to/3fLhgdt), by Mark Rippetoe
 - [_Kettlebell Simple & Sinister: Revised and Updated Edition_](https://amzn.to/3fSoU5O), by Pavel Tsatsouline
-- Darebee: [https://darebee.com/](https://darebee.com/)
+- [Darebee](https://darebee.com/) for free workouts
 
 ## Office
 
