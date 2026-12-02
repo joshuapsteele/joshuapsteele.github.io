@@ -26,7 +26,7 @@ A living plan for earning modest, honest affiliate income from joshuapsteele.com
 
 These hold for every task.
 
-- **No Amazon links in email.** Amazon's Operating Agreement does not allow Special Links in emails, offline promotions, PDFs, or email attachments. Steele Notes links to the post on joshuapsteele.com, and the post links to Amazon. Bookshop.org, Libro.fm, and Buttondown links are fine in email.
+- **No Amazon affiliate links in email.** Amazon's Operating Agreement does not allow Special Links in emails, offline promotions, PDFs, or email attachments. Plain, untagged amazon.com links are fine. To earn on an Amazon item, Steele Notes links to the post on joshuapsteele.com, and the post links to Amazon. `Publish: Newsletter` blocks tagged and short (amzn.to, a.co) Amazon links. Bookshop.org, Libro.fm, and Buttondown links are fine in email.
 - **No RSS-to-email automation** of full-text posts while posts contain Amazon links (`showFullTextInRSS: true` in `hugo.yaml`).
 - **Recommend only what Josh has used or read.** If something is listed but untried (e.g., hats he's testing), say so in the text.
 - **No affiliate links on pastoral or prayer pages:** `prayers-for-the-sick`, `12-prayers-for-tough-days`, `prayer-of-st-thomas-aquinas-before-study`, sermons, wedding vows, death/grief pages, and similar.
@@ -70,7 +70,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 
 | Program | Status | Network | Terms (approx.) | OK in email? | Next step |
 |---|---|---|---|---|---|
-| Amazon Associates | Live | Direct | Books 4.5%, most other categories 4%; 24-hr cookie | **No** | P0.1, P0.2 |
+| Amazon Associates | Live | Direct | Books 4.5%, most other categories 4%; 24-hr cookie | **Untagged links only** | P0.1, P0.2 |
 | Bookshop.org | Sign-up in progress, verification pending | Direct (payouts via Stripe) | 10%; 48-hr cookie, last click | Yes | P0.3 |
 | Buttondown referral | Not set up | Direct | 25% lifetime on referred paid accounts | Yes | P0.4 |
 | Walmart | Impact sign-up in progress, verification pending | Impact | ~1–4% (rates not published by Walmart); ~3-day cookie | Check terms | P0.5 |
@@ -143,6 +143,7 @@ Rates checked 2026-11-30. Recheck before relying on them.
 - 2026-11-30 (D6/I7): Josh approved affiliate-only Tinylytics Events. The existing embed uses `events` for explicitly tagged links. Reports use one `affiliate.<program>` event per program, with no event value. Add the matching `data-tinylytics-event` attribute when writing a paid link in raw HTML. After deployment, confirm that a paid click appears under Events for the source page. [Tinylytics event documentation](https://tinylytics.app/docs/analytics/events)
 - 2026-11-30 (D1): Josh chose Bookshop.org as the primary link for book recommendations, with Amazon as a fallback.
 - 2026-11-30 (D4/Q2): Josh identified nine restoration purchases. The saw keeps its original rip fence, and the parts list links to the hardware used to repair it and the post describing the work.
+- 2026-12-02: Josh chose to allow plain, untagged Amazon links in Steele Notes. The Drafts newsletter actions now block only affiliate-tagged links and Amazon short links, which can't be checked for a tag. Affiliate Amazon links still stay on the site.
 
 ## Completed
 

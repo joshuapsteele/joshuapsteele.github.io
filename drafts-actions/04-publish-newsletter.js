@@ -69,8 +69,29 @@ function httpWithRetry(req, maxAttempts) {
 // -------------------------------------
 
 // Keep in sync with 08-steele-notes-start-issue.js. Drafts installs these as standalone scripts.
-function containsAmazonLink(body) {
-    return /(?:^|[\s(<[="'\x60])(?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:(?:amazon\.com|amzn\.to)(?=$|[/:?#\s)\]>"',;!]|\.(?![a-z0-9-]))|a\.co\/)/i.test(body);
+// Plain Amazon links are fine in email. Affiliate-tagged links are not (Amazon
+// Associates policy), and short links hide whether they carry a tag, so both are blocked.
+// Returns { url, kind: "tagged" | "short" } for the first blocked link, or null.
+function findBlockedAmazonLink(body) {
+    const pattern = /(?:^|[\s(<[="'\x60])((?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:(?:amazon\.[a-z]{2,3}(?:\.[a-z]{2})?|amzn\.(?:to|eu|asia|com))(?=$|[/:?#\s)\]>"',;!]|\.(?![a-z0-9-]))|a\.co\/)[^\s)\]>"'\x60]*)/gi;
+    let match;
+    while ((match = pattern.exec(body)) !== null) {
+        const url = match[1].replace(/[.,;:!?]+$/, "");
+        if (/^(?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:amzn\.[a-z]+|a\.co)(?:[/:?#]|$)/i.test(url)) {
+            return { url: url, kind: "short" };
+        }
+        if (/[?&;#](?:tag|ascsubtag|linkcode|linkid)=/i.test(url)) {
+            return { url: url, kind: "tagged" };
+        }
+    }
+    return null;
+}
+
+function amazonLinkMessage(found, prefix) {
+    if (found.kind === "short") {
+        return prefix + " an Amazon short link (" + found.url + "), which can't be checked for an affiliate tag. Use the full amazon.com link without a tag, or the related joshuapsteele.com post link.";
+    }
+    return prefix + " an Amazon affiliate link (" + found.url + "). Amazon doesn't allow affiliate links in email. Remove the tag, or use the related joshuapsteele.com post link.";
 }
 
 function publishNewsletter() {
@@ -92,8 +113,9 @@ function publishNewsletter() {
         body = lines.slice(idx + 1).join("\n").trim();
     }
 
-    if (containsAmazonLink(body)) {
-        app.displayErrorMessage("This newsletter contains an Amazon link. Replace it with the related joshuapsteele.com post link before creating a Buttondown draft.");
+    const blockedAmazon = findBlockedAmazonLink(body);
+    if (blockedAmazon) {
+        app.displayErrorMessage(amazonLinkMessage(blockedAmazon, "This newsletter contains"));
         context.fail();
         return;
     }

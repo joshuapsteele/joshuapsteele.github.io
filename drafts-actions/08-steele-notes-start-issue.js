@@ -22,8 +22,29 @@ const DEFAULT_DAYS = 14;
 const EXCERPT_MAX  = 200;
 
 // Keep in sync with 04-publish-newsletter.js. Drafts installs these as standalone scripts.
-function containsAmazonLink(body) {
-    return /(?:^|[\s(<[="'\x60])(?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:(?:amazon\.com|amzn\.to)(?=$|[/:?#\s)\]>"',;!]|\.(?![a-z0-9-]))|a\.co\/)/i.test(body);
+// Plain Amazon links are fine in email. Affiliate-tagged links are not (Amazon
+// Associates policy), and short links hide whether they carry a tag, so both are blocked.
+// Returns { url, kind: "tagged" | "short" } for the first blocked link, or null.
+function findBlockedAmazonLink(body) {
+    const pattern = /(?:^|[\s(<[="'\x60])((?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:(?:amazon\.[a-z]{2,3}(?:\.[a-z]{2})?|amzn\.(?:to|eu|asia|com))(?=$|[/:?#\s)\]>"',;!]|\.(?![a-z0-9-]))|a\.co\/)[^\s)\]>"'\x60]*)/gi;
+    let match;
+    while ((match = pattern.exec(body)) !== null) {
+        const url = match[1].replace(/[.,;:!?]+$/, "");
+        if (/^(?:https?:\/\/|\/\/)?(?:[a-z0-9-]+\.)*(?:amzn\.[a-z]+|a\.co)(?:[/:?#]|$)/i.test(url)) {
+            return { url: url, kind: "short" };
+        }
+        if (/[?&;#](?:tag|ascsubtag|linkcode|linkid)=/i.test(url)) {
+            return { url: url, kind: "tagged" };
+        }
+    }
+    return null;
+}
+
+function amazonLinkMessage(found, prefix) {
+    if (found.kind === "short") {
+        return prefix + " an Amazon short link (" + found.url + "), which can't be checked for an affiliate tag. Use the full amazon.com link without a tag, or the related joshuapsteele.com post link.";
+    }
+    return prefix + " an Amazon affiliate link (" + found.url + "). Amazon doesn't allow affiliate links in email. Remove the tag, or use the related joshuapsteele.com post link.";
 }
 
 function fetchItems(url) {
@@ -127,7 +148,7 @@ function buildIssue(feeds, since) {
     }
 
     out += "## Recs\n\n";
-    out += "[Optional. Share a book, tool, habit, or recipe and why it's worth trying, or delete this section. Link directly to Bookshop.org, Libro.fm, or Buttondown and disclose paid links. For Amazon items, link to the related joshuapsteele.com post.]\n\n";
+    out += "[Optional. Share a book, tool, habit, or recipe and why it's worth trying, or delete this section. Link directly to Bookshop.org, Libro.fm, or Buttondown and disclose paid links. Plain amazon.com links are fine, but never tagged or short Amazon links. To earn on an Amazon item, link to the related joshuapsteele.com post.]\n\n";
     out += "## A Question for You\n\n";
     out += "[One question readers can answer by hitting reply.]\n\n";
     out += "Thanks for reading,\n";
@@ -163,8 +184,9 @@ function startIssue() {
         const errors = [feeds.blog.error, feeds.notes.error, feeds.links.error].filter(Boolean);
 
         const body = buildIssue(feeds, since);
-        if (containsAmazonLink(body)) {
-            app.displayErrorMessage("The collected issue contains an Amazon link. Replace the source link with the related joshuapsteele.com post link before building the issue.");
+        const blockedAmazon = findBlockedAmazonLink(body);
+        if (blockedAmazon) {
+            app.displayErrorMessage(amazonLinkMessage(blockedAmazon, "The collected issue contains"));
             context.fail();
             return;
         }
