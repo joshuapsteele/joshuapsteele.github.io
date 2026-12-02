@@ -59,6 +59,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 - Tire Inflators:
   - [Bauer 20V Cordless 0-160 PSI Inflator/Deflator](https://www.harborfreight.com/20v-cordless-0-to-160-psi-inflatordeflator-with-12v-dc-power-option-tool-only-64533.html) from Harbor Freight, for when I need air fast (tool only; uses the same 20V batteries as my other Bauer tools)
   - [AstroAI L7 Cordless Tire Inflator](https://www.amazon.com/dp/B0CS3B7MD8?tag=joshuapsteele-20), a small one that charges over USB-C and is great to keep around
+- Breaker Bar: [Harbor Freight 1/2 in. Drive 25 in. Breaker Bar](https://www.harborfreight.com/12-in-drive-25-in-breaker-bar-62729.html), which I keep with a lug nut socket in both of our vehicles for stubborn lug nuts
 - Saws: [Miter saw](https://amzn.to/3XzmOrA), [reciprocating saw (AKA "Sawzall")](https://amzn.to/3CWkjYp), and a vintage Craftsman table saw ([parts I bought for the restoration](/vintage-craftsman-table-saw/#parts-i-bought-for-the-restoration))
 - Pocket Hole Jig: [Pocket hole jig](https://amzn.to/3iLeFBI)
 - Jacks and Lifting:
