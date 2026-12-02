@@ -26,6 +26,33 @@
       "microblog_id": "101410686",
       "published": "2026-11-20T13:00:00+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Df9_GONloLJ"
+    },
+    "/knipex-cobra-xs-vs-pliers-wrench-xs/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
+      "canonical": "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/101990104"
+        },
+        {
+          "service": "mastodon",
+          "url": "https://mastodon.social/@joshuapsteele/117712195862661324"
+        },
+        {
+          "service": "bluesky",
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v"
+        },
+        {
+          "service": "threads",
+          "url": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
+        }
+      ],
+      "mastodon": "https://mastodon.social/@joshuapsteele/117712195862661324",
+      "microblog": "https://micro.blog/joshuapsteele/101990104",
+      "microblog_id": "101990104",
+      "published": "2026-12-01T17:12:27+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
     }
   },
   "by_url": {
@@ -55,9 +82,36 @@
       "microblog_id": "101410686",
       "published": "2026-11-20T13:00:00+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Df9_GONloLJ"
+    },
+    "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
+      "canonical": "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/101990104"
+        },
+        {
+          "service": "mastodon",
+          "url": "https://mastodon.social/@joshuapsteele/117712195862661324"
+        },
+        {
+          "service": "bluesky",
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v"
+        },
+        {
+          "service": "threads",
+          "url": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
+        }
+      ],
+      "mastodon": "https://mastodon.social/@joshuapsteele/117712195862661324",
+      "microblog": "https://micro.blog/joshuapsteele/101990104",
+      "microblog_id": "101990104",
+      "published": "2026-12-01T17:12:27+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
     }
   },
-  "count": 1,
-  "generated": "2026-11-20T20:08:31.932060+00:00",
+  "count": 2,
+  "generated": "2026-12-02T04:22:47.817950+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
