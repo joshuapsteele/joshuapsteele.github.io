@@ -6,6 +6,8 @@ description: "The best video I know for learning to change a flat tire, the chec
 tags: ["tools", "recommendations", "safety", "travel", "cars", "how-to"]
 categories: ["diy"]
 url: /how-to-change-a-flat-tire/
+aliases:
+  - /how-to-change-a-flat-tire-one-good-video-a-few-checks-and/
 ---
 
 My father-in-law taught me how to change a tire. I've done it maybe three times since. Most recently, my dad and I helped a neighbor with a flat on her Honda Odyssey while we were out on a walk.
