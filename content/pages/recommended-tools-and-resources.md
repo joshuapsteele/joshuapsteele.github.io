@@ -83,7 +83,8 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 
 ### Running
 
-- Road shoes: [Brooks Ghost Max 4](https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-max-4/110496.html) with [CURREX RUNPRO insoles](https://currex.com/products/runpro)
+- Road shoes: [Brooks Ghost Max 4](https://www.amazon.com/dp/B0FY3M4G2V?tag=joshuapsteele-20) ([Brooks](https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-max-4/110496.html)), 11.5 EE, with [CURREX RUNPRO insoles](https://currex.com/products/runpro)
+- Walking shoes: [Brooks Ghost 18](https://www.amazon.com/dp/B0FP7CKV7L?tag=joshuapsteele-20), 11.5 EE
 - GPS watch: [COROS PACE 3](https://www.amazon.com/dp/B0CFQQ9FDL?tag=joshuapsteele-20) ([COROS](https://coros.com/pace3))
 - Heart-rate armband: [COROS Heart Rate Monitor](https://coros.com/heart-rate-monitor)
 
