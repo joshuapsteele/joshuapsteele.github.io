@@ -56,6 +56,9 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
   - Demolition Bars: [Stanley FuBar III](https://amzn.to/3ZJ0BZT) and [Marshalltown "Burke bar" (Monster Pry Bar)](https://marshalltown.com/pro-2152-monster-pry-bar)
 - Hex / Allen Wrenches: [TEKTON Ball End Hex Key Wrench Set, 26-Piece](https://amzn.to/3Nx5jWH)
 - Tire Pressure Gauge: [ETENWOLF Digital Tire Pressure Gauge, 2 Pack](https://www.amazon.com/dp/B0CKYZB8KL?tag=joshuapsteele-20)
+- Tire Inflators:
+  - [Bauer 20V Cordless 0-160 PSI Inflator/Deflator](https://www.harborfreight.com/20v-cordless-0-to-160-psi-inflatordeflator-with-12v-dc-power-option-tool-only-64533.html) from Harbor Freight, for when I need air fast (tool only; uses the same 20V batteries as my other Bauer tools)
+  - [AstroAI L7 Cordless Tire Inflator](https://www.amazon.com/dp/B0CS3B7MD8?tag=joshuapsteele-20), a small one that charges over USB-C and is great to keep around
 - Saws: [Miter saw](https://amzn.to/3XzmOrA), [reciprocating saw (AKA "Sawzall")](https://amzn.to/3CWkjYp), and a vintage Craftsman table saw ([parts I bought for the restoration](/vintage-craftsman-table-saw/#parts-i-bought-for-the-restoration))
 - Pocket Hole Jig: [Pocket hole jig](https://amzn.to/3iLeFBI)
 - Jacks and Lifting:
