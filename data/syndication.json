@@ -1,31 +1,43 @@
 {
   "by_path": {
-    "/hyper-tough-hyper-stack-meme-tool-for-half-price/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n2qvuo3hyu2b",
-      "canonical": "https://joshuapsteele.com/hyper-tough-hyper-stack-meme-tool-for-half-price/",
+    "/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23",
+      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/",
       "links": [
         {
           "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/101410686"
+          "url": "https://micro.blog/joshuapsteele/102048998"
         },
         {
           "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117649491520433788"
+          "url": "https://mastodon.social/@joshuapsteele/117717710885668446"
         },
         {
           "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n2qvuo3hyu2b"
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23"
         },
         {
           "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Df9_GONloLJ"
+          "url": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
         }
       ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117649491520433788",
-      "microblog": "https://micro.blog/joshuapsteele/101410686",
-      "microblog_id": "101410686",
-      "published": "2026-11-20T13:00:00+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Df9_GONloLJ"
+      "mastodon": "https://mastodon.social/@joshuapsteele/117717710885668446",
+      "microblog": "https://micro.blog/joshuapsteele/102048998",
+      "microblog_id": "102048998",
+      "published": "2026-12-02T16:40:07+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
+    },
+    "/how-to-change-a-flat-tire/": {
+      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/102049776"
+        }
+      ],
+      "microblog": "https://micro.blog/joshuapsteele/102049776",
+      "microblog_id": "102049776",
+      "published": "2026-12-02T16:40:07+00:00"
     },
     "/knipex-cobra-xs-vs-pliers-wrench-xs/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
@@ -56,32 +68,44 @@
     }
   },
   "by_url": {
-    "https://joshuapsteele.com/hyper-tough-hyper-stack-meme-tool-for-half-price/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n2qvuo3hyu2b",
-      "canonical": "https://joshuapsteele.com/hyper-tough-hyper-stack-meme-tool-for-half-price/",
+    "https://joshuapsteele.com/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23",
+      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/",
       "links": [
         {
           "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/101410686"
+          "url": "https://micro.blog/joshuapsteele/102048998"
         },
         {
           "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117649491520433788"
+          "url": "https://mastodon.social/@joshuapsteele/117717710885668446"
         },
         {
           "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n2qvuo3hyu2b"
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23"
         },
         {
           "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Df9_GONloLJ"
+          "url": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
         }
       ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117649491520433788",
-      "microblog": "https://micro.blog/joshuapsteele/101410686",
-      "microblog_id": "101410686",
-      "published": "2026-11-20T13:00:00+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Df9_GONloLJ"
+      "mastodon": "https://mastodon.social/@joshuapsteele/117717710885668446",
+      "microblog": "https://micro.blog/joshuapsteele/102048998",
+      "microblog_id": "102048998",
+      "published": "2026-12-02T16:40:07+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
+    },
+    "https://joshuapsteele.com/how-to-change-a-flat-tire/": {
+      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/102049776"
+        }
+      ],
+      "microblog": "https://micro.blog/joshuapsteele/102049776",
+      "microblog_id": "102049776",
+      "published": "2026-12-02T16:40:07+00:00"
     },
     "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
@@ -111,7 +135,7 @@
       "threads": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
     }
   },
-  "count": 2,
-  "generated": "2026-12-02T04:22:47.817950+00:00",
+  "count": 3,
+  "generated": "2026-12-03T04:55:45.044652+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
