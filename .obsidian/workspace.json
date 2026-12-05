@@ -211,6 +211,7 @@
   },
   "active": "f529731350d6380b",
   "lastOpenFiles": [
+    "layouts/partials/newsletter_signup.html",
     "node_modules/typescript/SECURITY.md",
     "content/blog/honors-grace-and-generosity.md",
     "content/pages/follow.md",
@@ -238,7 +239,6 @@
     "content/blog/cedarville-2.md",
     "node_modules/fast-string-width/readme.md",
     "templates/blog-post-draft.md",
-    "content/blog/presenting-on-barth-at-2015-southeastern-ets.md",
     "public/tags/zanzibar/feed.xml",
     "public/tags/writing/feed.xml",
     "public/tags/youtube/feed.xml",
