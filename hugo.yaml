@@ -139,6 +139,10 @@ params:
       url: "https://mastodon.social/@joshuapsteele"
     - name: threads
       url: "https://www.threads.com/@joshuapsteele"
+    - name: instagram
+      url: "https://www.instagram.com/joshuapsteele/"
+    - name: facebook
+      url: "https://www.facebook.com/joshua.steele.802944"
     - name: bluesky
       url: "https://bsky.app/profile/joshuapsteele.com"
     - name: GitHub
