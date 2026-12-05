@@ -1,0 +1,20 @@
+{{- /* Buttondown (Steele Notes) signup. Params: heading, blurb, id (unique input id) */ -}}
+{{- $id := .id | default "bd-email" -}}
+<div class="newsletter-section">
+    <h2>{{ .heading }}</h2>
+    <p>{{ .blurb }}</p>
+    <form
+      action="https://buttondown.com/api/emails/embed-subscribe/joshuapsteele"
+      method="post"
+      class="embeddable-buttondown-form"
+    >
+      <label for="{{ $id }}">Enter your email</label>
+      <input type="email" name="email" id="{{ $id }}" required />
+      <input type="submit" value="Subscribe" />
+      <p>
+        <a href="https://buttondown.com/refer/joshuapsteele" target="_blank">
+          Powered by Buttondown.
+        </a>
+      </p>
+    </form>
+</div>

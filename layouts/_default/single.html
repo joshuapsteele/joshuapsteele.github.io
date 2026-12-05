@@ -82,6 +82,10 @@
     {{- end }}
   </footer>
 
+  {{- if eq .Section "blog" }}
+  {{- partial "newsletter_signup.html" (dict "heading" "Get Steele Notes by email" "blurb" "New posts and other things I've found helpful, sent to your inbox. Unsubscribe anytime." "id" "bd-email-post") }}
+  {{- end }}
+
   {{- partial "respond_links.html" . -}}
 
   {{- partial "webmention_display.html" . -}}
