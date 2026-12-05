@@ -31,6 +31,7 @@ Related: [My Someday page](/someday). Once I get something and like it, it moves
 - Jointer
 - Belt sander
 - Dust collection: [Dustopper PRO cyclone dust separator](https://www.amazon.com/dp/B0CN7DC7N9?tag=joshuapsteele-20)
+- [Milwaukee FASTBACK 6-in-1 Folding Utility Knife (48-22-1605)](https://www.homedepot.com/p/Milwaukee-FASTBACK-6-in-1-Folding-Utility-Knife-with-General-Purpose-Blade-48-22-1605/344460596) (Home Depot)
 
 ## Everyday Carry (EDC)
 
