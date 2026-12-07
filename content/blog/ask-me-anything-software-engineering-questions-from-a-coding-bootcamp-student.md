@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2023-03-09T14:10:31Z'
 description: "My answers to common software engineering questions from a coding bootcamp student—how I got into the field, what I'd recommend, and lessons from the transition."
 title: 'Ask Me Anything: Software Engineering Questions from a Coding Bootcamp Student'

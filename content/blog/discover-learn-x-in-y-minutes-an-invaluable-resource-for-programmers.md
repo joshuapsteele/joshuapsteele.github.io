@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2023-03-18T12:50:58Z'
 description: "A look at learnxinyminutes.com—concise, code-focused tutorials that teach you the essentials of dozens of programming languages and tools, fast."
 title: 'Discover Learn X in Y Minutes: An Invaluable Resource for Programmers'

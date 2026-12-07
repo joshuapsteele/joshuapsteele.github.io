@@ -2,7 +2,7 @@
 author: joshuapsteele
 categories:
 - personal
-- productivity
+- technology
 date: '2023-02-03T17:42:02Z'
 description: From Bible major to bi-vocational ministry to software engineer—how I
   made the career transition through coding bootcamp.

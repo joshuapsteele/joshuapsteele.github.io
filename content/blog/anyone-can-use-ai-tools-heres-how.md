@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: 2023-08-24T19:39:18Z
 description: "A beginner-friendly guide to using AI tools like ChatGPT, Notion, and DALL-E to support productivity and creativity."
 tags:

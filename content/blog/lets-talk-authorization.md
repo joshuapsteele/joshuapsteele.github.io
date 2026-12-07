@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2025-01-23T09:16:56-05:00'
 description: "A call for software developers to share authorization patterns, tools, pitfalls, and resources across RBAC, ABAC, ReBAC, and beyond."
 tags:

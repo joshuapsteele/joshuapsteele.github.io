@@ -223,7 +223,7 @@ Validate implementations with:
 
 ## Taxonomy Management
 
-The site uses a taxonomy consolidation system to maintain consistent categories and tags. Canonical categories are `theology`, `ethics`, `personal`, `productivity`, `dissertation`, `ministry`, `poem`, `politics`, and `diy`. Use `python3 scripts/audit-frontmatter.py` for live category/tag coverage instead of copying counts into docs.
+The site uses a taxonomy consolidation system to maintain consistent categories and tags. Canonical categories are `theology`, `ethics`, `personal`, `productivity`, `dissertation`, `ministry`, `poem`, `politics`, `diy`, and `technology`. Use `python3 scripts/audit-frontmatter.py` for live category/tag coverage instead of copying counts into docs.
 
 ### Taxonomy Files
 - `scripts/data/taxonomy_map.yaml` - Master configuration defining category/tag consolidation rules

@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: personal
+categories: [personal, technology]
 date: '2024-11-19T17:25:36-05:00'
 description: "Notes from troubleshooting Hugo-to-Micro.blog crossposting, including feed behavior, POSSE syndication, and what finally worked."
 tags:

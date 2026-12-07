@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2022-12-21T21:08:05Z'
 description: An overview of software testing principles and practices, drawing on
   Khorikov's Unit Testing and Aniche's Effective Software Testing.

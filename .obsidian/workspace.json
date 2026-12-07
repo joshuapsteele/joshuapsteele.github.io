@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/blog/a-ridiculously-helpful-markdown-tutorial.md",
+                "file": "content/blog/understanding-distributed-systems-still-matters-in-the-age.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "a-ridiculously-helpful-markdown-tutorial"
+              "title": "understanding-distributed-systems-still-matters-in-the-age"
             }
           }
         ],
@@ -209,8 +209,10 @@
       "random-note:Open random note": false
     }
   },
-  "active": "f529731350d6380b",
+  "active": "e54d7be14501a38b",
   "lastOpenFiles": [
+    "AGENTS.md",
+    "content/blog/a-ridiculously-helpful-markdown-tutorial.md",
     "public/tags/cars/page/1/index.html",
     "public/tags/cars/page/1",
     "public/tags/cars/page",
@@ -221,7 +223,6 @@
     "public/tags/how-to/page/1",
     "public/tags/how-to/page",
     "public/tags/how-to/index.html",
-    "public/tags/how-to/feed.xml",
     "node_modules/typescript/SECURITY.md",
     "content/blog/honors-grace-and-generosity.md",
     "content/pages/follow.md",
@@ -247,7 +248,6 @@
     "content/blog/cedarville-let-there-be-light-pt-2.md",
     "content/blog/cedarville-let-there-be-light-pt-1.md",
     "content/blog/cedarville-2.md",
-    "node_modules/fast-string-width/readme.md",
-    "templates/blog-post-draft.md"
+    "node_modules/fast-string-width/readme.md"
   ]
 }

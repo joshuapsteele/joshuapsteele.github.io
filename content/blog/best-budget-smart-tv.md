@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2025-01-13T14:36:09-05:00'
 description: "Why the 55-inch Hisense U6 4K is my pick for the best budget smart TV—what I paid, the research behind it, and the reviews I found most helpful."
 title: What is the Best Budget Smart TV?

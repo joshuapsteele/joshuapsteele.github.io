@@ -1,7 +1,7 @@
 ---
 TocOpen: false
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: 2025-04-09 08:49:29-04:00
 description: "Comparing an aging personal MacBook Pro with a newer work machine while thinking through what laptop specs make sense for personal development."
 draft: false

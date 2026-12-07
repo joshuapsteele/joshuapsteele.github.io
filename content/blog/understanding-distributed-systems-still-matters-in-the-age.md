@@ -4,7 +4,7 @@ date: 2026-12-07T20:32:59Z
 draft: false
 description: "Roberto Vitillo's Understanding Distributed Systems is the map I wish I'd had early in my software career, and it matters more now that AI agents write so much of the code."
 tags: ["books", "reviews", "software-engineering", "ai", "distributed-systems"]
-categories: ["productivity"]
+categories: ["technology"]
 url: /understanding-distributed-systems-still-matters-in-the-age/
 ---
 

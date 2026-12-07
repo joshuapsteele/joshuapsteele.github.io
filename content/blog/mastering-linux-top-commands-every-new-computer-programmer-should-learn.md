@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2023-03-16T17:37:01Z'
 description: "A beginner-friendly guide to essential Linux commands for new programmers learning to navigate, inspect, and manage files from the terminal."
 title: 'Mastering Linux: Top Commands Every New Computer Programmer Should Learn'

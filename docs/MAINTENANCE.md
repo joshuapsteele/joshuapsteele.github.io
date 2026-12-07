@@ -14,7 +14,7 @@ Prefer reviewed commits/PRs. `npm run deploy -- "Message"` accepts only intentio
 
 Published blog posts should have a title, date, description, explicit stable URL, category, and useful tags. Preserve old public URLs with aliases when changing slugs.
 
-Canonical categories: theology, ethics, personal, productivity, dissertation, ministry, poem, politics, and diy. The existing diy category is retained for hands-on projects/gift content rather than changing a published taxonomy URL.
+Canonical categories: theology, ethics, personal, productivity, dissertation, ministry, poem, politics, diy, and technology. The existing diy category is retained for hands-on projects/gift content rather than changing a published taxonomy URL.
 
 Use lowercase kebab-case tags, reusing vocabulary first. Usually 3–5 tags are enough; fewer is fine when only one or two fit. Do not merge meaningful low-frequency tags solely to lower the count. Use YAML block lists for new posts, matching surrounding indentation. The completed May tagging handoff is archived; track new work in the cleanup checklist.
 

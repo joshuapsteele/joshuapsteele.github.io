@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: personal
+categories: [personal, technology]
 date: '2026-05-24T15:00:00Z'
 description: I've spent thousands on my Logos library and pay for its AI features. Claude is far better. The fix is an MCP server, and Logos's licensing objection is really a solvable authorization problem.
 draft: false

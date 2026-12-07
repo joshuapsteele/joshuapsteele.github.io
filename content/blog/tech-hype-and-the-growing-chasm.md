@@ -1,7 +1,7 @@
 ---
 TocOpen: false
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: 2025-07-31 08:11:02-04:00
 description: "Meredith Whittaker's warning about the widening gap between tech-optimist stories and the tech-encumbered reality people actually inhabit."
 draft: false

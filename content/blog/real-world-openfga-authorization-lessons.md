@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: 2025-05-05
 description: Are you using OpenFGA or a Zanzibar-inspired authorization system in
   production? I'd love to hear how you're managing models and authorization data at

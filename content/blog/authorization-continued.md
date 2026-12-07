@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2025-03-07T09:16:56-05:00'
 description: "Notes from building a centralized, fine-grained authorization prototype—weighing OpenFGA, Topaz, and Permify against role- and attribute-based access control."
 tags:

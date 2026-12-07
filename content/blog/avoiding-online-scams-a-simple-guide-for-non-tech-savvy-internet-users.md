@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2023-07-25T21:24:41Z'
 description: "A simple, jargon-free guide to recognizing and avoiding online scams—how they work, the warning signs, and how to keep yourself and less tech-savvy loved ones safe."
 tags:

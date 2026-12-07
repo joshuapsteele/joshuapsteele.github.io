@@ -7,16 +7,17 @@
 #
 # This ensures compatibility with Obsidian and cleaner URLs
 
-# Target: 9 Current Categories
+# Target: 10 Current Categories
 # 1. theology - All theological content, biblical studies, church theology
 # 2. ethics - Ethics, politics, social justice, political theology
 # 3. ministry - Ministry, preaching, pastoral work, church life
 # 4. personal - Personal reflections, family, life updates
-# 5. productivity - Productivity, tools, software, professional development
+# 5. productivity - Productivity, habits, writing, personal workflow
 # 6. dissertation - Keep separate (cohesive academic series)
 # 7. poem - Poetry
 # 8. politics - Directly political posts
 # 9. diy - Hands-on projects and related gift/tool content
+# 10. technology - Software engineering, AI, authorization, consumer tech (added 2026-12)
 
 category_mapping:
   # THEOLOGY - Consolidate bible, religion, discipleship, sermons
@@ -40,12 +41,14 @@ category_mapping:
   personal: personal
   opinion: personal  # Opinion pieces are personal reflections
 
-  # PRODUCTIVITY - Consolidate software-engineering, technology, tools
+  # PRODUCTIVITY - Consolidate tools
   productivity: productivity  # Keep existing
-  software-engineering: productivity  # Note: kebab-case
-  technology: productivity
   tools: productivity
   diy: productivity  # DIY projects fit here
+
+  # TECHNOLOGY - Software engineering, AI, tech (split out of productivity 2026-12)
+  technology: technology
+  software-engineering: technology  # Note: kebab-case
 
   # DISSERTATION - Keep separate
   dissertation: dissertation
@@ -58,7 +61,7 @@ category_mapping:
   uncategorized: null  # Must manually categorize these 20 posts
   lists: personal  # List posts are generally personal
   reviews: productivity  # Product/tool reviews
-  architecture: productivity  # Architecture tools/concepts
+  architecture: technology  # Software architecture concepts
 
 # Notes:
 # - "uncategorized" (20 posts) will be manually reviewed and categorized

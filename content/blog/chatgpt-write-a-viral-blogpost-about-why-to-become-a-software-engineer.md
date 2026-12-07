@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2022-12-19T14:17:13Z'
 description: "An early ChatGPT-generated pitch for becoming a software engineer, highlighting demand, flexibility, projects, and continuous learning."
 tags:

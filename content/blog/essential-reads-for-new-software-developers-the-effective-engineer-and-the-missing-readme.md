@@ -1,6 +1,6 @@
 ---
 author: joshuapsteele
-categories: productivity
+categories: technology
 date: '2023-07-03T21:08:09Z'
 description: "Two book recommendations for new software developers: The Effective Engineer for leverage and The Missing README for surviving real engineering teams."
 tags:
