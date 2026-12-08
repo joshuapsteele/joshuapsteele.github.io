@@ -87,6 +87,33 @@
       "microblog_id": "102119429",
       "published": "2026-12-03T20:05:01+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Dgf80dKmz-k"
+    },
+    "/understanding-distributed-systems-still-matters-in-the-age/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n446vkcycw2a",
+      "canonical": "https://joshuapsteele.com/understanding-distributed-systems-still-matters-in-the-age/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/102326583"
+        },
+        {
+          "service": "mastodon",
+          "url": "https://mastodon.social/@joshuapsteele/117746954180888560"
+        },
+        {
+          "service": "bluesky",
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n446vkcycw2a"
+        },
+        {
+          "service": "threads",
+          "url": "https://www.threads.com/@joshuapsteele/post/DgqToghH_zC"
+        }
+      ],
+      "mastodon": "https://mastodon.social/@joshuapsteele/117746954180888560",
+      "microblog": "https://micro.blog/joshuapsteele/102326583",
+      "microblog_id": "102326583",
+      "published": "2026-12-07T20:32:59+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/DgqToghH_zC"
     }
   },
   "by_url": {
@@ -177,9 +204,36 @@
       "microblog_id": "102119429",
       "published": "2026-12-03T20:05:01+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Dgf80dKmz-k"
+    },
+    "https://joshuapsteele.com/understanding-distributed-systems-still-matters-in-the-age/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n446vkcycw2a",
+      "canonical": "https://joshuapsteele.com/understanding-distributed-systems-still-matters-in-the-age/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/102326583"
+        },
+        {
+          "service": "mastodon",
+          "url": "https://mastodon.social/@joshuapsteele/117746954180888560"
+        },
+        {
+          "service": "bluesky",
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n446vkcycw2a"
+        },
+        {
+          "service": "threads",
+          "url": "https://www.threads.com/@joshuapsteele/post/DgqToghH_zC"
+        }
+      ],
+      "mastodon": "https://mastodon.social/@joshuapsteele/117746954180888560",
+      "microblog": "https://micro.blog/joshuapsteele/102326583",
+      "microblog_id": "102326583",
+      "published": "2026-12-07T20:32:59+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/DgqToghH_zC"
     }
   },
-  "count": 4,
-  "generated": "2026-12-04T05:54:19.313042+00:00",
+  "count": 5,
+  "generated": "2026-12-08T02:57:20.467988+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
