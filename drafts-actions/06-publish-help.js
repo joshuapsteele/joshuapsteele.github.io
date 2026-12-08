@@ -96,6 +96,7 @@ const templates = {
             "---",
             "destination: post",
             "title: \"Working title\"",
+            "slug: \"\"",
             "draft: true",
             "tags: []",
             "categories: []",

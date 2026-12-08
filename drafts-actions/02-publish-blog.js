@@ -9,7 +9,7 @@
 // Draft format with frontmatter overrides:
 //   ---
 //   title: Override Title
-//   slug: custom-slug
+//   slug: custom-slug        (sets the filename and URL: joshuapsteele.com/custom-slug/)
 //   tags: [theology, grief]
 //   categories: [personal]
 //   draft: true
@@ -21,6 +21,9 @@
 //   Body.
 //
 // Any frontmatter field in the draft wins over prompt defaults.
+// The prompt always appears with a Slug field (prefilled from `slug:` or the title),
+// so the URL can be set at publish time. Existing posts are never overwritten
+// without a confirmation.
 // On success: draft is tagged `published` and archived.
 
 // ---------- Inline helpers (kept in sync with 00-shared-helpers.js) ----------
@@ -132,35 +135,37 @@ else {
     else {
         const body = bodyLines.join("\n").trim();
 
-        // Prompt for anything fm didn't provide.
-        const needsPrompt = !fm.tags || !fm.categories || !fm.description || (fm.draft === undefined);
+        // Always prompt so the URL slug can be confirmed or changed at publish time.
+        // Fields already set in frontmatter are not asked for again.
+        const defaultSlug = fm.slug ? slugify(fm.slug, 200) : slugify(title);
         let tags = fm.tags, categories = fm.categories, description = fm.description, isDraft = fm.draft;
+        let slug = null;
 
-        if (needsPrompt) {
-            const p = Prompt.create();
-            p.title = "Publish: Blog";
-            p.message = "Metadata for “" + title + "”";
-            if (!fm.description) p.addTextField("description", "Description", "", { placeholder: "Short summary (optional)" });
-            if (!fm.tags)        p.addTextField("tags", "Tags", "", { placeholder: "theology, grief, anglican" });
-            if (!fm.categories)  p.addTextField("categories", "Categories", "", { placeholder: "personal, theology" });
-            if (fm.draft === undefined) p.addSwitch("isDraft", "Save as draft?", false);
-            p.addButton("Publish");
-            p.addButton("Cancel", "cancel", true);
-            if (!p.show() || p.buttonPressed === "cancel") {
-                context.cancel();
-            } else {
-                if (!fm.description)       description = (p.fieldValues.description || "").trim();
-                if (!fm.tags)              tags        = p.fieldValues.tags || "";
-                if (!fm.categories)        categories  = p.fieldValues.categories || "";
-                if (fm.draft === undefined) isDraft    = !!p.fieldValues.isDraft;
-            }
+        const p = Prompt.create();
+        p.title = "Publish: Blog";
+        p.message = "Metadata for “" + title + "”\n\nURL: joshuapsteele.com/<slug>/";
+        p.addTextField("slug", "Slug", defaultSlug, { placeholder: "custom-url-slug", autocorrect: false, autocapitalization: "none" });
+        if (!fm.description) p.addTextField("description", "Description", "", { placeholder: "Short summary (optional)" });
+        if (!fm.tags)        p.addTextField("tags", "Tags", "", { placeholder: "theology, grief, anglican" });
+        if (!fm.categories)  p.addTextField("categories", "Categories", "", { placeholder: "personal, theology" });
+        if (fm.draft === undefined) p.addSwitch("isDraft", "Save as draft?", false);
+        p.addButton("Publish");
+        p.addButton("Cancel", "cancel", true);
+        if (!p.show() || p.buttonPressed === "cancel") {
+            context.cancel();
+        } else {
+            // Explicit slugs are cleaned (lowercase, a-z0-9 and hyphens) but not truncated.
+            slug = slugify((p.fieldValues.slug || "").trim() || defaultSlug, 200);
+            if (!fm.description)       description = (p.fieldValues.description || "").trim();
+            if (!fm.tags)              tags        = p.fieldValues.tags || "";
+            if (!fm.categories)        categories  = p.fieldValues.categories || "";
+            if (fm.draft === undefined) isDraft    = !!p.fieldValues.isDraft;
         }
 
-        // If prompt was cancelled, variables stay undefined/null — skip build.
-        if (title && (description !== undefined || !needsPrompt)) {
+        // slug stays null if the prompt was cancelled — skip build.
+        if (slug !== null) {
             const tagsArr       = normalizeTags(tags);
             const categoriesArr = normalizeTags(categories);
-            const slug          = fm.slug ? slugify(fm.slug) : slugify(title);
             const inReplyTo     = fm.in_reply_to || fm.reply_to || "";
             if (!slug) { app.displayErrorMessage("Could not derive a slug."); context.cancel(); }
             else {
@@ -198,6 +203,17 @@ else {
                         try { sha = JSON.parse(headResp.responseText).sha; } catch (_) {}
                     }
 
+                    // Don't silently overwrite an existing post at this slug.
+                    let proceed = true;
+                    if (sha) {
+                        const c = Prompt.create();
+                        c.title = "Post already exists";
+                        c.message = "content/blog/" + filename + " already exists (joshuapsteele.com/" + slug + "/).\n\nOverwrite it with this draft?";
+                        c.addButton("Overwrite");
+                        c.addButton("Cancel", "cancel", true);
+                        if (!c.show() || c.buttonPressed === "cancel") { proceed = false; context.cancel(); }
+                    }
+
                     const putReq = {
                         url: apiBase, method: "PUT",
                         headers: {
@@ -213,8 +229,10 @@ else {
                     };
                     if (sha) putReq.data.sha = sha;
 
-                    const resp = httpWithRetry(putReq);
-                    if (resp.statusCode === 200 || resp.statusCode === 201) {
+                    const resp = proceed ? httpWithRetry(putReq) : null;
+                    if (!resp) {
+                        // Cancelled at the overwrite check.
+                    } else if (resp.statusCode === 200 || resp.statusCode === 201) {
                         const postURL = "https://joshuapsteele.com/" + slug + "/";
                         app.setClipboard(postURL);
                         app.displaySuccessMessage(
