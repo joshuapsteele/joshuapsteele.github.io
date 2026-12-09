@@ -320,7 +320,8 @@ Unpublished writing does not live in this repo, because its Git history is publi
 - `2. AREAS/WRITE/Publishing Workflow.md` — the runbook (stages, cadence, ready check, how Claude helps)
 - `2. AREAS/WRITE/Idea Bank.md` — one-line ideas; Drafts appends here via `Idea: Save to Obsidian`
 - `2. AREAS/WRITE/Pipeline/` — one note per piece, `status: seed | drafting | ready | published | parked`
-- Pipeline notes carry `destination: post`, `description`, and `categories` properties and a `# Title` first line, so copying one into Drafts routes it through `Publish` → `Publish: Blog`.
+- Pipeline notes carry `destination: post`, `slug`, `description`, and `categories` properties and a `# Title` first line, so copying one into Drafts routes it through `Publish` → `Publish: Blog`.
+- When an agent creates a pipeline note or a Drafts post draft, it proposes a `slug`: lowercase, hyphenated, usually 3 to 6 words, no dates or filler, not already used in `content/blog/`. `Publish: Blog` uses it for the filename and `url:`, and shows it in its prompt for a last edit. Never change the slug of a published post.
 - Steele Notes issues start from the `Steele Notes: Start Issue` Drafts action (`drafts-actions/08-steele-notes-start-issue.js`) and always land in Buttondown as drafts.
 
 Agents never run `Publish` or push a post without Josh's explicit go-ahead for that piece.
