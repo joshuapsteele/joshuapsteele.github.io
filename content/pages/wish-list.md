@@ -19,6 +19,7 @@ Related: [My Someday page](/someday). Once I get something and like it, it moves
 ## Health & Fitness
 
 - [Oura Ring 5 (brushed silver)](https://www.amazon.com/dp/B0GRK44BBS?tag=joshuapsteele-20), plus the [sizing kit](https://www.amazon.com/dp/B0GRKC9NJP?tag=joshuapsteele-20) to get the size right first
+- [Panasonic ARC5 Electric Razor for Men (ES-LV65-S)](https://www.amazon.com/dp/B00JWP8F3I?tag=joshuapsteele-20)
 
 ## Tools
 
