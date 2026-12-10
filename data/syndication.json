@@ -39,6 +39,33 @@
       "microblog_id": "102049776",
       "published": "2026-12-02T16:40:07+00:00"
     },
+    "/klein-swivel-head-ratcheting-driver-review/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g",
+      "canonical": "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/102439151"
+        },
+        {
+          "service": "mastodon",
+          "url": "https://mastodon.social/@joshuapsteele/117756924520668663"
+        },
+        {
+          "service": "bluesky",
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g"
+        },
+        {
+          "service": "threads",
+          "url": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
+        }
+      ],
+      "mastodon": "https://mastodon.social/@joshuapsteele/117756924520668663",
+      "microblog": "https://micro.blog/joshuapsteele/102439151",
+      "microblog_id": "102439151",
+      "published": "2026-12-09T14:45:00+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
+    },
     "/knipex-cobra-xs-vs-pliers-wrench-xs/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
       "canonical": "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/",
@@ -156,6 +183,33 @@
       "microblog_id": "102049776",
       "published": "2026-12-02T16:40:07+00:00"
     },
+    "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/": {
+      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g",
+      "canonical": "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/",
+      "links": [
+        {
+          "service": "microblog",
+          "url": "https://micro.blog/joshuapsteele/102439151"
+        },
+        {
+          "service": "mastodon",
+          "url": "https://mastodon.social/@joshuapsteele/117756924520668663"
+        },
+        {
+          "service": "bluesky",
+          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g"
+        },
+        {
+          "service": "threads",
+          "url": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
+        }
+      ],
+      "mastodon": "https://mastodon.social/@joshuapsteele/117756924520668663",
+      "microblog": "https://micro.blog/joshuapsteele/102439151",
+      "microblog_id": "102439151",
+      "published": "2026-12-09T14:45:00+00:00",
+      "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
+    },
     "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
       "canonical": "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/",
@@ -233,7 +287,7 @@
       "threads": "https://www.threads.com/@joshuapsteele/post/DgqToghH_zC"
     }
   },
-  "count": 5,
-  "generated": "2026-12-08T02:57:20.467988+00:00",
+  "count": 6,
+  "generated": "2026-12-10T04:05:52.258107+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
