@@ -10,7 +10,7 @@ url: /klein-swivel-head-ratcheting-driver-review/
 
 Oof. I really, really wanted to like this one.
 
-I paid $30 for the [Klein Tools 14-in-1 Swivel Head Ratcheting Multi-Bit Driver](https://www.lowes.com/pd/Klein-Tools-14-in-1-Swivel-Head-Ratcheting-Multi-Bit-Driver/5019091047) at Lowe's. It's like a much more affordable version of the [Wera Zyklop Pocket Set](https://www.amazon.com/dp/B0BFQTVJCG?tag=joshuapsteele-20) (paid link), with the same nifty swivel head that can hold both bits and sockets.
+I paid $30 for the [Klein Tools 14-in-1 Swivel Head Ratcheting Multi-Bit Driver](https://www.lowes.com/pd/Klein-Tools-14-in-1-Swivel-Head-Ratcheting-Multi-Bit-Driver/5019091047) at Lowe's. It's like a much more affordable version of the [Wera Zyklop Pocket Set](https://www.amazon.com/dp/B0BFQTVJCG?tag=joshuapsteele-20), with the same nifty swivel head that can hold both bits and sockets.
 
 ![Klein Tools swivel-head ratcheting driver in my hand, with a bit extension in the head and spare bits stored in the handle, next to its packaging.](/images/blog/klein-swivel-head-ratcheting-driver.jpg)
 

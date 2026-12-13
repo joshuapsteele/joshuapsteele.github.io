@@ -14,7 +14,7 @@ atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbtpvdz
 
 Writer’s block sucks. I’m currently facing it with regard to [my dissertation](/heres-the-elevator-pitch-for-my-dissertation-proposal-scriptural-but-not-religious/) and I’ve decided to hit pause on research and writing until I regain access to my library carrell at Wheaton.
 
-Thankfully, I’ve come across some helpful advice on overcoming writer’s block in Andrew T. Le Peau’s [*Writer Better: A Lifelong Editor on Craft, Art, and Spirituality*](https://amzn.to/2ZuTZC3) (affiliate link).
+Thankfully, I’ve come across some helpful advice on overcoming writer’s block in Andrew T. Le Peau’s [*Writer Better: A Lifelong Editor on Craft, Art, and Spirituality*](https://amzn.to/2ZuTZC3).
 
 The book is *filled* with helpful and practical advice on writing, rewriting, publishing, etc. To whet your appetite, I’d like to share some of Le Peau’s tips for conquering writer’s block. These all come from chapter 7, pages. 72–80.
 

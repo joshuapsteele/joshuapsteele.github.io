@@ -61,4 +61,4 @@ Bonhoeffer considers how we might respond to Jesus if Jesus were to show up and 
 > 
 > How is this possible?
 > 
-> <cite>Dietrich Bonhoeffer, *[Discipleship](https://amzn.to/2MRo2vB)*[ (Dietrich Bonhoeffer Works, Vol. 4)](https://amzn.to/2MRo2vB), 78–80.</cite>
+> <cite>Dietrich Bonhoeffer, [*Discipleship* (Dietrich Bonhoeffer Works, Vol. 4)](https://amzn.to/2MRo2vB), 78–80.</cite>

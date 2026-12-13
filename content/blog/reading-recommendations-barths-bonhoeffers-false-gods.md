@@ -19,7 +19,7 @@ I’m in the process of compiling a reading list, and I could use your suggestio
 
 Here’s my goal: **to explore the possible relationship between Barth’s critique of the “No-God”**(Nich-Gott) **and Bonhoeffer’s critique(s) of viewing God as a “stopgap”** (Lückenbüßer) **or “working hypothesis.”**
 
-As far as primary sources go, I plan to focus on the *Romans* commentary, [Garrett Green’s recent re-translation of ](https://www.amazon.com/dp/0567031098?tag=joshuapsteele-20)[*CD*](https://www.amazon.com/dp/0567031098?tag=joshuapsteele-20)[ §17](https://www.amazon.com/dp/0567031098?tag=joshuapsteele-20), and *Letters and Papers from Prison*.
+As far as primary sources go, I plan to focus on the *Romans* commentary, [Garrett Green’s recent re-translation of *CD* §17](https://www.amazon.com/dp/0567031098?tag=joshuapsteele-20), and *Letters and Papers from Prison*.
 
 As for secondary sources, right now I’m starting the list with [Tom Greggs’ ***Theology Against Religion***](https://www.amazon.com/dp/0567104230?tag=joshuapsteele-20). I’ve read this twice now, and it has been a major inspiration for the project.
 

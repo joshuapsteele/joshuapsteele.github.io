@@ -14,7 +14,7 @@ atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbxtel6
 
 Which theological terms would make your shortlist?
 
-Here’s the list of terms found in “Jargon-Busting: A Glossary of Theological Terms,” at the back of [Alister E. McGrath’s excellent ](https://amzn.to/2MjFFF7)*[Christian Theology: An Introduction ](https://amzn.to/2MjFFF7)*[(25th Anniversary Edition)](https://amzn.to/2MjFFF7).
+Here’s the list of terms found in “Jargon-Busting: A Glossary of Theological Terms,” at the back of [Alister E. McGrath’s excellent *Christian Theology: An Introduction* (25th Anniversary Edition)](https://amzn.to/2MjFFF7).
 
 - adoptionism
 - aggiornamento

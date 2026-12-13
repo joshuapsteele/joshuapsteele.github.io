@@ -9,7 +9,7 @@ url: /white-noise-bhopal-and-the-hyperreal-fear-of-death/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydchpj3s2q"
 ---
 
-The following essay deals with the theme of the fear of death in [*White Noise*, the novel by Don DeLillo](http://amzn.to/2EgL3pA) (affiliate link).
+The following essay deals with the theme of the fear of death in [*White Noise*, the novel by Don DeLillo](http://amzn.to/2EgL3pA).
 
 ---
 

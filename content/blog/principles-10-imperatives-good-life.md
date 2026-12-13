@@ -16,7 +16,7 @@ Why write out a list of principles?
 
 For one thing, it’s my birthday. And, although I’m only in my twenties, I’m feeling a bit reflective.
 
-For another, I’ve just been given a copy of *[Principles: Life and Work](http://amzn.to/2yQpytf)*[ by Ray Dalio](http://amzn.to/2yQpytf) (affiliate link).
+For another, I’ve just been given a copy of [*Principles: Life and Work* by Ray Dalio](http://amzn.to/2yQpytf).
 
 According to Dalio (ix),
 
