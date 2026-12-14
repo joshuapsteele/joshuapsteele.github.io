@@ -1,44 +1,5 @@
 {
   "by_path": {
-    "/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23",
-      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102048998"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117717710885668446"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117717710885668446",
-      "microblog": "https://micro.blog/joshuapsteele/102048998",
-      "microblog_id": "102048998",
-      "published": "2026-12-02T16:40:07+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
-    },
-    "/how-to-change-a-flat-tire/": {
-      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102049776"
-        }
-      ],
-      "microblog": "https://micro.blog/joshuapsteele/102049776",
-      "microblog_id": "102049776",
-      "published": "2026-12-02T16:40:07+00:00"
-    },
     "/klein-swivel-head-ratcheting-driver-review/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g",
       "canonical": "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/",
@@ -65,33 +26,6 @@
       "microblog_id": "102439151",
       "published": "2026-12-09T14:45:00+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
-    },
-    "/knipex-cobra-xs-vs-pliers-wrench-xs/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
-      "canonical": "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/101990104"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117712195862661324"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117712195862661324",
-      "microblog": "https://micro.blog/joshuapsteele/101990104",
-      "microblog_id": "101990104",
-      "published": "2026-12-01T17:12:27+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
     },
     "/notes/2026-12-03-1505/": {
       "canonical": "https://joshuapsteele.com/notes/2026-12-03-1505/",
@@ -171,45 +105,6 @@
     }
   },
   "by_url": {
-    "https://joshuapsteele.com/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23",
-      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire-one-good-video-a-few-checks-and/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102048998"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117717710885668446"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3p7da6iww23"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117717710885668446",
-      "microblog": "https://micro.blog/joshuapsteele/102048998",
-      "microblog_id": "102048998",
-      "published": "2026-12-02T16:40:07+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/DgdAiismyX2"
-    },
-    "https://joshuapsteele.com/how-to-change-a-flat-tire/": {
-      "canonical": "https://joshuapsteele.com/how-to-change-a-flat-tire/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102049776"
-        }
-      ],
-      "microblog": "https://micro.blog/joshuapsteele/102049776",
-      "microblog_id": "102049776",
-      "published": "2026-12-02T16:40:07+00:00"
-    },
     "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g",
       "canonical": "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/",
@@ -236,33 +131,6 @@
       "microblog_id": "102439151",
       "published": "2026-12-09T14:45:00+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
-    },
-    "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v",
-      "canonical": "https://joshuapsteele.com/knipex-cobra-xs-vs-pliers-wrench-xs/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/101990104"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117712195862661324"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n3mqxchkmz2v"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117712195862661324",
-      "microblog": "https://micro.blog/joshuapsteele/101990104",
-      "microblog_id": "101990104",
-      "published": "2026-12-01T17:12:27+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/DgagCL-FML8"
     },
     "https://joshuapsteele.com/notes/2026-12-03-1505/": {
       "canonical": "https://joshuapsteele.com/notes/2026-12-03-1505/",
@@ -341,7 +209,7 @@
       "threads": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
     }
   },
-  "count": 7,
-  "generated": "2026-12-12T03:19:19.639315+00:00",
+  "count": 4,
+  "generated": "2026-12-14T15:35:22.526674+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
