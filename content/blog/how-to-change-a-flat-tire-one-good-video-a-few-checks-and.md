@@ -51,7 +51,7 @@ The video covers these in detail. Here's the order, with the tips that matter mo
 
 **A tire plug kit for long trips.** I also keep a [flat tire repair kit like this AUTOWN set](https://www.amazon.com/dp/B07F31J7S9?tag=joshuapsteele-20) in the car on long trips. I haven't had to use it yet. When I do, I'll start with [ChrisFix's video on fixing a flat](https://www.youtube.com/watch?v=3aQRO29ZzbE), which covers several repair methods, including plugging a tire with a similar kit. Know a plug's limits: a plug is a roadside fix for a small puncture in the tread. The tire industry says repairs should stay in the tread area and be [no bigger than 1/4 inch](https://www.ustires.org/tire-repair-basics), and AAA calls a plug [a temporary repair to get you to a tire shop](https://ww2.aaa.com/autorepair/articles/tire-plug-vs-patch-get-the-right-tire-repair), where it should get a proper plug-and-patch. A hole in the sidewall means a new tire.
 
-More of what I use around the house and garage is on my [Recommended Tools page](/resources/).
+For everything else I keep in our cars year-round and on road trips, see [What I Keep in the Car](/what-i-keep-in-the-car/). More of what I use around the house and garage is on my [Recommended Tools page](/resources/), and I recently reviewed [Klein's swivel-head ratcheting driver](/klein-swivel-head-ratcheting-driver-review/).
 
 ## If you want to go deeper
 

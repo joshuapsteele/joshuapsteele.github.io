@@ -149,6 +149,8 @@ While some may wish that Romans 13:1-7 had more to say regarding the relationshi
 
 (For a theological essay about what the Bible is and why it’s important, read [this piece.](/on-scripture/))
 
+For how this passage gets used in today's immigration debates, and what Jesus says in Matthew 25 about the stranger, read [When Romans 13 Meets Matthew 25: Immigration Ethics](/when-romans-13-meets-matthew-25-immigration-ethics/).
+
 ## Bibliography
 
 Bray, Gerald, ed. *[Ancient Christian Commentary on Scripture: Romans](http://amzn.to/2uOO1vK).* Chicago: Fitzroy Dearborn Publisher, 1998.
