@@ -27,28 +27,6 @@
       "published": "2026-12-09T14:45:00+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
     },
-    "/notes/2026-12-03-1505/": {
-      "canonical": "https://joshuapsteele.com/notes/2026-12-03-1505/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102119429"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117724180073596401"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Dgf80dKmz-k"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117724180073596401",
-      "microblog": "https://micro.blog/joshuapsteele/102119429",
-      "microblog_id": "102119429",
-      "published": "2026-12-03T20:05:01+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Dgf80dKmz-k"
-    },
     "/understanding-distributed-systems-still-matters-in-the-age/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n446vkcycw2a",
       "canonical": "https://joshuapsteele.com/understanding-distributed-systems-still-matters-in-the-age/",
@@ -132,28 +110,6 @@
       "published": "2026-12-09T14:45:00+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
     },
-    "https://joshuapsteele.com/notes/2026-12-03-1505/": {
-      "canonical": "https://joshuapsteele.com/notes/2026-12-03-1505/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102119429"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117724180073596401"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Dgf80dKmz-k"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117724180073596401",
-      "microblog": "https://micro.blog/joshuapsteele/102119429",
-      "microblog_id": "102119429",
-      "published": "2026-12-03T20:05:01+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Dgf80dKmz-k"
-    },
     "https://joshuapsteele.com/understanding-distributed-systems-still-matters-in-the-age/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n446vkcycw2a",
       "canonical": "https://joshuapsteele.com/understanding-distributed-systems-still-matters-in-the-age/",
@@ -209,7 +165,7 @@
       "threads": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
     }
   },
-  "count": 4,
-  "generated": "2026-12-14T15:35:22.526674+00:00",
+  "count": 3,
+  "generated": "2026-12-16T06:31:30.781382+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
