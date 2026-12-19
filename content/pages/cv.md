@@ -15,68 +15,77 @@ _(For a brief profile of what I'm like and what makes me tick as a worker, [read
 
 * * *
 
+## SUMMARY
+
+Software engineer working on authorization and identity at Proofpoint, currently acting tech lead for a fine-grained authorization platform built on OpenFGA. Before software I spent about a decade in ministry, editing and teaching, which is where I learned to explain complicated things to the people who have to live with them.
+
+* * *
+
 ## EXPERIENCE
 
 ### Software Engineer III - Proofpoint
 
-- July 2025 - Present
-- Recently promoted to lead complex technical initiatives and drive architectural decisions across enterprise security solutions
-- Focus areas include advanced system design, cross-team technical leadership, and strategic technology adoption including AI-assisted development practices
+- July 2025 - Present (Remote)
+- Acting technical lead (since July 2026) for an enterprise fine-grained authorization platform built on OpenFGA, which is replacing a legacy coarse-grained authorization system across several product lines. I run standups, sprint planning, retros and demos, own the product-migration work, and report status and risk to engineering leadership.
+
+AUTHORIZATION PLATFORM
+
+- Led a shadow-then-cutover migration that moved a production product onto the new authorization service with no customer impact and about 5× lower latency than the legacy system.
+- Designed and built a transactional-outbox relay (partition claiming across pods, heartbeats, Kinesis publishing) that keeps authorization data in sync with OpenFGA in real time.
+- Built AuthZEN-aligned authorization APIs (evaluation, subject and resource search) with circuit breaking and standard error mapping, plus legacy-compatible endpoints so product teams could migrate without rewriting their integrations.
+- Designed "authorization model as code": versioned OpenFGA models shipped through CI/CD (Jenkins, Harness) with end-to-end validation.
+- Traced long-standing data discrepancies between the legacy and new systems to two separate causes, then built and ran a tiered, auditable fix (in Go) with rollback and product-owner sign-off at each tier.
+
+RELIABILITY & OPERATIONS
+
+- Built the team's observability: OpenTelemetry tracing, structured JSON logging with trace correlation, standard Grafana dashboards, alert clean-up and runbooks.
+- Contributed a structured JSON log format to the company's shared Java service framework, now available to every service built on it.
+- Traced intermittent production errors to Kubernetes nodes being terminated before load-balancer draining, and worked with the platform team on the fix.
+- Productionized a large Cassandra-to-Postgres backfill with encryption at rest and audit logging, and got it through security review.
+
+LEADERSHIP & COMMUNICATION
+
+- Co-presented the platform with a senior engineering director at a company-wide technical summit (2025); present quarterly updates at org all-hands meetings.
+- Turn complex data-fix impact into decisions product owners can make (users affected, by customer tier).
+- Mentor a junior engineer every two weeks on moving from frontend to backend work, career growth and day-to-day workflow.
+- Built AI-assisted (Claude Code) workflows that automate recurring team work: daily production and staging health checks, sprint retro and planning data, and status reports.
+- In 2026: about 190 pull requests merged across 20+ repositories and about 200 code reviews for teammates.
+
+**Technologies:** Java 17, Go, PostgreSQL, Cassandra, OpenFGA, AuthZEN, AWS (Kinesis, Lambda, S3, KMS, IAM, RDS), Kubernetes/EKS, Terraform, Harness, Jenkins, OpenTelemetry, Grafana/Prometheus.
 
 ### Software Engineer II - Proofpoint
 
 - February 2023 - July 2025
 
-TECHNICAL LEADERSHIP & PROJECT MANAGEMENT
-
-- Led end-to-end design and development of major user provisioning integration project, managing technical architecture and cross-team coordination
-- Served as interim Technical Project Manager, demonstrating advanced problem-solving and constructive conflict resolution in high-stakes environments
-- Coordinated enterprise-wide upgrade efforts, leveraging domain expertise to assist multiple engineering teams
-- Drove AI adoption initiatives by collaborating with VP of Engineering on research, evaluation, and organizational rollout of AI-assisted coding tools
-
-COMMUNICATION & INNOVATION
-
-- Delivered technical presentations to 200+ colleagues on "How to Use GitHub Copilot," establishing thought leadership in AI-assisted development
-- Mentored and trained new developers, fostering technical growth and knowledge transfer across the organization
-- Expanded technical expertise by mastering new programming languages to contribute across multiple codebases
-- Enhanced system observability by improving logging infrastructure for better debugging and customer support
-- Resolved critical production issues during early access phases, taking ownership of complex debugging processes
-
-RECOGNITION & GROWTH
-
-- Earned substantial salary increase after 6 months due to exceptional performance and technical contributions
-- Established mentoring relationship with Senior Engineer, demonstrating initiative and commitment to continuous learning
+- Helped design and build a SCIM-based user provisioning integration from planning through early access and general availability. Wrote Python and bash test scripts and improved logging for development and customer support.
+- Resolved customer issues during early access and took point on a production bug.
+- Filled in as scrum master / technical project manager between project managers: ran standups, a retro and a release.
+- Worked with the VP of Engineering to evaluate AI coding assistants and present the findings to engineering leadership.
+- Taught "How to Use GitHub Copilot" to 200+ engineers in the company's pilot program.
+- Onboarded and mentored new developers, and helped other teams through framework and Java upgrades I'd already done on my own team.
+- Picked up a second language to ship changes in another team's codebase; completed AWS Solutions Architect Associate coursework and built a serverless prototype.
+- Promoted to Software Engineer III.
 
 ### Software Engineer I - Proofpoint
 
 - January 2022 - February 2023
 
-PROJECT CONTRIBUTIONS & TECHNICAL GROWTH
+- Helped finish a major user provisioning project, including debugging and migrating customers to the new system.
+- Helped plan, build, debug and launch an integration with a third-party identity provider.
+- Worked on the early planning and design of a SCIM-based provisioning project.
+- Presented "The Fundamentals of Software Testing" to engineering colleagues.
+- Promoted to Software Engineer II after 13 months.
 
-- Contributed to critical project phases of major user provisioning initiative, including debugging complex integration issues and managing client migration to new systems
-- Drove end-to-end development of significant third-party identity provider integration, participating in planning, design, implementation, and successful production launch
-- Pioneered SCIM standard implementation by contributing to planning, design, and initial development phases of new user provisioning project architecture
+### WordPress Developer (Contract) - New Wave Creative
 
-COMMUNICATION & KNOWLEDGE SHARING
-
-- Delivered technical presentation on "The Fundamentals of Software Testing" to engineering colleagues, establishing early thought leadership in testing practices
-- Demonstrated rapid learning and knowledge transfer capabilities through cross-team collaboration and technical discussions
-
-RECOGNITION & CAREER ADVANCEMENT
-
-- Achieved significant salary increase after 6 months due to outstanding technical performance and contributions
-- Earned promotion to Software Engineer II after 13 months, demonstrating exceptional professional growth and consistent high performance
-- Established foundation for advanced technical leadership through consistent delivery and collaborative problem-solving
-
-{{< callout "note" >}}
-This `/cv` page is just one of [my many "slash pages."](/slashes)
-
-**More About Me:** [About](/about) • [My Story](/my-story) • [What I'm Doing Now](/now) • [Essays](/essays) • [Sermons](/sermons) • [Philosophy of Ministry](/philosophy-of-ministry)
-{{< /callout >}}
+- July 2021 - January 2022 (Remote)
+- Designed websites and landing pages to client specifications
+- Configured WordPress plugins and page builders
+- Chose color schemes and typography, and wrote marketing copy
 
 ### Managing Editor - [Anglican Compass](https://anglicancompass.com/)
 
-- August 2018 - July 2021
+- August 2018 - September 2021
 - Grew monthly users from 10K to over 30K (300% growth)
 - Grew email list from 2K to 10K subscribers (500% growth)
 - Edited guest posts for over 100 authors
@@ -85,7 +94,7 @@ This `/cv` page is just one of [my many "slash pages."](/slashes)
 
 ### Pastor/Clergy (Anglican Priest)
 
-- [Church of the Savior](https://friendsofthesavior.org/) (Wheaton, IL); November 2019 - November 2023
+- [Church of the Savior](https://friendsofthesavior.org/) (Wheaton, IL); November 2019 - July 2021
 - Diocese: [Churches for the Sake of Others (C4SO)](https://www.c4so.org/)
 - Areas of ministry as a Deacon (see below) and then as a Priest included:
   - preaching (public speaking, teaching),
@@ -104,7 +113,7 @@ _(Note: [to read/listen to my sermons, go here](/sermons/).)_
 ### Pastor/Clergy (Anglican Deacon)
 
 - [Church of the Savior](https://friendsofthesavior.org/) (Wheaton, IL); June 2017 - November 2019
-- [St. Peter’s Anglican Church](http://stpetersbhm.org/) (Birmingham, AL); October 2016 - May 2017
+- [St. Peter’s Anglican Church](http://stpetersbhm.org/) (Birmingham, AL); October 2016 - June 2017
 
 ### Teaching / Research Assistant (Ph.D. Student)
 
@@ -134,7 +143,7 @@ _(Note: [to read/listen to my sermons, go here](/sermons/).)_
 ### Youth Pastor/Minister
 
 - [St. Peter’s Anglican Church](https://www.stpetersbhm.org/) (Birmingham, AL)
-- January 2014 - December 2016
+- October 2013 - December 2016
 - Responsibilities included:
   - Discipleship of middle school and high school youth
   - Regular teaching and preaching
@@ -145,6 +154,7 @@ _(Note: [to read/listen to my sermons, go here](/sermons/).)_
 
 ### Other Positions
 
+- **Freelance Contractor**; DepositAccounts.com; February 2017 - June 2017
 - **Student Library Aide**; Beeson Divinity School (Birmingham, AL); August 2014 - July 2016
 - **Student Media Center Worker**; Beeson Divinity School (Birmingham, AL); June 2013 - December 2013
 - **Student Grader / Teaching Assistant**; Cedarville University (Cedarville, OH); August 2012 - May 2013
@@ -156,6 +166,7 @@ _(Note: [to read/listen to my sermons, go here](/sermons/).)_
 
 ### Java Development Boot Camp; Tech Elevator
 
+- August 2021 - December 2021 (Pittsburgh, PA)
 - 14-week intensive full-stack Java boot camp for developing web applications
 - Object-Oriented Programming: Java
 - Web Application Development: HTML, CSS, JavaScript, Spring Boot, Vue.js
@@ -229,3 +240,9 @@ _(Note: [to read some of my academic essays, go here](/essays/).)_
 
 - Regional ETS Southeast
 - Birmingham, AL: 2014
+
+{{< callout "note" >}}
+This `/cv` page is just one of [my many "slash pages."](/slashes)
+
+**More About Me:** [About](/about) • [My Story](/my-story) • [What I'm Doing Now](/now) • [Essays](/essays) • [Sermons](/sermons) • [Philosophy of Ministry](/philosophy-of-ministry)
+{{< /callout >}}
