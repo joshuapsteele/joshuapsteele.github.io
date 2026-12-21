@@ -30,15 +30,15 @@ Software engineer working on authorization and identity at Proofpoint, currently
 
 AUTHORIZATION PLATFORM
 
-- Led a shadow-then-cutover migration that moved a production product onto the new authorization service with no customer impact and about 5× lower latency than the legacy system.
-- Designed and built a transactional-outbox relay (partition claiming across pods, heartbeats, Kinesis publishing) that keeps authorization data in sync with OpenFGA in real time.
-- Built AuthZEN-aligned authorization APIs (evaluation, subject and resource search) with circuit breaking and standard error mapping, plus legacy-compatible endpoints so product teams could migrate without rewriting their integrations.
-- Designed "authorization model as code": versioned OpenFGA models shipped through CI/CD (Jenkins, Harness) with end-to-end validation.
-- Traced long-standing data discrepancies between the legacy and new systems to two separate causes, then built and ran a tiered, auditable fix (in Go) with rollback and product-owner sign-off at each tier.
+- Built the shadow-comparison layer behind a shadow-then-cutover migration that moved a production product onto the new authorization service with no customer impact and about 5× lower latency than the legacy system.
+- Built the core of a transactional-outbox relay (partition claiming across pods, heartbeats, Kinesis publishing) that keeps authorization data in sync with OpenFGA in real time.
+- Implemented AuthZEN-aligned authorization endpoints (evaluation, subject and resource search) with circuit breaking and standard error mapping, and built part of a legacy-compatible API layer so product teams could migrate without rewriting their integrations.
+- Designed and built "authorization model as code": versioned OpenFGA models shipped through CI/CD (Jenkins, Harness) with end-to-end validation.
+- Traced long-standing data discrepancies between the legacy and new systems to two separate causes, then extended a teammate's Go reconciliation tool into a tiered, auditable fix with rollback and product-owner sign-off at each tier.
 
 RELIABILITY & OPERATIONS
 
-- Built the team's observability: OpenTelemetry tracing, structured JSON logging with trace correlation, standard Grafana dashboards, alert clean-up and runbooks.
+- Built much of the team's observability: OpenTelemetry tracing, structured JSON logging with trace correlation, standard Grafana dashboards, alert clean-up and runbooks.
 - Contributed a structured JSON log format to the company's shared Java service framework, now available to every service built on it.
 - Traced intermittent production errors to Kubernetes nodes being terminated before load-balancer draining, and worked with the platform team on the fix.
 - Productionized a large Cassandra-to-Postgres backfill with encryption at rest and audit logging, and got it through security review.
