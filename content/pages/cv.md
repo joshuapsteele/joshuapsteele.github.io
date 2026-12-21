@@ -167,13 +167,14 @@ _(Note: [to read/listen to my sermons, go here](/sermons/).)_
 ### Java Development Boot Camp; Tech Elevator
 
 - August 2021 - December 2021 (Pittsburgh, PA)
-- 14-week intensive full-stack Java boot camp for developing web applications
-- Object-Oriented Programming: Java
-- Web Application Development: HTML, CSS, JavaScript, Spring Boot, Vue.js
-- Database Programming: JDBC, Table Design, SQL, PostgreSQL, E/R diagrams
-- Development Tools and Techniques: Agile, Unit Testing (JUnit), Integration Testing, Unix Command Line navigation, Git, IntelliJ IDEA
-- MONEY TRANSFER CAPSTONE: RESTful API and CLI program that allows users to register, login, check balance, send/request money, and approve/reject requests. Used Java, Spring Boot, JDBC, PostgreSQL, and E/R diagrams in IntelliJ, DbVisualizer, and Postman.
-- VENDING MACHINE CAPSTONE: Employed Java, JUnit testing, and file I/O to develop a CLI vending machine that displays inventory, accepts money, dispenses items, calculates change, tracking every transaction as well as total sales.
+- 14-week full-stack Java boot camp for building web applications
+- Java and object-oriented programming
+- Web development: HTML, CSS, JavaScript, Spring Boot, Vue.js
+- Databases: JDBC, table design, SQL, PostgreSQL, E/R diagrams
+- Tools and practices: Agile, unit testing (JUnit), integration testing, Unix command line, Git, IntelliJ IDEA
+- Capstone projects:
+  - Money transfer app: RESTful API and CLI for registering, logging in, checking balances, sending and requesting money, and approving or rejecting requests (Java, Spring Boot, JDBC, PostgreSQL).
+  - Vending machine: CLI app that shows inventory, takes money, dispenses items, makes change, and logs every transaction and total sales (Java, JUnit, file I/O).
 
 ### M.A. in Theological Studies - [Wheaton College Graduate School](http://www.wheaton.edu/Graduate-School); Wheaton, IL
 
