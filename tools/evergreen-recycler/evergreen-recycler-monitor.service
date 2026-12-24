@@ -1,0 +1,11 @@
+[Unit]
+Description=Check evergreen queue and Micro.blog destination
+After=evergreen-recycler.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/evergreen-recycler
+ExecStart=/usr/bin/python3 %h/evergreen-recycler/healthcheck.py --record
+TimeoutStartSec=120
+UMask=0077
+NoNewPrivileges=true

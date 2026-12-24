@@ -118,3 +118,19 @@ ssh linklog-server 'ls -lt ~/evergreen-recycler/state/backups/'
 Download the chosen snapshot with `scp linklog-server:evergreen-recycler/state/backups/<filename> /your/local/backup/folder/`. Keep credentials separately in your password manager.
 
 To restore: stop the worker, create a backup of its current database, and copy the chosen snapshot into `state/recycler.sqlite3`, preserving owner `joshuapsteele` and mode 600. Set `RECYCLER_LIVE=0` in the server's `.env` before starting the worker and running the health check. Review restored history, resolve uncertain attempts, and check Micro.blog for posts made since the snapshot. An older snapshot loses later slot claims and cooldown updates; keep already-shared articles unapproved until they are ready to recycle again. After reviewing, restore `RECYCLER_LIVE=1`, restart the service, and resume the queue when ready.
+
+## Publishing monitor and timing trial
+
+The independent user timer runs hourly at :05. The service checks the authenticated worker, latest completed scheduled slot, unresolved attempts, current eligibility and Micro.blog configuration for the selected destination. It never calls tick or creates posts. Paused and dry-run queues report their mode without testing live delivery. Misses are evaluated against the current schedule, so a recent pause or schedule edit may explain a warning. A later acceptance clears the missed-slot warning. The check cannot confirm downstream delivery.
+
+Refresh the dashboard to see the latest private report. A check older than 90 minutes is flagged as stale. Failures exit nonzero and appear in the user journal. No email or chat alerts are sent.
+
+```sh
+ssh linklog-server 'systemctl --user list-timers evergreen-recycler-monitor.timer'
+ssh linklog-server 'journalctl --user -u evergreen-recycler-monitor -n 12 --no-pager'
+ssh linklog-server 'systemctl --user start evergreen-recycler-monitor.service'
+```
+
+Under Schedule & connection, set a trial start date to use 12:30 local time on days 15–28 and 43–56 inclusive, counting the start as day one. The regular time applies otherwise. Clear the date to stop. Existing daily claims still prevent duplicates. Use the worker history for actual times. The separate vault import helper estimates earliest slots using the regular time.
+
+To roll back, clear the trial first, stop and disable the monitor timer, then redeploy the previous application files and restart the worker. Leave production credentials and SQLite in place. Check history before restarting in a live slot.

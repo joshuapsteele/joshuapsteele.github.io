@@ -29,7 +29,7 @@ MICROPUB = 'https://micro.blog/micropub'
 FEED = 'https://joshuapsteele.com/blog/feed.json'
 DEFAULTS = {'paused': True, 'timezone': 'America/New_York', 'weekdays': [0, 2, 4],
             'time': '10:00', 'cooldown_days': 90, 'minimum_age_days': 30,
-            'grace_minutes': 60, 'destination': '', 'shuffle': False}
+            'grace_minutes': 60, 'destination': '', 'shuffle': False, 'trial_start': ''}
 LINK_TAG = '?ref=evergreen'  # Appended to shared links so analytics can count recycler visits.
 SEASON_DATE = re.compile(r'^(?:(\d{2})-(\d{2})|(easter|advent)([+-]\d{1,3})?)$')
 LOG = logging.getLogger('recycler')
@@ -151,8 +151,15 @@ def in_season(start, end, today):
 
 
 def validate_settings(value):
+    if not isinstance(value, dict):
+        raise ValueError('Invalid settings.')
+    value.setdefault('trial_start', '')
     if set(value) != set(DEFAULTS):
         raise ValueError('Invalid settings fields.')
+    if not isinstance(value['trial_start'], str):
+        raise ValueError('Use a trial start date or leave it blank.')
+    if value['trial_start']:
+        date.fromisoformat(value['trial_start'])
     ZoneInfo(value['timezone'])
     if type(value['paused']) is not bool:
         raise ValueError('Paused must be a boolean.')
@@ -283,8 +290,10 @@ class Store:
     def snapshot(self):
         with self.connect() as db:
             settings = self.settings(db)
-            article, content = self.eligible(db, settings, now_utc())
-            return {'settings': settings,
+            moment = now_utc()
+            article, content = self.eligible(db, settings, moment)
+            today = moment.astimezone(ZoneInfo(settings['timezone'])).date()
+            return {'settings': settings, 'today_time': posting_time(settings, today),
                     'articles': [dict(row, variants=json.loads(row['variants'])) for row in
                                  db.execute('SELECT * FROM articles ORDER BY published DESC')],
                     'history': [dict(row) for row in db.execute('SELECT * FROM attempts ORDER BY id DESC LIMIT 100')],
@@ -358,17 +367,31 @@ class Microblog:
             return 'uncertain', '', 'Network failure; check Micro.blog before resolving.'
 
 
+def posting_time(settings, day):
+    start = settings.get('trial_start')
+    if start and (day - date.fromisoformat(start)).days // 14 in (1, 3):
+        return '12:30'
+    return settings['time']
+
+
+def slot_start(settings, day, fold=0):
+    if day.weekday() not in settings['weekdays']:
+        return None
+    clock = datetime.strptime(posting_time(settings, day), '%H:%M').time()
+    zone = ZoneInfo(settings['timezone'])
+    local = datetime.combine(day, clock, tzinfo=zone).replace(fold=fold)
+    start = local.astimezone(UTC)
+    if start.astimezone(zone) != local:
+        return None  # Skip a nonexistent local time during spring forward.
+    return start
+
+
 def due_slot(settings, moment):
     local = moment.astimezone(ZoneInfo(settings['timezone']))
-    if local.weekday() not in settings['weekdays']:
+    start = slot_start(settings, local.date(), fold=local.fold)
+    if start is None:
         return None
-    hour, minute = map(int, settings['time'].split(':'))
-    scheduled = local.replace(hour=hour, minute=minute, second=0, microsecond=0)
-    roundtrip = scheduled.astimezone(UTC).astimezone(ZoneInfo(settings['timezone']))
-    if (roundtrip.hour, roundtrip.minute) != (hour, minute):
-        return None  # A spring-forward slot that never occurs is skipped.
-    # UTC comparison handles DST offsets; date key prevents a repeated-hour duplicate.
-    elapsed = (moment - scheduled.astimezone(UTC)).total_seconds()
+    elapsed = (moment - start).total_seconds()
     if 0 <= elapsed < settings['grace_minutes'] * 60:
         return local.date().isoformat()
     return None
@@ -450,7 +473,12 @@ def handler_for(store, admin_token):
                 mime = {'/': 'text/html', '/app.js': 'text/javascript', '/style.css': 'text/css'}[self.path]
                 self.send(200, (HERE / filename).read_text(), mime)
             elif self.path == '/api/state' and self.authorized():
-                self.send(200, store.snapshot())
+                state = store.snapshot()
+                try:
+                    state['monitor'] = json.loads((HERE / 'state/monitor.json').read_text())
+                except (OSError, ValueError):
+                    state['monitor'] = None
+                self.send(200, state)
             elif self.path != '/api/state':
                 self.send(404, {'error': 'Not found.'})
 
@@ -465,6 +493,8 @@ def handler_for(store, admin_token):
                 if not 0 < size <= 65536:
                     raise ValueError('Invalid request size.')
                 value = json.loads(self.rfile.read(size))
+                if not isinstance(value, dict):
+                    raise ValueError('Invalid request.')
                 if self.path == '/api/article':
                     store.edit_article(value)
                     result = {'ok': True}
@@ -476,7 +506,7 @@ def handler_for(store, admin_token):
                 elif self.path == '/api/import':
                     result = {'count': store.import_articles(fetch_feed())}
                 elif self.path == '/api/connection':
-                    config = Microblog(os.environ.get('MICROBLOG_TOKEN', '')).config()
+                    config = Microblog(os.environ.get('MICROBLOG_TOKEN', '')).config(value.get('destination', ''))
                     result = {'destinations': config.get('destination', [])}
                 elif self.path == '/api/resolve':
                     store.resolve(value)

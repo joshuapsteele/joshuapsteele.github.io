@@ -10,7 +10,8 @@ scp "$recycler_dir/app.py" "$recycler_dir/app.js" "$recycler_dir/index.html" \
   "$recycler_dir/healthcheck.py" "$recycler_dir/OPERATIONS.md" "$recycler_dir/enable-https.py" \
   "$recycler_host:evergreen-recycler/"
 scp "$recycler_dir/evergreen-recycler.service" \
+  "$recycler_dir/evergreen-recycler-monitor.service" "$recycler_dir/evergreen-recycler-monitor.timer" \
   "$recycler_dir/evergreen-recycler-backup.service" \
   "$recycler_dir/evergreen-recycler-backup.timer" \
   "$recycler_host:.config/systemd/user/"
-ssh "$recycler_host" 'systemctl --user daemon-reload && systemctl --user restart evergreen-recycler && systemctl --user enable --now evergreen-recycler-backup.timer && python3 evergreen-recycler/healthcheck.py'
+ssh "$recycler_host" 'systemctl --user daemon-reload && systemctl --user restart evergreen-recycler && systemctl --user enable --now evergreen-recycler-backup.timer evergreen-recycler-monitor.timer && systemctl --user start evergreen-recycler-monitor.service && python3 evergreen-recycler/healthcheck.py'

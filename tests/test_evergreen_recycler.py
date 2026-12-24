@@ -376,6 +376,63 @@ class StartupTests(unittest.TestCase):
             self.assertNotIn('secret-not-closed', str(error.exception))
 
 
+class MonitorTests(unittest.TestCase):
+    def setUp(self):
+        spec = importlib.util.spec_from_file_location('monitor', Path(app.__file__).with_name('healthcheck.py'))
+        self.monitor = importlib.util.module_from_spec(spec)
+        with patch.dict('sys.modules', {'app': app}):
+            spec.loader.exec_module(self.monitor)
+        self.settings = dict(app.DEFAULTS, paused=False, destination=DEST, weekdays=list(range(7)))
+        self.state = dict(live=True, settings=self.settings, history=[dict(slot='2026-10-11', status='accepted')],
+                          next={'article': {'id': 1}})
+        self.connection = Mock(return_value={'destinations': [{'uid': DEST}]})
+
+    def issues(self, minutes=0):
+        return self.monitor.assess(self.state, self.connection, NOW + timedelta(minutes=minutes))[1]
+
+    def test_grace_then_miss_and_recovery(self):
+        self.assertEqual(self.issues(59), [])
+        self.assertIn('missed', self.issues(60)[0])
+        self.state['history'].insert(0, dict(slot='2026-10-12', status='accepted'))
+        self.assertEqual(self.issues(61), [])
+        self.connection.assert_called_with(DEST)
+
+    def test_missing_destination_and_redacted_failure(self):
+        self.connection.return_value = {'destinations': []}
+        self.assertIn('destination', self.issues()[0])
+        self.connection.side_effect = URLError('private response')
+        self.assertIn('configuration failed', self.issues()[0])
+        self.assertNotIn('private response', str(self.issues()))
+
+    def test_pause_and_dry_run_skip_remote_checks(self):
+        self.settings['paused'] = True
+        self.assertFalse(self.issues(80))
+        self.settings['paused'] = False
+        self.state['live'] = False
+        self.assertFalse(self.issues(80))
+        self.connection.assert_not_called()
+
+    def test_blocked_empty_and_rejected(self):
+        self.state['next']['article'] = None
+        self.state['history'].insert(0, dict(slot='2026-10-12', status='rejected'))
+        self.state['history'].append(dict(slot='2026-10-10', status='uncertain'))
+        self.assertEqual(len(self.issues()), 3)
+
+    def test_trial_boundaries_and_return_to_baseline(self):
+        self.settings.update(time='09:00', trial_start='2027-01-04')
+        app.validate_settings(self.settings)
+        for day in range(-1, 58):
+            start = datetime(2027, 1, 4, 14, tzinfo=timezone.utc) + timedelta(days=day)
+            lunch = start + timedelta(hours=3, minutes=30)
+            use_lunch = 14 <= day < 28 or 42 <= day < 56
+            self.assertEqual(bool(app.due_slot(self.settings, start)), not use_lunch)
+            self.assertEqual(bool(app.due_slot(self.settings, lunch)), use_lunch)
+        self.settings['trial_start'] = ''
+        self.assertEqual(app.posting_time(self.settings, datetime(2027, 1, 18).date()), '09:00')
+        with self.assertRaises(ValueError):
+            app.validate_settings(dict(self.settings, trial_start='2027-02-30'))
+
+
 class BackupTests(unittest.TestCase):
     def test_backup_preserves_state_and_history_and_prunes_only_its_own_snapshots(self):
         spec = importlib.util.spec_from_file_location('recycler_backup', Path(app.__file__).with_name('backup.py'))

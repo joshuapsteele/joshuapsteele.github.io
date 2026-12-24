@@ -36,8 +36,15 @@ async function refresh() {
   $('#pause').textContent = state.settings.paused ? 'Resume queue' : 'Pause queue';
   $('#next-title').textContent = state.next.article?.title || 'No eligible article';
   $('#next-copy').textContent = state.next.content || 'Approve an article with a teaser to start the rotation. Age, season, expiry, and cooldown rules apply.';
+  const report = state.monitor;
+  const stale = !report || Date.now() - Date.parse(report.checked_at) > 90 * 60000;
+  const monitor = $('#monitor');
+  monitor.classList.toggle('error', stale || !report.healthy);
+  monitor.textContent = stale ? 'No recent publishing check. Check the monitor timer.' :
+    'Checked ' + new Date(report.checked_at).toLocaleString() + ' · ' +
+    (report.issues.length ? report.issues.join(' · ') : report.mode);
   const names = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-  $('#schedule-summary').textContent = state.settings.weekdays.map(d => names[d]).join(', ') + ' at ' + state.settings.time + ' · ' + state.settings.timezone + ' · ' + state.settings.cooldown_days + '-day cooldown' + (state.settings.shuffle ? ' · shuffled' : '');
+  $('#schedule-summary').textContent = state.settings.weekdays.map(d => names[d]).join(', ') + ' · ' + state.settings.time + (state.settings.trial_start ? ' (today: ' + state.today_time + ')' : '') + ' · ' + state.settings.timezone + ' · ' + state.settings.cooldown_days + '-day cooldown' + (state.settings.shuffle ? ' · shuffled' : '');
   const form = $('#settings-form');
   for (const [key, value] of Object.entries(state.settings)) {
     if (form.elements[key]) form.elements[key].value = value;
@@ -118,7 +125,7 @@ $('#import').addEventListener('click', () => action(async () => { const result =
 $('#connection').addEventListener('click', () => action(async () => { const result = await api('connection', {}); $('#connection-result').textContent = result.destinations.map(d => (d.name || d.uid) + ': ' + d.uid).join('\n') || 'No hosted destinations returned. A Micro.blog-hosted blog is required for Micropub publishing.'; }));
 $('#settings-form').addEventListener('submit', e => { e.preventDefault(); action(async () => {
   const form = e.currentTarget; const next = {...state.settings};
-  ['timezone', 'time', 'destination'].forEach(k => { next[k] = form.elements[k].value.trim(); });
+  ['timezone', 'time', 'destination', 'trial_start'].forEach(k => { next[k] = form.elements[k].value.trim(); });
   ['cooldown_days', 'minimum_age_days', 'grace_minutes'].forEach(k => { next[k] = Number(form.elements[k].value); });
   next.shuffle = form.elements.shuffle.checked;
   next.weekdays = [...$('#days').querySelectorAll('input:checked')].map(el => Number(el.value));
