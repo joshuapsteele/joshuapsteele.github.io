@@ -14,7 +14,7 @@ Keep daily posting, the 60-day cooldown, seven-day minimum age, seasonal priorit
 
 ## Follow-up
 
-Review the monitor after the next scheduled window. The local Codex failure check reviews hourly reports daily at 14:15 Eastern. It depends on the Mac being available. Verify delivery on the first incident.
+Review the monitor after the next scheduled window. Healthchecks.io handles failure and recovery email directly from hourly droplet signals. The Mac fallback is paused.
 
 ## Approved teasers
 
@@ -39,3 +39,5 @@ December 24, 2026. Deployed the monitor and optional trial control to the drople
 Local verification passed 45 Python tests and 9 JavaScript tests, shell and JavaScript syntax checks, an isolated dashboard save, and a Hugo build with disclosure and rendered-site checks. The fall-back regression test caught a missed second local hour during development. Both occurrences now use the same daily claim.
 
 December 24 follow-up. Enabled the January 4 start, checked all four block boundaries and the March 1 return, and verified 97 approvals. The hourly monitor passed with 61 attempts unchanged. Daily email triage was enabled on the Mac. No test email was sent.
+
+December 24 cutover. Healthchecks.io reported delivery after the controlled failure at 10:45 Eastern and again after the real monitor recovered at 10:46. Confirmed the Codex automation is paused. No publishing attempts were added.

@@ -123,7 +123,7 @@ To restore: stop the worker, create a backup of its current database, and copy t
 
 The independent user timer runs hourly at :05. The service checks the authenticated worker, latest completed scheduled slot, unresolved attempts, current eligibility and Micro.blog configuration for the selected destination. It never calls tick or creates posts. Paused and dry-run queues report their mode without testing live delivery. Misses are evaluated against the current schedule, so a recent pause or schedule edit may explain a warning. A later acceptance clears the missed-slot warning. The check cannot confirm downstream delivery.
 
-Refresh the dashboard to see the latest private report. A check older than 90 minutes is flagged as stale. Failures exit nonzero and appear in the user journal. The droplet sends no mail. A separate Codex automation on the Mac checks the previous 24 hours daily at 14:15 Eastern and emails failures via Gmail.
+Refresh the dashboard to see the latest private report. A check older than 90 minutes is flagged as stale. Failures exit nonzero and appear in the user journal. The droplet signals Healthchecks.io directly. The Evergreen Recycler check emails on failure and recovery. An explicit failure marks it down immediately. Silence triggers an alert 75 minutes after the last success. The Mac automation is paused.
 
 ```sh
 ssh linklog-server 'systemctl --user list-timers evergreen-recycler-monitor.timer'
@@ -137,7 +137,7 @@ To roll back, clear the trial first, stop and disable the monitor timer, then re
 
 ### Healthchecks.io handoff
 
-The optional integration uses python3-cryptography on the droplet. Configure one check for an hourly period and 15 minutes of grace, with down and recovery emails enabled. Install its private UUID ping URL only through the hidden prompt:
+The active integration uses python3-cryptography on the droplet. Configure one check for an hourly period and 15 minutes of grace, with down and recovery emails enabled. Install its private UUID ping URL only through the hidden prompt:
 
 ```sh
 ssh -t linklog-server 'cd evergreen-recycler && python3 healthchecks_ping.py --configure'
@@ -146,4 +146,4 @@ ssh linklog-server 'systemctl --user start evergreen-recycler-monitor.service'
 
 The prompt seals the URL in state/healthchecks.enc using a key derived from the server dashboard key. Reconfigure after rotating that key. Keep the encrypted state private. Each recorded monitor run sends an empty HTTPS POST for success or failure. Manual checks without --record send nothing. Missed signals cover a stopped timer or unreachable server. The dashboard still shows local results even when notification delivery fails.
 
-For an authorized delivery test, establish a healthy signal first, run healthchecks_ping.py --test-failure on the droplet, verify the down notification, then start the real monitor again and verify the recovery notification. Neither step invokes the publishing worker. Keep the Mac fallback until both emails are confirmed.
+For an authorized delivery test, establish a healthy signal first, run healthchecks_ping.py --test-failure on the droplet, verify the down notification, then start the real monitor again and verify the recovery notification. Neither step invokes the publishing worker. Verify each delivery under Integrations before the next signal replaces the last notification status.
