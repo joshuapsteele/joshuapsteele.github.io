@@ -134,3 +134,16 @@ ssh linklog-server 'systemctl --user start evergreen-recycler-monitor.service'
 Under Schedule & connection, set a trial start date to use 12:30 local time on days 15–28 and 43–56 inclusive, counting the start as day one. The regular time applies otherwise. Clear the date to stop. Existing daily claims still prevent duplicates. Use the worker history for actual times. The separate vault import helper uses the production slot calculator, including trial dates.
 
 To roll back, clear the trial first, stop and disable the monitor timer, then redeploy the previous application files and restart the worker. Leave production credentials and SQLite in place. Check history before restarting in a live slot.
+
+### Healthchecks.io handoff
+
+The optional integration uses python3-cryptography on the droplet. Configure one check for an hourly period and 15 minutes of grace, with down and recovery emails enabled. Install its private UUID ping URL only through the hidden prompt:
+
+```sh
+ssh -t linklog-server 'cd evergreen-recycler && python3 healthchecks_ping.py --configure'
+ssh linklog-server 'systemctl --user start evergreen-recycler-monitor.service'
+```
+
+The prompt seals the URL in state/healthchecks.enc using a key derived from the server dashboard key. Reconfigure after rotating that key. Keep the encrypted state private. Each recorded monitor run sends an empty HTTPS POST for success or failure. Manual checks without --record send nothing. Missed signals cover a stopped timer or unreachable server. The dashboard still shows local results even when notification delivery fails.
+
+For an authorized delivery test, establish a healthy signal first, run healthchecks_ping.py --test-failure on the droplet, verify the down notification, then start the real monitor again and verify the recovery notification. Neither step invokes the publishing worker. Keep the Mac fallback until both emails are confirmed.

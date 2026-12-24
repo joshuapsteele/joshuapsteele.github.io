@@ -5,6 +5,7 @@ from datetime import timedelta
 import json
 import os
 from pathlib import Path
+import sys
 import time
 from urllib.error import URLError
 from urllib.request import Request, urlopen
@@ -94,6 +95,11 @@ def main():
         temporary = ROOT / 'state/monitor.tmp'
         temporary.write_text(output)
         temporary.replace(ROOT / 'state/monitor.json')
+        if (ROOT / 'state/healthchecks.enc').exists():
+            from healthchecks_ping import deliver
+            if not deliver(result['healthy']):
+                print('Healthchecks.io delivery unsuccessful. Inspect the integration.', file=sys.stderr)
+                return 1
     return 0 if result['healthy'] else 1
 
 
