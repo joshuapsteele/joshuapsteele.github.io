@@ -7,18 +7,18 @@ Started December 24, 2026. Production runs on the droplet. Hugo deployment is se
 Keep daily posting, the 60-day cooldown, seven-day minimum age, seasonal priority, shuffle and the existing evergreen attribution tag. No variant tracking. In the 35 completed tagged shares through December 17, the median was four views. The top three articles drew 66 of 197 views. Five observations per weekday give little reason to drop weekends.
 
 1. Detect configuration failures, destination mismatch, missed or rejected slots, blocked queues and empty inventory. Run independently of the worker. Show the latest check on the authenticated dashboard. Keep secrets and article text out of reports. Never retry a post from the monitor.
-2. Compare morning and lunch in four 14-day blocks. Proposed start January 4, 2027, Eastern time. Use 09:00 on Jan 4–17 and Feb 1–14, 12:30 on Jan 18–31 and Feb 15–28. Return to the regular time March 1. Keep one claim per day. Leave the experiment off until its dates are confirmed.
+2. Compare morning and lunch in four 14-day blocks. Start January 4, 2027, Eastern time. Use 09:00 on Jan 4–17 and Feb 1–14, 12:30 on Jan 18–31 and Feb 15–28. Return to the regular time March 1. Keep one claim per day. Josh confirmed the dates on December 24. The trial is enabled.
 3. Compare tagged views per article over the first two calendar days using the same Tinylytics time zone throughout. Count zeroes, report missed slots separately, compare median and mean by block, and repeat without the top three. Check seasonal mix and weekend balance. Keep mornings unless both lunch blocks improve the median and the result survives the outlier check. Treat the results as exploratory.
 4. Grow from 81 year-round approvals toward 120–150 in reviewed batches. Start with essays about church and public ethics. Write three distinct, standalone teasers per article. Lead with a specific claim, question or personal stake. Keep the archive varied. Preserve seasonal slots and defer any Sunday preference until after the timing comparison. Require Josh's approval of exact text before loading.
 5. Verify with simulated failures, timing boundaries, regression tests, a verified backup, and read-only production checks. Compare the last accepted slot, approvals and settings before and after deployment. No live test post.
 
 ## Follow-up
 
-Review the monitor after the next scheduled window. Choose a notification destination before enabling any external messages. The server journal and dashboard alone cannot report a droplet outage.
+Review the monitor after the next scheduled window. The local Codex failure check reviews hourly reports daily at 14:15 Eastern. It depends on the Mac being available. Verify delivery on the first incident.
 
-## Drafts for Josh’s review
+## Approved teasers
 
-These two pieces deal with sensitive theological and pastoral questions. Both passed the live dry run on December 24. Neither is queued. The second explicitly dates the original plea to stay in church. Review whether it still represents your advice.
+These two pieces deal with sensitive theological and pastoral questions. Both passed the live dry run on December 24. Josh approved both on December 24. The live read-back matched all six teasers.
 
 <https://joshuapsteele.com/the-bible-is-clear/>
 
@@ -34,6 +34,8 @@ These two pieces deal with sensitive theological and pastoral questions. Both pa
 
 ## Deployment record
 
-December 24, 2026. Deployed the monitor and optional trial control to the droplet. The trial is off. The worker and hourly timer are active. The first monitor run passed at 09:54 Eastern. A verified database snapshot and previous app files are under ~/evergreen-recycler/state/before-monitor-20261224T145410 on the droplet. Settings, library and attempt checksums matched before and after. The last accepted post remained December 24. The public dashboard served the tested script and unauthenticated state requests returned 401.
+December 24, 2026. Deployed the monitor and optional trial control to the droplet. The trial was initially off. The worker and hourly timer are active. The first monitor run passed at 09:54 Eastern. A verified database snapshot and previous app files are under ~/evergreen-recycler/state/before-monitor-20261224T145410 on the droplet. Settings, library and attempt checksums matched before and after. The last accepted post remained December 24. The public dashboard served the tested script and unauthenticated state requests returned 401.
 
 Local verification passed 45 Python tests and 9 JavaScript tests, shell and JavaScript syntax checks, an isolated dashboard save, and a Hugo build with disclosure and rendered-site checks. The fall-back regression test caught a missed second local hour during development. Both occurrences now use the same daily claim.
+
+December 24 follow-up. Enabled the January 4 start, checked all four block boundaries and the March 1 return, and verified 97 approvals. The hourly monitor passed with 61 attempts unchanged. Daily email triage was enabled on the Mac. No test email was sent.
