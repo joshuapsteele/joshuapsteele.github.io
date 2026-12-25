@@ -1,32 +1,5 @@
 {
   "by_path": {
-    "/klein-swivel-head-ratcheting-driver-review/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g",
-      "canonical": "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102439151"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117756924520668663"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117756924520668663",
-      "microblog": "https://micro.blog/joshuapsteele/102439151",
-      "microblog_id": "102439151",
-      "published": "2026-12-09T14:45:00+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
-    },
     "/running-shoes-and-recovery/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4t2rlnfhdvw",
       "canonical": "https://joshuapsteele.com/running-shoes-and-recovery/",
@@ -83,33 +56,6 @@
     }
   },
   "by_url": {
-    "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g",
-      "canonical": "https://joshuapsteele.com/klein-swivel-head-ratcheting-driver-review/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102439151"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117756924520668663"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4amljsthd2g"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117756924520668663",
-      "microblog": "https://micro.blog/joshuapsteele/102439151",
-      "microblog_id": "102439151",
-      "published": "2026-12-09T14:45:00+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Dgu1zq-EYTA"
-    },
     "https://joshuapsteele.com/running-shoes-and-recovery/": {
       "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4t2rlnfhdvw",
       "canonical": "https://joshuapsteele.com/running-shoes-and-recovery/",
@@ -165,7 +111,7 @@
       "threads": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
     }
   },
-  "count": 3,
-  "generated": "2026-12-23T05:54:31.236252+00:00",
+  "count": 2,
+  "generated": "2026-12-25T23:56:44.460122+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
