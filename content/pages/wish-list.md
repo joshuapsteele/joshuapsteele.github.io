@@ -19,7 +19,6 @@ Related: [My Someday page](/someday). Once I get something and like it, it moves
 ## Health & Fitness
 
 - [Oura Ring 5 (brushed silver)](https://www.amazon.com/dp/B0GRK44BBS?tag=joshuapsteele-20), plus the [sizing kit](https://www.amazon.com/dp/B0GRKC9NJP?tag=joshuapsteele-20) to get the size right first
-- [Panasonic ARC5 Electric Razor for Men (ES-LV65-S)](https://www.amazon.com/dp/B00JWP8F3I?tag=joshuapsteele-20)
 
 ## Tools
 
@@ -36,16 +35,12 @@ Related: [My Someday page](/someday). Once I get something and like it, it moves
 
 ## Everyday Carry (EDC)
 
-- [Leatherman ARC multitool](https://www.leatherman.com/products/arc)
 - Flat EDC flashlight with green beam and UV: [ThruNite Coreforge Defender](https://www.amazon.com/dp/B0GN39BRW8?tag=joshuapsteele-20) or [OLIGHT ArkPro Ultra](https://www.amazon.com/dp/B0GHR5DXFC?tag=joshuapsteele-20)
-- [OLIGHT Oclip 2 Pro clip-on light](https://www.amazon.com/dp/B0H9DH72QW?tag=joshuapsteele-20)
-- [OLIGHT iMini 2 keychain flashlight](https://www.amazon.com/dp/B0CZ7DQGC8?tag=joshuapsteele-20)
 - [WORKPRO 4-piece mini pliers set](https://www.amazon.com/dp/B0GFD5PDFD?tag=joshuapsteele-20) (or individually: the [4-inch slip joint](https://www.amazon.com/dp/B0GFD7PD77?tag=joshuapsteele-20) and [4.5-inch long nose slip joint](https://www.amazon.com/dp/B0GFD3ZFYD?tag=joshuapsteele-20) pliers)
 
 ## Hobbies, Tech, etc.
 
 - 3D printer: [Bambu Lab P2S](https://us.store.bambulab.com/products/p2s) (enclosed, for functional parts in PETG/ASA) or [Bambu Lab A1](https://us.store.bambulab.com/products/a1) (cheaper, open-frame, mostly PLA)
-- [JoGo coffee brewing straw](https://jogostraw.com/collections/jogo/products/jogo-the-coffee-brewing-straw)
 - Electric guitar, amp, and pedals: [Yamaha GigMaker set](https://www.sweetwater.com/store/detail/GigMakEGBk--yamaha-gigmaker-electric-guitar-pack-black)
 
 ## Books
@@ -56,8 +51,6 @@ Mostly working on reading the books I already own, but these are on the list:
 - [*National Geographic Family Reference Atlas*](https://www.amazon.com/dp/1426221444?tag=joshuapsteele-20) (5th edition)
 - [*History of the World Map by Map*](https://www.amazon.com/dp/0744084962?tag=joshuapsteele-20) (DK)
 - [*The Book: The Ultimate Guide to Rebuilding a Civilization*](https://www.amazon.com/dp/B0CJCKGRW1?tag=joshuapsteele-20) (Hungry Minds)
-- Rob Walker, [*The Art of Noticing*](https://www.amazon.com/dp/0525521240?tag=joshuapsteele-20)
-- Matthew B. Crawford, [*Shop Class as Soulcraft*](https://www.amazon.com/dp/0143117467?tag=joshuapsteele-20)
 
 ## Other, Someday/Maybe
 
@@ -72,4 +65,4 @@ Mostly working on reading the books I already own, but these are on the list:
 
 * * *
 
-Last updated 2026-11-30
+Last updated 2026-12-25
