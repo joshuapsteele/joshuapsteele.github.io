@@ -69,6 +69,12 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 - Hand Truck: [Harbor Freight 800 lb. Capacity Hand Truck](https://www.harborfreight.com/material-handling/hand-trucks-carts-dollies/800-lb-capacity-hand-truck-58294.html)
 - Also in the shop: router, workbench, extension ladder, wheelbarrow, post hole digger, chalk line, and calipers
 
+## Everyday Carry (EDC)
+
+- [Leatherman ARC multitool](https://www.leatherman.com/products/arc)
+- [OLIGHT OClip 2 Pro clip-on light](https://www.amazon.com/dp/B0H9DH72QW?tag=joshuapsteele-20)
+- [OLIGHT iMini 2 keychain flashlight](https://www.amazon.com/dp/B0CZ7DQGC8?tag=joshuapsteele-20)
+
 ## Home
 
 - Coffee Maker: [OXO 9-Cup Coffee Maker](https://www.oxo.com/barista-brain-9-cup-coffee-maker.html)
