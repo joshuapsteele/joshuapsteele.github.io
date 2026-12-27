@@ -26,33 +26,6 @@
       "microblog_id": "102877039",
       "published": "2026-12-16T22:44:23+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/DhBug_2HSD7"
-    },
-    "/what-i-keep-in-the-car/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4fyoerzdaux",
-      "canonical": "https://joshuapsteele.com/what-i-keep-in-the-car/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102598524"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117769034214002680"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4fyoerzdaux"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117769034214002680",
-      "microblog": "https://micro.blog/joshuapsteele/102598524",
-      "microblog_id": "102598524",
-      "published": "2026-12-11T18:00:49+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
     }
   },
   "by_url": {
@@ -82,36 +55,9 @@
       "microblog_id": "102877039",
       "published": "2026-12-16T22:44:23+00:00",
       "threads": "https://www.threads.com/@joshuapsteele/post/DhBug_2HSD7"
-    },
-    "https://joshuapsteele.com/what-i-keep-in-the-car/": {
-      "bluesky": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4fyoerzdaux",
-      "canonical": "https://joshuapsteele.com/what-i-keep-in-the-car/",
-      "links": [
-        {
-          "service": "microblog",
-          "url": "https://micro.blog/joshuapsteele/102598524"
-        },
-        {
-          "service": "mastodon",
-          "url": "https://mastodon.social/@joshuapsteele/117769034214002680"
-        },
-        {
-          "service": "bluesky",
-          "url": "https://bsky.app/profile/did:plc:fz4b2acwzs7snxpro4gzv7hs/post/3n4fyoerzdaux"
-        },
-        {
-          "service": "threads",
-          "url": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
-        }
-      ],
-      "mastodon": "https://mastodon.social/@joshuapsteele/117769034214002680",
-      "microblog": "https://micro.blog/joshuapsteele/102598524",
-      "microblog_id": "102598524",
-      "published": "2026-12-11T18:00:49+00:00",
-      "threads": "https://www.threads.com/@joshuapsteele/post/Dg0WPueFu5O"
     }
   },
-  "count": 2,
-  "generated": "2026-12-25T23:56:44.460122+00:00",
+  "count": 1,
+  "generated": "2026-12-27T16:05:56.697196+00:00",
   "source": "https://micro.blog/posts/joshuapsteele"
 }
