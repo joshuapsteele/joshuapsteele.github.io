@@ -6,7 +6,7 @@ description: Since buying our first house about a year ago, I've gotten really i
   DIY home repair, home improvement, etc.
 tags:
 - tools
-title: Diagnostic Toos for Homeowners
+title: Diagnostic Tools for Homeowners
 url: /diagnostic-tools-for-homeowners/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydblc2po2k"
 ---
@@ -19,7 +19,7 @@ Speaking of tools, I've been thinking about diagnostic tools that would be helpf
 
 - Smoke detectors (I got mine from [Home Depot](https://www.homedepot.com/b/Electrical-Fire-Safety-Smoke-Detectors/N-5yc1vZbmh8), Kidde brand)
 - Carbon monoxide detectors (I got mine from [Home Depot](https://www.homedepot.com/b/Electrical-Fire-Safety-Carbon-Monoxide-Detectors/N-5yc1vZbmgk), Kidde brand)
-- Non-contact voltage tester ([this one from Klein Tools](https://www.homedepot.com/b/Electrical-Fire-Safety-Carbon-Monoxide-Detectors/N-5yc1vZbmgk))
+- Non-contact voltage tester ([this one from Klein Tools](https://www.amazon.com/dp/B08DQMX7YF?tag=joshuapsteele-20))
 - Wall scanner / stud finder (like [this one](https://amzn.to/40AwR3P))
 - Measuring tools 
     - [measuring tape](https://www.homedepot.com/p/Stanley-25-ft-PowerLock-Tape-Measure-33-425D/100019154)
