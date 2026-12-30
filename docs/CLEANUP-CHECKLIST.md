@@ -29,6 +29,7 @@ Current baseline: [October audit](AUDIT-2026-10-12.md). Procedures: [maintenance
 ## Completed in the 12-week test (Phase 3)
 
 - [x] Posts share their first locally hosted image of at least 600 x 315; posts without one use the default social card. `images` in front matter overrides this (`layouts/partials/templates/_funcs/get-page-images.html`). The rendered-site check now confirms sharing images exist.
+- [x] Shortened the flat tire and Hyper Tough titles to under 60 characters; URLs unchanged. The other eight most-read posts keep their titles.
 - [x] Added the `Photo: Add to Post` Drafts action (`drafts-actions/09-add-photo.js`) with tests; tested on an iPhone.
 
 ## Completed in the 2027 front-door work

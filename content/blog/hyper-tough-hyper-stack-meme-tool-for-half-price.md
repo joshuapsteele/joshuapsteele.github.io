@@ -5,7 +5,7 @@ date: 2026-11-20T08:00:00-05:00
 description: "Walmart's Hyper Tough Hyper Stack 52-piece socket and bit set looks a lot like Harbor Freight's ICON \"Meme Tool 2.0\" for half the price. Here's how the two compare."
 draft: false
 showToc: false
-title: "The Meme Tool for Half Price? Walmart's Hyper Tough Hyper Stack 52-Piece Socket Set"
+title: "Hyper Tough Hyper Stack: The Meme Tool for Half Price?"
 url: /hyper-tough-hyper-stack-meme-tool-for-half-price/
 tags:
   - edc

@@ -1,5 +1,5 @@
 ---
-title: "How to Change a Flat Tire: One Good Video, a Few Checks, and the Tools I Keep in the Car"
+title: "How to Change a Flat Tire (and What to Keep in the Car)"
 date: 2026-12-02T16:40:07Z
 draft: false
 description: "The best video I know for learning to change a flat tire, the checks to do before you need it, and the tools I keep in the car."
