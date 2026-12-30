@@ -3,14 +3,14 @@ aliases:
 - /portfolio
 author: joshuapsteele
 categories: ministry
-description: Learn more about Joshua P. Steele
+description: "Joshua P. Steele: pastor-turned-programmer, dad, DIYer, and runner near Toledo, Ohio."
 guid: https://joshuapsteele.com/?page_id=40142
 showToc: false
 title: About
 url: /about
 ---
 
-I'm Josh Steele, a software engineer, writer, husband, father, and former Anglican priest trying to follow Jesus with honesty, curiosity, and care.
+I'm Joshua P. Steele: dad, DIYer, runner, and a software engineer in the Toledo area. I used to be a pastor (long story). These days I write about what I've found helpful for ordinary life: [the tools and projects around the house](/diy/), the systems that keep a busy family running, [my slow comeback as a runner](/running-shoes-and-recovery/), and now and then the bigger questions about faith and how to live well. If something here helps you, [Steele Notes](/follow/) is the best way to get the next one.
 
 Professionally, I work on backend systems in the Identity and Access Management (IAM) space for a cybersecurity company. Most of my day-to-day work lives around Java, SQL, Python, distributed systems, debugging, and the human work of making technical decisions with other people. Here's my [LinkedIn](https://www.linkedin.com/in/joshuapsteele/) and my [CV](/cv/), if you'd like the professional version.
 
@@ -20,7 +20,7 @@ Before pivoting to tech, I spent years studying theology and serving in (Anglica
 
 After a long time away for school, ministry, and work, I'm back in Ohio, where I live with my wife and our three young children.
 
-I write here about theology, ethics, productivity, technology, books, tools, DIY projects, and whatever else I'm trying to understand. The through-line is pretty simple: I care about truthful thinking, practical wisdom, and making things a little more humane.
+I also write here about theology, ethics, technology, books, and whatever else I'm trying to understand. The through-line is pretty simple: I care about truthful thinking, practical wisdom, and making things a little more humane.
 
 {{< callout "note" >}}
 This `/about` page is just one of [my many "slash pages."](/slashes)
@@ -42,6 +42,7 @@ Good starting points:
 
 - My [**/cv**](/cv/) and [LinkedIn profile](https://www.linkedin.com/in/joshuapsteele/)
 - My [**/blog**](/blog/)
+- My best [tool and **/diy** posts](/diy/)
 - My shorter [**/notes**](/notes/)
 - The [**/resources**](/resources/) and [**/uses**](/uses/) pages
 - What I'm up to [**/now**](/now/)

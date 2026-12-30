@@ -14,7 +14,7 @@ taxonomies:
   category: categories
   tag: tags
 params:
-  description: Josh Steele is a software engineer, writer, husband, father, and former Anglican priest near Toledo, Ohio. He writes about theology, ethics, technology, books, tools, DIY projects, and the practical work of living.
+  description: Joshua P. Steele is a pastor-turned-programmer, dad, DIYer, and runner near Toledo, Ohio, sharing the tools, projects, books, and ideas he's found helpful.
   standardSitePublicationUri: at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.publication/3mpycrniluq2y
   env: production
   defaultTheme: auto
@@ -63,79 +63,18 @@ params:
   profileMode:
     enabled: true
     title: "Joshua P. Steele"
-    subtitle: "I solve problems with a heart for people and an eye for detail."
+    subtitle: "Pastor-turned-programmer. Dad, DIYer, runner. Sharing what I've found helpful."
     imageUrl: "/images/headshot.jpg" # optional
     imageTitle: "Joshua P. Steele" # optional
     imageWidth: 160 # custom size
     imageHeight: 160 # custom size
     buttons:
-      # Primary buttons (always visible)
-      - name: About 👤
-        url: "/about/"
-      - name: Blog ✍️
+      - name: Tools and DIY
+        url: "/diy/"
+      - name: Blog
         url: "/blog/"
-      - name: Notes 📝
-        url: "/notes/"
-      - name: Follow 👣
-        url: "/follow/"
-      - name: Contact 📬
-        url: "/contact/"
-      - name: CV 📋
-        url: "/cv/"
-      - name: Links 🔗
-        url: "https://links.joshuapsteele.com"
-      - name: Now ⏳
-        url: "/now/"
-      - name: Popular 🔥
-        url: "/popular/"
-      - name: Resources 📚
-        url: "/resources/"
-      - name: Search 🔎
-        url: "/search/"
-      - name: Uses 🧰
-        url: "/uses/"
-    moreButtons:
-      # Secondary buttons (hidden by default)
-      - name: Blogroll 📇
-        url: "/blogroll/"
-      - name: Bookmarks 📚
-        url: "/bookmarks/"
-      - name: Categories 🗂️
-        url: "/categories/"
-      - name: Carry (EDC) 🎒
-        url: "/carry/"
-      - name: Chipotle 🌯
-        url: "/chipotle/"
-      - name: Defaults ⚙️
-        url: "/defaults/"
-      - name: Ideas 💡
-        url: "/ideas/"
-      - name: Interests 🎨
-        url: "/interests/"
-      - name: Lists 🗒️
-        url: "/lists/"
-      - name: Nope 🚫
-        url: "/nope/"
-      - name: Pages 📄
-        url: "/slashes/"
-      - name: POSSE 🌐
-        url: "/posse/"
-      - name: Questions 🤨
-        url: "/questions/"
-      - name: Resist ✊
-        url: "/resist/"
-      - name: Save 💾
-        url: "/save/"
-      - name: Someday 🗓️
-        url: "/someday/"
-      - name: Tags 🏷️
-        url: "/tags/"
-      - name: TIL 🆕
-        url: "/til/"
-      - name: Wish List 🎁
-        url: "/wish-list/"
-      - name: Yep ✅
-        url: "/yep/"
+      - name: About
+        url: "/about/"
   socialIcons: # optional
     - name: Mastodon
       url: "https://mastodon.social/@joshuapsteele"
@@ -192,18 +131,22 @@ menu:
     - name: About
       url: /about/
       weight: 1
-    - name: Notes
-      url: /notes/
+    - name: DIY
+      identifier: tools-and-diy # "DIY" alone is ambiguous with the category page
+      url: /diy/
       weight: 2
     - name: Blog
       url: /blog/
       weight: 3
-    - name: Contact
-      url: /contact/
+    - name: Notes
+      url: /notes/
       weight: 4
     - name: Resources
       url: /resources/
       weight: 5
+    - name: Contact
+      url: /contact/
+      weight: 7
     - name: Search
       url: /search?
       weight: 6

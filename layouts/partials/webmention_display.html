@@ -10,12 +10,7 @@
   <div id="webmentions-container">
     <!-- Webmentions will be inserted here by JavaScript -->
   </div>
-  <div id="webmentions-none" class="webmentions-empty-state" style="display: none;">
-    <p class="empty-state-message">No interactions yet. Be the first to respond!</p>
-    <p class="empty-state-explanation">
-      Replies from Micro.blog and supported webmention sources will appear here. Mastodon replies may also appear when Micro.blog can connect them to this post.
-    </p>
-  </div>
+  <p id="webmentions-none" class="webmentions-empty-state" style="display: none;">No replies yet. Use any of the buttons above to be the first.</p>
 </div>
 
 {{- $script := resources.Get "js/webmentions.js" | resources.Minify | resources.Fingerprint -}}

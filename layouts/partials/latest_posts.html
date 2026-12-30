@@ -1,0 +1,20 @@
+{{- /* Newest blog posts for the homepage. Params: limit */ -}}
+{{- $posts := where site.RegularPages "Section" "blog" -}}
+{{- $posts = where $posts "Params.hiddenInHomeList" "!=" "true" -}}
+{{- with first (.limit | default 5) $posts.ByDate.Reverse }}
+<section class="latest-posts">
+  <h2>Latest posts</h2>
+  <ul>
+    {{- range . }}
+    <li>
+      <a href="{{ .Permalink }}">{{ .Title }}</a>
+      {{- with .Description }}
+      <p>{{ . }}</p>
+      {{- end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    </li>
+    {{- end }}
+  </ul>
+  <p class="latest-posts-more"><a href="/blog/">See all posts</a></p>
+</section>
+{{- end }}

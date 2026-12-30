@@ -55,6 +55,11 @@
   {{- partial "toc.html" . }}
   {{- end }}
 
+  {{- /* Very long posts bury the signup form, so point to it early. */ -}}
+  {{- if and (eq .Section "blog") (gt .WordCount 2500) }}
+  <p class="early-signup">I also send <a href="#steele-notes">Steele Notes</a>, an email with new posts and other things I've found helpful.</p>
+  {{- end }}
+
   {{- $content := .Content -}}
   {{- if $content }}
   <div class="post-content e-content">
@@ -86,11 +91,11 @@
   {{- partial "newsletter_signup.html" (dict "heading" "Get Steele Notes by email" "blurb" "New posts and other things I've found helpful, sent to your inbox. Unsubscribe anytime." "id" "bd-email-post") }}
   {{- end }}
 
+  {{- partial "connected_notes.html" . -}}
+
   {{- partial "respond_links.html" . -}}
 
   {{- partial "webmention_display.html" . -}}
-
-  {{- partial "connected_notes.html" . -}}
 
   {{- partial "popular_posts.html" (dict "context" . "limit" 5 "showHits" false "heading" "Popular Posts" "currentPath" .RelPermalink) -}}
 

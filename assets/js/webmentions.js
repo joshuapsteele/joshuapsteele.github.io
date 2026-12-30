@@ -33,6 +33,9 @@
       const mentions = dedupeMentions(successful.flatMap(result => result.mentions));
       if (mentions.length === 0) {
         none.style.display = "block";
+        if (heading) heading.style.display = "none";
+        const section = document.getElementById("webmentions");
+        if (section) section.classList.add("is-empty");
         return;
       }
 

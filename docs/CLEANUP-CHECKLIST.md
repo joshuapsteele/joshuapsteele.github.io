@@ -26,6 +26,14 @@ Current baseline: [October audit](AUDIT-2026-10-12.md). Procedures: [maintenance
 - [ ] Consider splitting extended CSS by feature when next editing those features. Keep the current cascade and `custom.css` entry point for now; removing its duplicate load already addresses the runtime issue.
 - [ ] Revisit Obsidian workspace/plugin tracking only if repository churn outweighs the benefit to the writing workflow. Existing editor files are deliberately preserved.
 
+## Completed in the 2027 front-door work
+
+- [x] Rebuilt the homepage: introduction, three latest posts, signup, then popular posts, notes, saved links, and social profiles. The old button grid moved to `/slashes/`.
+- [x] Added the Tools and DIY hub at `/diy/`, linked from the menu, homepage, and About.
+- [x] Posts now end with signup, three related posts, then conversation. An empty conversation box shrinks to one line (tested).
+- [x] Blog posts over 2,500 words link to the Steele Notes signup near the top.
+- [x] Refreshed Now, About, and the site description. `npm run verify` passes.
+
 ## Completed in the December 2026 repairs
 
 - [x] Micro.blog syndication links now merge into `data/syndication.json` instead of replacing it, so posts keep their "Discuss on" links after leaving the feed. Restored 20 lost entries from Git history (21 total), with regression tests in `tests/test_syndication_links.py`.

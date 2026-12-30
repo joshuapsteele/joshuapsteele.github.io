@@ -34,58 +34,24 @@
 
         <h1><a class="p-name u-url" href="{{ site.BaseURL }}">{{ .title | default site.Title | markdownify }}</a></h1>
         <span class="p-note">{{ .subtitle | markdownify }}</span>
-        {{- partial "social_icons.html" -}}
 
         {{- with .buttons }}
         <div class="buttons">
             {{- range . }}
-            <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}">
-                <span class="button-inner">
-                    {{ .name }}
-                    {{- if (findRE "://" .url) }}&nbsp;
-                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
-                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="14" width="14">
-                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
-                        <path d="M15 3h6v6"></path>
-                        <path d="M10 14L21 3"></path>
-                    </svg>
-                    {{- end }}
-                </span>
-            </a>
+            <a class="button" href="{{ trim .url " " }}"><span class="button-inner">{{ .name }}</span></a>
             {{- end }}
         </div>
         {{- end }}
-        {{- with .moreButtons }}
-        <div class="more-buttons-section">
-            <button class="more-button-toggle" onclick="toggleMoreButtons()" aria-expanded="false" aria-controls="more-buttons">
-                <span class="more-button-text">More Pages</span>
-                <span class="more-button-icon">▼</span>
-            </button>
-            <div class="buttons more-buttons" id="more-buttons" style="display: none;">
-                {{- range . }}
-                <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}">
-                    <span class="button-inner">
-                        {{ .name }}
-                        {{- if (findRE "://" .url) }}&nbsp;
-                        <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
-                            stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="14" width="14">
-                            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
-                            <path d="M15 3h6v6"></path>
-                            <path d="M10 14L21 3"></path>
-                        </svg>
-                        {{- end }}
-                    </span>
-                </a>
-                {{- end }}
-            </div>
-        </div>
-        {{- end }}
-
-        {{- /* Newsletter subscription form */ -}}
-        {{- partial "newsletter_signup.html" (dict "heading" "Subscribe to My Newsletter" "blurb" "Get my latest posts and thoughts delivered straight to your inbox." "id" "bd-email") }}
     </div>
     {{- end}}
 </div>
+{{- partial "latest_posts.html" (dict "limit" 3) -}}
+{{- partial "newsletter_signup.html" (dict "heading" "Get Steele Notes by email" "blurb" "New posts and other things I've found helpful, sent to your inbox. Unsubscribe anytime." "id" "bd-email") -}}
 {{- partial "popular_posts.html" (dict "context" $ "limit" 5 "showHits" true "heading" "Popular Posts") -}}
-{{- partial "linklog_posts.html" . -}}
 {{- partial "microblog_posts.html" . -}}
+{{- partial "linklog_posts.html" . -}}
+<section class="home-elsewhere">
+    <h2>Find me elsewhere</h2>
+    {{- partial "social_icons.html" -}}
+    <p><a href="/slashes/">See every page on this site</a></p>
+</section>

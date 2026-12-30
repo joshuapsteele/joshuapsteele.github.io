@@ -74,6 +74,60 @@ body:not(.dark) .footer-logo {
     height: 31px;
 }
 
+/* Homepage: a short introduction, then recent writing */
+.main .profile {
+    min-height: 0;
+    padding: 1rem 0;
+}
+
+.latest-posts,
+.home-elsewhere {
+    margin-top: 2.5rem;
+}
+
+.latest-posts h2,
+.home-elsewhere h2 {
+    margin-bottom: 0.75rem;
+}
+
+.latest-posts ul {
+    list-style: none;
+    padding: 0;
+}
+
+.latest-posts li {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.latest-posts li a {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.latest-posts li a:hover,
+.latest-posts-more a,
+.home-elsewhere p a {
+    text-decoration: underline;
+}
+
+.latest-posts li p {
+    margin: 0.25rem 0;
+}
+
+.latest-posts time {
+    font-size: 0.85rem;
+    color: var(--secondary);
+}
+
+.latest-posts-more {
+    margin-top: 1rem;
+}
+
+.home-elsewhere {
+    text-align: center;
+}
+
 /* Profile button overrides for better layout control */
 .profile .buttons {
     max-width: 600px; /* Increased from theme's 400px */
@@ -360,82 +414,6 @@ body:not(.dark) .footer-logo {
     color: var(--secondary);
 }
 
-/* More Buttons Accordion */
-.more-buttons-section {
-    margin-top: 2em;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.more-button-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1em;
-    width: 100%;
-    padding: 0.5em 0;
-    background: transparent;
-    border: none;
-    color: var(--secondary);
-    cursor: pointer;
-    font-size: 0.85em;
-    font-weight: 400;
-    transition: all 0.3s ease;
-    position: relative;
-}
-
-.more-button-toggle::before,
-.more-button-toggle::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-    transition: background 0.3s ease;
-}
-
-.more-button-toggle:hover {
-    color: var(--primary);
-}
-
-.more-button-toggle:hover::before,
-.more-button-toggle:hover::after {
-    background: var(--primary);
-}
-
-.more-button-text {
-    display: flex;
-    align-items: center;
-    gap: 0.5em;
-    white-space: nowrap;
-}
-
-.more-button-icon {
-    transition: transform 0.3s ease;
-    font-size: 0.85em;
-}
-
-.more-button-toggle[aria-expanded="true"] .more-button-icon {
-    transform: rotate(180deg);
-}
-
-.more-buttons {
-    margin-top: 1em;
-    animation: slideDown 0.3s ease;
-}
-
-@keyframes slideDown {
-    from {
-        opacity: 0;
-        transform: translateY(-10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
 /* h-card microformat styles - keep visible h-card natural looking */
 .profile h1 a.p-name {
     color: inherit;
@@ -653,38 +631,17 @@ body:not(.dark) .footer-logo {
     text-decoration: underline;
 }
 
-/* Enhanced empty state for webmentions */
+/* With no replies yet, the conversation box shrinks to one line */
+.webmentions-section.is-empty {
+    margin: 1.5em 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+}
+
 .webmentions-empty-state {
-    padding: 1.5em;
-    text-align: center;
-}
-
-.empty-state-message {
-    font-size: 1.1em;
-    color: var(--content);
-    margin-bottom: 1em;
-    font-weight: 600;
-}
-
-.empty-state-explanation {
     color: var(--secondary);
-    line-height: 1.7;
-    max-width: 600px;
-    margin: 0 auto;
-}
-
-.empty-state-explanation strong {
-    color: var(--content);
-    font-weight: 600;
-}
-
-.empty-state-explanation a {
-    color: var(--primary);
-    text-decoration: none;
-}
-
-.empty-state-explanation a:hover {
-    text-decoration: underline;
 }
 
 @media (max-width: 640px) {
@@ -1321,6 +1278,18 @@ body:not(.dark) .footer-logo {
 .micro-post-title::before {
     content: "💬 ";
     opacity: 0.5;
+}
+
+/* One-line signup near the top of very long posts */
+.early-signup {
+    margin-bottom: var(--content-gap);
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--secondary);
+    background: var(--code-bg);
+}
+
+.early-signup a {
+    text-decoration: underline;
 }
 
 /* ====================================

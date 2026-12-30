@@ -27,6 +27,24 @@ test('one request per source, canonical URL without quotes, shared deduplicated 
   assert.equal(elements.get('webmentions-heading').textContent, '💬 Conversations (1)');
 });
 
+test('the conversation box shrinks when there are no replies', async () => {
+  const elements = new Map();
+  const classes = [];
+  const document = {
+    querySelector: () => ({href: 'https://joshuapsteele.com/example/'}),
+    getElementById: id => {if (!elements.has(id)) elements.set(id, {...element(), classList: {add: name => classes.push([id, name])}}); return elements.get(id);},
+    createElement: element,
+  };
+  vm.runInNewContext(fs.readFileSync('assets/js/webmentions.js', 'utf8'), {
+    document, window: {location: {}}, URL, console,
+    fetch: async () => ({ok: true, status: 200, json: async () => ({children: []})}),
+  });
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(elements.get('webmentions-none').style.display, 'block');
+  assert.equal(elements.get('webmentions-heading').style.display, 'none');
+  assert.deepEqual(classes, [['webmentions', 'is-empty']]);
+});
+
 test('reply context fetches the unquoted data attribute and gracefully falls back', async () => {
   const urls = [];
   const container = {...element(), dataset: {replyUrl: 'https://example.org/post?a=1&b=2'}};
