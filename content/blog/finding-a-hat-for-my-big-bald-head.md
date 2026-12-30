@@ -52,3 +52,5 @@ I’ve narrowed this round down to trying the following hats, in case you’re i
 ![Flexfit Men's Delta Seamless Cap (Dark Grey, XX-Large)](/wp-content/uploads/2024/04/IMG_8863-2-1024x1024.jpg)
 
 ![Flexfit Men's Delta Seamless Cap (Dark Grey, XX-Large)](/wp-content/uploads/2024/04/IMG_8871-2-1024x1024.jpg)
+
+My feet are hard to fit too. If yours are, here's how [I finally found wide soccer cleats](/i-finally-found-wide-soccer-cleats/). And if you're shopping for a dad with a big head, an Ankor hat made my [Father's Day gift list](/fathers-day-gift-ideas-2026/).

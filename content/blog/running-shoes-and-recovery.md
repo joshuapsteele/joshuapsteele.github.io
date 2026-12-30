@@ -22,7 +22,7 @@ In September I ran the half at the [Garmin Marathon Toledo](https://runsignup.co
 
 ## Shoes
 
-I run in [Brooks Ghost Max 4s](https://www.amazon.com/dp/B0FY3M3DSK?tag=joshuapsteele-20) with [Currex RunPro insoles](https://www.amazon.com/dp/B079HZTFJZ?tag=joshuapsteele-20), and I walk in [Brooks Ghost 18s](https://www.amazon.com/dp/B0FP77JTZJ?tag=joshuapsteele-20) with [Currex SupportSTP insoles](https://www.amazon.com/dp/B081NL22RS?tag=joshuapsteele-20). Both pairs are 11.5 EE, because I have wide feet and regular widths just don't work for me. For soccer, I put [Currex CleatPro insoles](https://www.amazon.com/dp/B07BZR6HWD?tag=joshuapsteele-20) in my ASICS cleats. (More on that in [my soccer kit](/my-soccer-kit/).)
+I run in [Brooks Ghost Max 4s](https://www.amazon.com/dp/B0FY3M3DSK?tag=joshuapsteele-20) with [Currex RunPro insoles](https://www.amazon.com/dp/B079HZTFJZ?tag=joshuapsteele-20), and I walk in [Brooks Ghost 18s](https://www.amazon.com/dp/B0FP77JTZJ?tag=joshuapsteele-20) with [Currex SupportSTP insoles](https://www.amazon.com/dp/B081NL22RS?tag=joshuapsteele-20). Both pairs are 11.5 EE, because I have wide feet and regular widths just don't work for me. For soccer, I put [Currex CleatPro insoles](https://www.amazon.com/dp/B07BZR6HWD?tag=joshuapsteele-20) in my ASICS cleats. (More on that in [my soccer kit](/my-soccer-kit/) and in [how I finally found wide soccer cleats](/i-finally-found-wide-soccer-cleats/).)
 
 I didn't land on this setup on purpose. Earlier this year I tried Brooks Glycerins and got shin splints, so I went back to Ghosts. I ran in Ghost 18s until late July, when I got a stabbing pain in my right foot while playing outdoor soccer. In August a podiatrist diagnosed peroneal tendinitis. That's when I got the Ghost Max 4s for running and put Currex insoles in my running shoes, my walking shoes, and my soccer cleats. Now the Ghost 18s are my walking shoes. The insoles have helped a lot with the foot pain, but I still have to be careful not to overdo it.
 
@@ -62,4 +62,4 @@ I use the table and the wheel several times a day. Both help with the mid and lo
 
 I'm registered for the [Glass City Half Marathon](https://glasscitymarathon.org/owens-corning-half-marathon/) here in Toledo on April 25, and I'm aiming for 1:55. That would be more than 12 minutes faster than Garmin. Between now and then, the plan is to keep stacking easy miles, keep up the stretching and lower-leg work, and show up healthy on race day.
 
-If you want to see the rest of my running and home gym gear, it's all on my [Resources page](/resources/).
+If you want to see the rest of my running and home gym gear, it's all on my [Resources page](/resources/). I also wrote about [how our home gym went from a basement apartment to a garage](/home-gym-upgrades/).

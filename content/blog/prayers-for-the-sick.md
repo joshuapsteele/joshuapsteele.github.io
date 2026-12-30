@@ -83,3 +83,8 @@ O heavenly Father, you give your children sleep for the refreshing of soul and b
 ### In the Morning
 
 This is another day, O Lord. I know not what it will bring forth, but make me ready, Lord, for whatever it may be. If I am to stand up, help me to stand bravely. If I am to sit still, help me to sit quietly. If I am to lie low, help me to do it patiently. And if I am to do nothing, let me do it gallantly. Make these words more than words, and give me the Spirit of Jesus. *Amen.*
+
+## More prayers
+
+- [12 Prayers for Tough Days](/12-prayers-for-tough-days/), from the 2019 Book of Common Prayer. It includes prayers for the discouraged, for those afflicted with mental suffering, and for sleep.
+- [A Prayer for Trustfulness in Times of Worry and Anxiety](/a-prayer-for-trustfulness-in-times-of-worry-and-anxiety/), a short one from the same prayer book.

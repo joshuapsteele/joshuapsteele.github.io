@@ -13,7 +13,7 @@ tags:
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbkkbbs2w"
 ---
 
-I finally got my first table saw! A 1947 Craftsman 113.22400 8-inch table saw, for $40 on Facebook Marketplace.
+I finally got my first table saw! A 1947 Craftsman 113.22400 8-inch table saw, for $40 on Facebook Marketplace. (A used table saw had been on [my home improvement list](/home-improvement-roadmap-and-roadblocks/) since at least July 2024.)
 
 ## Parts I Bought for the Restoration
 

@@ -47,6 +47,12 @@ For more on fascism, see:
 - [_On Tyranny: Twenty Lessons from the Twentieth Century_ by Timothy Snyder](https://amzn.to/4nGLrQ7)
 - [_How to Spot a Fascist_ by Umberto Eco](https://amzn.to/4ngkenL) (includes the essay above, as well as two other essays by Eco)
 
+And here on my site:
+
+- [What is Fascism?](/what-is-fascism/), on where it came from and how it differs from other kinds of authoritarianism
+- [20 Ways to Fight Tyranny](/20-ways-to-fight-tyranny/), Timothy Snyder's lessons from *On Tyranny*
+- [198 Ways to Fight Tyranny](/198-ways-to-fight-tyranny/), Gene Sharp's methods of nonviolent action
+
 Also check out this "The 10 tactics of fascism" video by Big Think and Jason Stanley:
 
 {{< youtube CpCKkWMbmXU >}}

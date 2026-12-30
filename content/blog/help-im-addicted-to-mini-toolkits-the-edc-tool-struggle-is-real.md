@@ -79,4 +79,6 @@ Here's a great video review of the new set from GritWork:
 UPDATE (November 2026): Walmart now sells a near-identical 52-piece kit, the Hyper Tough Hyper Stack, for $39.97. I bought one, of course. [Here's how it stacks up against the Harbor Freight ICON set.](/hyper-tough-hyper-stack-meme-tool-for-half-price/)
 {{< /callout >}}
 
+Since writing this, I've also compared [the two tiny Knipex pliers I keep in my kit](/knipex-cobra-xs-vs-pliers-wrench-xs/), reviewed [Klein's swivel-head ratcheting driver](/klein-swivel-head-ratcheting-driver-review/), and listed [what I keep in the car](/what-i-keep-in-the-car/), mini toolkits included.
+
 Yes, I probably have a problem. But does anyone else out there have the same problem? Have you found a mini toolkit that you absolutely love? What about other EDC tools? Please let me know in the comments below!

@@ -11,7 +11,7 @@ url: /diagnostic-tools-for-homeowners/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydblc2po2k"
 ---
 
-Since buying our first house about a year ago, I've gotten really into DIY home repair, home improvement, etc. As a software engineer, I find that working with physical tools on physical problems is a refreshing change of pace after staring at a screen all day!
+Since buying our first house about a year ago, I've gotten really into [DIY home repair, home improvement, etc.](/home-improvement-roadmap-and-roadblocks/) As a software engineer, I find that working with physical tools on physical problems is a refreshing change of pace after staring at a screen all day!
 
 Plus, it's an excuse to buy a bunch of tools!
 
@@ -30,7 +30,7 @@ Speaking of tools, I've been thinking about diagnostic tools that would be helpf
 - Combustible gas leak detector ([this one](https://amzn.to/4g3DCzG))
 - Multimeter (I really like [this clamp-style one](https://amzn.to/4jmNHum))
 - Inspection camera (for getting a close look at hard-to-reach spots; I've got [this affordable one](https://amzn.to/3Wjfkeb))
-- Moisture detector ([this one, from Klein tools](https://amzn.to/3BZzbs0))
+- Moisture detector ([this one, from Klein tools](https://amzn.to/3BZzbs0)). If it finds a damp basement, you might want to read about [my dehumidifier woes](/basement-dehumidifier-woes/).
 - Infrared thermometer (I have [this one from Harbor Freight](https://www.harborfreight.com/121-infrared-laser-thermometer-63985.html))
 - Thermal camera (I got [the HF96 thermal camera](https://www.amazon.com/dp/B0CWS4BVCX?tag=joshuapsteele-20) on a good sale)
 

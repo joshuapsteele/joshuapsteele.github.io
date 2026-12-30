@@ -118,3 +118,9 @@ My “Holland Code”: I like to spend time and work with the following kinds of
 I want to serve the world by serving the church. I want to help everyone know and love God more so that we join God in making the world a better, more beautiful place.
 
 ***(Note: To learn more about me, [read my story](/portfolio/my-story/) and [take a look at my C.V.](/portfolio/cv/))***
+
+## What to read next
+
+- [How to Find Your Life's Purpose](/how-to-find-your-lifes-purpose/): seven questions from Daniel Pink to ask instead of "What's my passion?"
+- [Questions Worth Asking](/questions-worth-asking/): a long list of questions to ask yourself.
+- [How a Pastor Became a Programmer](/my-coding-bootcamp-journey-how-a-pastor-became-a-programmer/): where I went from here.

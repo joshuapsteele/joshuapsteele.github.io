@@ -100,6 +100,6 @@ Windshield washer fluid. I'm fine not having a jug on hand. But I always top it 
 
 A big jump starter and inflator combo. I used to have one [like this Stanley](https://www.homedepot.com/p/Stanley-1000-Peak-Amp-Portable-Jump-Starter-2-1A-10W-USB-Port-12V-outlet-120-PSI-Air-Compressor-J5C09/202188376). It was too bulky for my taste. Trunk space goes to all the kid stuff we take on trips. The NOCO jump starter and the AstroAI inflator replaced it.
 
-More of what I use is on my [Recommended Tools page](/resources/). For tire-change specifics, see [How to Change a Flat Tire](/how-to-change-a-flat-tire/).
+More of what I use is on my [Recommended Tools page](/resources/). For tire-change specifics, see [How to Change a Flat Tire](/how-to-change-a-flat-tire/). For the code reader I use for vehicle error codes, see [Diagnostic Tools for Homeowners](/diagnostic-tools-for-homeowners/).
 
 What's in your car that's saved you?

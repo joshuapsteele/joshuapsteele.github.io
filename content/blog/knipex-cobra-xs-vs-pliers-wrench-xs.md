@@ -8,7 +8,7 @@ categories: ["diy"]
 url: /knipex-cobra-xs-vs-pliers-wrench-xs/
 ---
 
-**If I could only put one pair of four-inch pliers in my mini toolkit, I'd buy the Knipex Cobra XS.** The teeth give it more bite, which is what I want when something refuses to budge. If most of your jobs involve fittings you want to keep looking nice, I'd start with the smooth-jawed Pliers Wrench XS. I keep both in my kit.
+**If I could only put one pair of four-inch pliers in [my mini toolkit](/help-im-addicted-to-mini-toolkits-the-edc-tool-struggle-is-real/), I'd buy the Knipex Cobra XS.** The teeth give it more bite, which is what I want when something refuses to budge. If most of your jobs involve fittings you want to keep looking nice, I'd start with the smooth-jawed Pliers Wrench XS. I keep both in my kit.
 
 - **Knipex Cobra XS, 87 00 100** — {{< product "knipex-cobra-xs" >}}
 - **Knipex Pliers Wrench XS, 86 04 100** — {{< product "knipex-pliers-wrench-xs" >}}

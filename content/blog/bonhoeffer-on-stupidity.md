@@ -27,3 +27,9 @@ In his "Letters and Papers from Prison," Dietrich Bonhoeffer made some remarkabl
 > But these thoughts about stupidity also offer consolation in that they utterly forbid us to consider the majority of people to be stupid in every circumstance. It really will depend on whether those in power expect more from peoples’ stupidity than from their inner independence and wisdom.
 
 Full citation: Dietrich Bonhoeffer, Letters and Papers from Prison, ed. Christian Gremmels et al., trans. Isabel Best et al., vol. 8 of Dietrich Bonhoeffer Works (Minneapolis, MN: Fortress Press, 2010), 43–44.
+
+## More on this
+
+- [Two of Bonhoeffer's Most Convicting Paragraphs](/two-of-bonhoeffers-most-convicting-paragraphs/), from *Discipleship*
+- [Bonhoeffer Timeline](/bonhoeffer-timeline-a-brief-chronology-of-dietrich-bonhoeffers-life/), if you want to see where the prison letters fit in his life
+- [14 Characteristics of Fascism](/14-characteristics-of-fascism/), from Umberto Eco

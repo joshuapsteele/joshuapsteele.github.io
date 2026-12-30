@@ -102,8 +102,10 @@ And the Hyper Stack is brand new. As I write this, it has only two ratings on Wa
 
 If you already own the ICON kit, you don't need this one. (I know. I bought it anyway.)
 
-If you don't own either, and you're not near a Harbor Freight or can't wait for a sale, $40 for this much kit is hard to argue with. It would make a great glovebox or junk-drawer set, or a gift for someone who's just starting to build up a toolbox. And right now it's the only one of the two with a pass-through ratchet.
+If you don't own either, and you're not near a Harbor Freight or can't wait for a sale, $40 for this much kit is hard to argue with. It would make a great glovebox or junk-drawer set, or a gift for someone who's just starting to build up a toolbox. (Mine lives in our Civic, along with [the rest of what I keep in the car](/what-i-keep-in-the-car/).) And right now it's the only one of the two with a pass-through ratchet.
 
 If you can wait until next summer, the updated ICON kit might be the best of both worlds. Plus, the current Meme Tool 2.0 will probably get marked down when the new one lands. (Will I end up buying that one too? Probably. I have a problem.)
+
+If you'd rather have a driver than a ratchet, I also tried [Klein's swivel-head ratcheting driver](/klein-swivel-head-ratcheting-driver-review/). I returned it, but it might suit you.
 
 Anyone else picked one of these up yet? Did I miss any other Meme Tool lookalikes worth knowing about? Let me know in the comments below!
