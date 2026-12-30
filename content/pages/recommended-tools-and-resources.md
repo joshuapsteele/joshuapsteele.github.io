@@ -49,7 +49,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
   - [Stanley Powerlock 25-foot Measuring Tape](https://amzn.to/3Xhk03y)
   - [FastCap Standard Reverse Measuring Tape](https://amzn.to/43KPjYT)
   - [FastCap Metric Reverse Measuring Tape](https://amzn.to/4rccx4c)
-- Stud Finder: [C.H. Hanson Magnetic Stud Finder](https://amzn.to/3NxMqD2)
+- Stud Finders: [C.H. Hanson Magnetic Stud Finder](https://amzn.to/3NxMqD2) and [Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=joshuapsteele-20). They are both worth having.
 - Pry Bar / Nail Puller: [ESTWING Pro Claw Moulding Puller - 10" Pry Bar](https://amzn.to/4pqQ9T8)
   - SMALL Pry Bar: [Lisle 35100 1/4" Pry Bar with Strike Cap](https://amzn.to/4rdrjYx)
   - Ridiculously Useful Pry Bar: [4140 Pry Tool](https://amzn.to/4iaZ74e) (I guess these are used for sheet metal and airplane work, but you can use them for a TON of other stuff, too.)
