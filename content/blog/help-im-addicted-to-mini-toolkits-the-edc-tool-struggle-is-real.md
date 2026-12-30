@@ -33,7 +33,7 @@ UPDATE: Here are the mini toolkits worth checking out:
 
 - [ICON 1/4 in. Drive Compact Socket and Bit Set, 52-Piece](https://www.harborfreight.com/14-in-drive-compact-socket-and-bit-set-52-piece-70695.html)
 - [Hyper Tough Hyper Stack 1/4-Inch Drive Socket Set, 52 Pieces](https://www.walmart.com/ip/Hyper-Tough-Hyper-Stack-1-4-Inch-Drive-Socket-Set-with-Hard-Carrying-Case-SAE-and-Metric-52-Pieces/20848018071) (Walmart's half-price lookalike of the ICON 52-piece; [here's how they compare](/hyper-tough-hyper-stack-meme-tool-for-half-price/))
-- [ICON 1/4 in. Drive Mini Ratchet and Socket Set, 45-Piece](https://www.harborfreight.com/14-in-drive-mini-ratchet-and-socket-set-45-piece-70696.html)
+- [ICON Locking Flex Head Ratchet and Bit Set, 35-Piece](https://www.harborfreight.com/locking-flex-head-ratchet-and-bit-set-35-piece-58074.html) (the original "Meme Tool," no sockets)
 - [Wera Tool-Check Plus](https://amzn.to/3XM6KG2)
 - [LaBear 29-Piece Kit](https://amzn.to/4lLN8KV)
 - [Sunex Tools 44-Piece 1/4″ Drive Mini Dual Flex Head Ratchet with Socket & Bit Set (9732)](https://amzn.to/3XVS6fv)

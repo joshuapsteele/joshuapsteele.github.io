@@ -63,7 +63,7 @@ As an Amazon Associate I earn from qualifying purchases. If you buy through thes
 - Saws: [Miter saw](https://amzn.to/3XzmOrA), [reciprocating saw (AKA "Sawzall")](https://amzn.to/3CWkjYp), and a vintage Craftsman table saw ([parts I bought for the restoration](/vintage-craftsman-table-saw/#parts-i-bought-for-the-restoration))
 - Pocket Hole Jig: [Pocket hole jig](https://amzn.to/3iLeFBI)
 - Jacks and Lifting:
-  - Floor Jack: [Harbor Freight 3-Ton Low-Profile Floor Jack with Rapid Pump](https://www.harborfreight.com/automotive/jacks-jack-stands/floor-jacks/3-ton-low-profile-floor-jack-with-rapid-pump-red-56617.html)
+  - Floor Jack: [Harbor Freight 3-Ton Low-Profile Floor Jack with Rapid Pump](https://www.harborfreight.com/3-ton-low-profile-floor-jack-with-rapid-pump-slate-gray-70482.html)
   - Jack Stands: [Harbor Freight 6-Ton Heavy-Duty Ratcheting Jack Stands](https://www.harborfreight.com/automotive/jacks-jack-stands/jack-stands/6-ton-heavy-duty-ratcheting-jack-stands-black-58342.html)
   - Also: a Hi-Lift jack, a bottle jack, and a come-along winch (with chain)
 - Hand Truck: [Harbor Freight 800 lb. Capacity Hand Truck](https://www.harborfreight.com/material-handling/hand-trucks-carts-dollies/800-lb-capacity-hand-truck-58294.html)

@@ -20,7 +20,7 @@ Speaking of tools, I've been thinking about diagnostic tools that would be helpf
 - Smoke detectors (I got mine from [Home Depot](https://www.homedepot.com/b/Electrical-Fire-Safety-Smoke-Detectors/N-5yc1vZbmh8), Kidde brand)
 - Carbon monoxide detectors (I got mine from [Home Depot](https://www.homedepot.com/b/Electrical-Fire-Safety-Carbon-Monoxide-Detectors/N-5yc1vZbmgk), Kidde brand)
 - Non-contact voltage tester ([this one from Klein Tools](https://www.amazon.com/dp/B08DQMX7YF?tag=joshuapsteele-20))
-- Wall scanner / stud finder (like [this one](https://amzn.to/40AwR3P))
+- Wall scanner / stud finder (I'd now recommend [the Franklin Sensors ProSensor M210](https://www.amazon.com/dp/B0917VXLDK?tag=joshuapsteele-20), which I received for Christmas. Before that, I had one like [this](https://www.amazon.com/dp/B0FXX5XQYJ?tag=joshuapsteele-20).)
 - Measuring tools 
     - [measuring tape](https://www.homedepot.com/p/Stanley-25-ft-PowerLock-Tape-Measure-33-425D/100019154)
     - [digital laser measure](https://amzn.to/4hgXKiY)
