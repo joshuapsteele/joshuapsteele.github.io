@@ -10,7 +10,7 @@
       <h4 class="connected-note-title">
         <a href="{{ .Permalink }}">{{ .Title }}</a>
       </h4>
-      {{- with .Params.description -}}
+      {{- with .Description -}}
       <p class="connected-note-description">{{ . }}</p>
       {{- else -}}
       <p class="connected-note-description">{{ .Summary | plainify | htmlUnescape | truncate 120 }}</p>

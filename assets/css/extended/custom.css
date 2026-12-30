@@ -1,3 +1,8 @@
+/* Lighten PaperMod's dark-mode gray so it meets 4.5:1 on code-bg surfaces */
+.dark {
+    --secondary: rgb(165, 166, 167);
+}
+
 /* Typography - Georgia for headings, sans-serif for body */
 h1, h2, h3, h4, h5, h6 {
     font-family: Georgia, 'Times New Roman', Times, serif;

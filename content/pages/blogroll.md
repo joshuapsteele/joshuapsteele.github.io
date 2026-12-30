@@ -27,7 +27,7 @@ This `/blogroll` page is just one of [my many "slash pages."](/slashes)
 
 ## YouTube Channels
 
-- [Budget Mechanic](https://www.youtube.com/@BudgetMechanicHawaii)
+- [Budget Mechanic](https://www.youtube.com/@BudgetMechanic1)
 - [ByteByteGo](https://www.youtube.com/@ByteByteGo)
 - [ChrisFix](https://www.youtube.com/@ChrisFix)
 - [Essential Craftsman](https://www.youtube.com/@essentialcraftsman)

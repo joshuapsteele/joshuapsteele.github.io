@@ -6,6 +6,9 @@ Micro.blog cross-posts after it reads the site's feeds, so the canonical Hugo
 source does not know Mastodon, Threads, or Bluesky URLs at publish time. This
 script asks Micro.blog for recent posts, finds items whose canonical URL lives
 on joshuapsteele.com, and maps those URLs to their syndicated copies.
+
+Micro.blog only returns recent posts, so results are merged into the existing
+file. A post keeps its links after it ages out of the feed.
 """
 
 import argparse
@@ -22,6 +25,7 @@ DEFAULT_SOURCE_URL = "https://micro.blog/posts/joshuapsteele"
 DEFAULT_OUTPUT_FILE = Path(__file__).resolve().parent.parent / "data" / "syndication.json"
 CANONICAL_HOSTS = {"joshuapsteele.com", "www.joshuapsteele.com"}
 MICROBLOG_USERNAME = "joshuapsteele"
+SERVICES = ("microblog", "mastodon", "threads", "bluesky")
 
 
 def fetch_json(url):
@@ -125,9 +129,33 @@ def build_entry(item):
     return entry
 
 
-def generate(data):
-    by_path = {}
-    by_url = {}
+def with_links(entry, links):
+    """Return entry with its links and per-service shortcuts set from links."""
+    base = {k: v for k, v in entry.items() if k not in SERVICES and k != "links"}
+    base["links"] = links
+    for link in links:
+        if link["service"] in SERVICES:
+            base.setdefault(link["service"], link["url"])
+    return base
+
+
+def merge_entry(old, new):
+    """Prefer new links, keeping old ones for services the feed no longer lists."""
+    links = list(new.get("links", []))
+    services = {link["service"] for link in links}
+    links.extend(link for link in old.get("links", []) if link["service"] not in services)
+    return with_links(new, links)
+
+
+def load_existing(path):
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as handle:
+        return json.load(handle).get("by_path", {})
+
+
+def generate(data, existing=None):
+    by_path = dict(existing or {})
 
     for item in data.get("items", []):
         item_url = item.get("url", "")
@@ -140,15 +168,14 @@ def generate(data):
             continue
 
         entry = build_entry(item)
-        by_path[path] = entry
-        by_url[canonical] = entry
+        by_path[path] = merge_entry(by_path.get(path, {}), entry)
 
     return {
         "generated": datetime.now(timezone.utc).isoformat(),
         "source": DEFAULT_SOURCE_URL,
         "count": len(by_path),
         "by_path": by_path,
-        "by_url": by_url,
+        "by_url": {entry["canonical"]: entry for entry in by_path.values()},
     }
 
 
@@ -174,7 +201,14 @@ def main():
         print(f"Could not parse Micro.blog JSON: {exc}", file=sys.stderr)
         return 1
 
-    output = generate(data)
+    # Stop rather than overwrite saved links if the existing file is unreadable.
+    try:
+        existing = load_existing(args.output)
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"Could not read existing {args.output}: {exc}", file=sys.stderr)
+        return 1
+
+    output = generate(data, existing)
     output["source"] = args.source_url
 
     args.output.parent.mkdir(parents=True, exist_ok=True)

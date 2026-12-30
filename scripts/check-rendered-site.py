@@ -72,7 +72,7 @@ def check(root):
                 errors.append(f'{source}: duplicate {key}')
         if any('/css/extended/' in href for href in page.styles):
             errors.append(f'{source}: extended CSS loaded separately from theme bundle')
-        if any('/images/default-social.png' in href for href in page.preloads):
+        if any('/images/default-social.' in href for href in page.preloads):
             errors.append(f'{source}: unnecessary social-image preload')
     for file in sorted(root.rglob('*.json')):
         try:

@@ -25,14 +25,16 @@ params:
     text: Joshua P. Steele
     icon: /images/JPS-hex-logo-white.png
     iconHeight: 35
+  schema:
+    publisherType: Person
   showShareButtons: true
   showReadingTime: true
   showToc: true
   showBreadCrumbs: true
   
   # Social and Open Graph parameters
-  images: ["/images/default-social.png"] # Default social sharing image
-  defaultImage: "/images/default-social.png" # Fallback image for social sharing
+  images: ["/images/default-social.jpg"] # Default social sharing image
+  defaultImage: "/images/default-social.jpg" # Fallback image for social sharing
   title: "Josh Thinks You Should See This" # Default title for social sharing
   author: "Joshua P. Steele" # Author name for social sharing
   showPostNavLinks: true

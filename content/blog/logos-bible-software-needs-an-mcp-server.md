@@ -58,7 +58,7 @@ A responsible design almost writes itself. Scope every request to the user's own
 
 ## Someone has already built one
 
-This isn't hypothetical. A community developer has already built one, on GitHub as [robrawks/LogosBibleSoftwareMCP](https://github.com/robrawks/LogosBibleSoftwareMCP). It's roughly twenty tools that let Claude read Bible text, search Scripture, browse your library catalog, read your own notes and highlights, check reading plans, and open resources in the Logos app.
+This isn't hypothetical. A community developer has already built one, on GitHub as robrawks/LogosBibleSoftwareMCP (old, broken link). It's roughly twenty tools that let Claude read Bible text, search Scripture, browse your library catalog, read your own notes and highlights, check reading plans, and open resources in the Logos app.
 
 What I find encouraging is how carefully it respects the licensing. For Bible text it calls Faithlife's own free [Biblia API](https://bibliaapi.com/), and only for translations that are public domain or Faithlife's own, such as the LEB and the KJV, so no third-party copyrighted Bible gets pulled out. For licensed commentaries and lexicons it doesn't extract the text at all. Instead it opens the resource in the Logos desktop app at the right passage, so you read the licensed content inside Logos, exactly as your license intends. For your own notes, highlights, and reading progress, it reads your local Logos files without changing them.
 

@@ -1,6 +1,6 @@
 # Maintenance checklist
 
-**Updated:** 2026-10-12
+**Updated:** 2026-12-30
 
 Current baseline: [October audit](AUDIT-2026-10-12.md). Procedures: [maintenance guide](MAINTENANCE.md). Historical reports: [archive](archive/). Git records earlier completed work; this tracker is not a parallel changelog.
 
@@ -25,6 +25,15 @@ Current baseline: [October audit](AUDIT-2026-10-12.md). Procedures: [maintenance
 - [ ] Individually review the 21 legacy-media orphan candidates (about 10.3 MiB); check public/inbound URL needs before deleting anything. No media deletion or history rewrite is part of this cleanup.
 - [ ] Consider splitting extended CSS by feature when next editing those features. Keep the current cascade and `custom.css` entry point for now; removing its duplicate load already addresses the runtime issue.
 - [ ] Revisit Obsidian workspace/plugin tracking only if repository churn outweighs the benefit to the writing workflow. Existing editor files are deliberately preserved.
+
+## Completed in the December 2026 repairs
+
+- [x] Micro.blog syndication links now merge into `data/syndication.json` instead of replacing it, so posts keep their "Discuss on" links after leaving the feed. Restored 20 lost entries from Git history (21 total), with regression tests in `tests/test_syndication_links.py`.
+- [x] The homepage headshot is served from `assets/images/` at twice its display size (18 KB, down from 1.1 MB). The original stays at its public URL.
+- [x] The default social image is now a 1200 x 630 JPEG under 300 KB (was a 2.2 MB square PNG). The PNG stays at its public URL for older shares.
+- [x] Homepage structured data identifies a Person rather than an Organization.
+- [x] Fixed three dead links: archived copy of the 2025 ACNA canons (two posts), Budget Mechanic's renamed YouTube channel (two pages), and the removed LogosBibleSoftwareMCP repository (unlinked and marked).
+- [x] Dark-mode secondary gray now passes 4.5:1 on code-background surfaces, and the Hugo `.Params.description` deprecation warning is gone. `npm run verify` passes.
 
 ## Completed in the October cleanup
 

@@ -38,7 +38,7 @@ In response to my request to resign, my Bishop and Diocese gave me a letter of g
 > 
 > I confirm for all whom it may concern that you are not now, nor have ever been, under discipline and that your resignation is not due to any irregularity and casts no doubt on your moral character.
 
-It's now being claimed that [the ACNA Canons](https://anglicanchurch.net/wp-content/uploads/2025/07/ACNA-Constitution-and-Canons_2025.pdf) do not, in fact, differentiate between (1) resigning from the ordained ministry of the ACNA and (2) renouncing one's Holy Orders as such. That those are, in fact, the same thing.
+It's now being claimed that [the ACNA Canons](https://web.archive.org/web/20260601190028/https://anglicanchurch.net/wp-content/uploads/2025/07/ACNA-Constitution-and-Canons_2025.pdf) do not, in fact, differentiate between (1) resigning from the ordained ministry of the ACNA and (2) renouncing one's Holy Orders as such. That those are, in fact, the same thing.
 
 Put differently, the argument is that the phrase "resignation or renunciation of the [ordained] ministry," which occurs four times in the Canons **does not describe two different ways of leaving ministry, but the one way of leaving ministry**.
 

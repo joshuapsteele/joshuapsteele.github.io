@@ -14,7 +14,7 @@ atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbjsjik
 
 Here are 14 YouTube channels that I really enjoy. Do you have any other YouTube channels you think I might enjoy?
 
-1. [Budget Mechanic](https://www.youtube.com/@BudgetMechanicHawaii)
+1. [Budget Mechanic](https://www.youtube.com/@BudgetMechanic1)
 2. [ChrisFix](https://www.youtube.com/@ChrisFix)
 3. [Essential Craftsman](https://www.youtube.com/@essentialcraftsman)
 4. [First Class Amateur](https://www.youtube.com/@First_Class_Amateur)
