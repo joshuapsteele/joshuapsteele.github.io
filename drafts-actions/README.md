@@ -20,6 +20,7 @@ Six core Drafts actions replace your current Hugo / LinkLog / Buttondown scripts
 | `06-publish-help.js` | `Publish: Help` | Optional helper. Creates starter drafts for each format or copies a cheat sheet. Does not publish. |
 | `07-capture-idea.js` | `Idea: Save to Obsidian` | Appends the draft as a dated one-line idea to `2. AREAS/WRITE/Idea Bank.md` in the Obsidian vault (via `obsidian://` URI), tags it `idea`, archives it. Does not publish. |
 | `08-steele-notes-start-issue.js` | `Steele Notes: Start Issue` | Builds a new Steele Notes draft from recent posts, notes, and LinkLog links. Includes an optional Recs section and blocks tagged or short Amazon links in the assembled issue. Tagged `newsletter` + `drafting`; run `Publish` when it's ready. |
+| `09-add-photo.js` | `Photo: Add to Post` | Picks photos, uploads them to `static/images/blog/`, and inserts the Markdown at the cursor. Needs the `Blog Photos` Shortcut described below. Uploaded photos are public right away. |
 
 Not created here, retained as a manual fast path:
 - `Post to Micro.blog` (Drafts built-in). After the POSSE pivot this action bypasses Hugo and posts directly to Micro.Blog, so its content only lives at social.joshuapsteele.com. Use it sparingly, only when you need something on Mastodon/Threads in the next minute and are OK with it not being on joshuapsteele.com.
@@ -78,6 +79,28 @@ Install each the same way as the others (one Script step, exact name):
 Test: run `Idea: Save to Obsidian` on a throwaway one-liner and confirm it appears at the bottom of the Idea Bank. Run `Steele Notes: Start Issue` with a date a few months back and confirm the sections fill in, then trash the draft.
 
 Pipeline notes in the vault use `destination: post` plus `description` and `categories` properties, so a pipeline note copied into Drafts (properties included) routes straight to `Publish: Blog`. Extra properties such as `status`, `lane`, and `point` are ignored by the parser.
+
+## Adding photos (09)
+
+Drafts scripts can't read image files, so this takes one Shortcut and one Drafts action. Set each up once; both sync across devices.
+
+**1. The `Blog Photos` Shortcut.** In Shortcuts, create a new shortcut with exactly that name and add these actions in order:
+
+1. **Select Photos**: turn on Select Multiple.
+2. **Repeat with Each** item in Photos. Put the next three actions inside the loop:
+   - **Resize Image**: resize Repeat Item by Longest Edge, to 1600.
+   - **Convert Image**: to JPEG, quality about 75%, with Preserve Metadata **off**. This removes the location.
+   - **Base64 Encode**: set Line Breaks to None.
+3. **Combine Text**: combine Repeat Results with New Lines.
+4. **Copy to Clipboard**: copy Combined Text.
+
+**2. The `Photo: Add to Post` action.** Install it from `09-add-photo.js` like the others (one Script step). It uses the existing **GitHub Blog Token** credential.
+
+To use it, put the cursor where the photo goes, run the action, pick photos, and describe each one. The description becomes the alt text and the filename. Then finish and publish the draft as usual.
+
+- iOS may ask to allow pasting from Shortcuts. Allow it.
+- If Drafts stops waiting for the Shortcut, run the action again. It uses the photos already on the clipboard.
+- The action refuses photos that still contain GPS data and never replaces an existing photo.
 
 ## Routing signals
 
