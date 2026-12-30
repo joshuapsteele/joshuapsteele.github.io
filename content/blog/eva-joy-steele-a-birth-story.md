@@ -8,6 +8,7 @@ tags:
   - family
   - kids
   - parenting
+images: ["/images/default-social.jpg"] # Share the default card, not a medical illustration
 url: /eva-joy-steele-a-birth-story/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydc6bj6x2k"
 ---

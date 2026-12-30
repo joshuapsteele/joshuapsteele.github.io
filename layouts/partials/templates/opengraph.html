@@ -1,3 +1,4 @@
+{{- $imageAlt := .Params.cover.alt | default .Params.image_alt }}
 <meta property="og:url" content="{{ .Permalink }}">
 
 {{- with or site.Title site.Params.title | plainify }}
@@ -42,23 +43,13 @@
     <meta property="og:image" content="{{ (path.Join .RelPermalink .Params.cover.image ) | absURL }}">
   {{- end}}
 {{- else }}
-  {{- $customImage := false }}
-  {{- with .Params.images }}
-    {{- range . }}
-      <meta property="og:image" content="{{ . | absURL }}">
-      {{- $customImage = true }}
-    {{- end }}
-  {{- end }}
-  {{- if not $customImage }}
-    {{- with site.Params.images }}
-      {{- range . | first 1 }}
-        <meta property="og:image" content="{{ . | absURL }}">
-      {{- end }}
-    {{- end }}
+  {{- range $i, $img := partial "templates/_funcs/get-page-images" . }}
+    <meta property="og:image" content="{{ $img.Permalink }}">
+    {{- if eq $i 0 }}{{ $imageAlt = $imageAlt | default $img.Alt }}{{ end }}
   {{- end }}
 {{- end }}
 
-<meta property="og:image:alt" content="{{ .Params.cover.alt | default .Params.image_alt | default site.Title }}">
+<meta property="og:image:alt" content="{{ $imageAlt | default site.Title }}">
 
 {{- with .Params.audio }}
   {{- range . | first 6  }}

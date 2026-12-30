@@ -26,6 +26,11 @@ Current baseline: [October audit](AUDIT-2026-10-12.md). Procedures: [maintenance
 - [ ] Consider splitting extended CSS by feature when next editing those features. Keep the current cascade and `custom.css` entry point for now; removing its duplicate load already addresses the runtime issue.
 - [ ] Revisit Obsidian workspace/plugin tracking only if repository churn outweighs the benefit to the writing workflow. Existing editor files are deliberately preserved.
 
+## Completed in the 12-week test (Phase 3)
+
+- [x] Posts share their first locally hosted image of at least 600 x 315; posts without one use the default social card. `images` in front matter overrides this (`layouts/partials/templates/_funcs/get-page-images.html`). The rendered-site check now confirms sharing images exist.
+- [x] Added the `Photo: Add to Post` Drafts action (`drafts-actions/09-add-photo.js`) with tests; tested on an iPhone.
+
 ## Completed in the 2027 front-door work
 
 - [x] Rebuilt the homepage: introduction, three latest posts, signup, then popular posts, notes, saved links, and social profiles. The old button grid moved to `/slashes/`.

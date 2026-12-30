@@ -28,6 +28,8 @@ class Page(HTMLParser):
         a = dict(attrs)
         if tag == 'meta':
             self.meta[a.get('property', a.get('name', ''))] += 1
+            if a.get('property', a.get('name', '')) in {'og:image', 'twitter:image'}:
+                self.refs.append(a.get('content', ''))
         if tag == 'link':
             rel = a.get('rel', '').split()
             if 'stylesheet' in rel:

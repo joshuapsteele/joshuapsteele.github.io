@@ -1,0 +1,70 @@
+{{- $imgs := slice }}
+{{- $imgParams := .Params.images }}
+{{- $resources := .Resources.ByType "image" -}}
+{{/* Find featured image resources if the images parameter is empty. */}}
+{{- if not $imgParams }}
+  {{- $featured := $resources.GetMatch "*feature*" -}}
+  {{- if not $featured }}{{ $featured = $resources.GetMatch "{*cover*,*thumbnail*}" }}{{ end -}}
+  {{- with $featured }}
+    {{- $imgs = $imgs | append (dict
+      "Image" .
+      "RelPermalink" .RelPermalink
+      "Permalink" .Permalink) }}
+  {{- end }}
+{{- end }}
+{{/* Site override: otherwise use the first image in the post, if it is hosted here and at least
+     600 x 315. Remote and tiny images are skipped. To opt out, set `images` in front matter. */}}
+{{- if and (not $imgParams) (not $imgs) .IsPage }}
+  {{- range findRE `(?s)<img\s[^>]*>` .Content }}
+    {{- if not $imgs }}
+      {{- $src := "" }}
+      {{- $alt := "" }}
+      {{- with findRESubmatch `\ssrc="([^"]+)"` . 1 }}{{ $src = index . 0 1 | htmlUnescape }}{{ end }}
+      {{- with findRESubmatch `\salt="([^"]*)"` . 1 }}{{ $alt = index . 0 1 | htmlUnescape }}{{ end }}
+      {{- $path := index (split (strings.TrimPrefix (strings.TrimSuffix "/" site.BaseURL) $src) "?") 0 }}
+      {{- $file := printf "static%s" $path }}
+      {{- if and (hasPrefix $path "/") (not (hasPrefix $path "//")) (findRE `(?i)\.(jpe?g|png|webp)$` $path) (fileExists $file) }}
+        {{- $size := imageConfig $file }}
+        {{- if and (ge $size.Width 600) (ge $size.Height 315) }}
+          {{- $imgs = $imgs | append (dict
+            "RelPermalink" (relURL $path)
+            "Permalink" (absURL $path)
+            "Alt" $alt) }}
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{/* Use the first one of site images as the fallback. */}}
+{{- if and (not $imgParams) (not $imgs) }}
+  {{- with site.Params.images }}
+    {{- $imgParams = first 1 . }}
+  {{- end }}
+{{- end }}
+{{/* Parse page's images parameter. */}}
+{{- range $imgParams }}
+  {{- $img := . }}
+  {{- $url := urls.Parse $img }}
+  {{- if eq $url.Scheme "" }}
+    {{/* Internal image. */}}
+    {{- with $resources.GetMatch $img -}}
+      {{/* Image resource. */}}
+      {{- $imgs = $imgs | append (dict
+        "Image" .
+        "RelPermalink" .RelPermalink
+        "Permalink" .Permalink) }}
+    {{- else }}
+      {{- $imgs = $imgs | append (dict
+        "RelPermalink" (relURL $img)
+        "Permalink" (absURL $img)
+      ) }}
+    {{- end }}
+  {{- else }}
+    {{/* External image */}}
+    {{- $imgs = $imgs | append (dict
+      "RelPermalink" $img
+      "Permalink" $img
+    ) }}
+  {{- end }}
+{{- end }}
+{{- return $imgs }}

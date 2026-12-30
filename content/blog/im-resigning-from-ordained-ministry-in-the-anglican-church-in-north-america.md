@@ -8,6 +8,7 @@ categories:
 tags:
 - acna
 description: After much discernment and growing disaffection with ACNA, I'm stepping away from ordained ministry to focus on family and software engineering.
+images: ["/images/default-social.jpg"] # Share the default card, not a scan of the letter
 url: /im-resigning-from-ordained-ministry-in-the-anglican-church-in-north-america/
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbomqp32i"
 ---
