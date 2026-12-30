@@ -32,6 +32,6 @@ Speaking of tools, I've been thinking about diagnostic tools that would be helpf
 - Inspection camera (for getting a close look at hard-to-reach spots; I've got [this affordable one](https://amzn.to/3Wjfkeb))
 - Moisture detector ([this one, from Klein tools](https://amzn.to/3BZzbs0))
 - Infrared thermometer (I have [this one from Harbor Freight](https://www.harborfreight.com/121-infrared-laser-thermometer-63985.html))
-- Thermal camera (I got [the HF96 thermal camera](https://www.amazon.com/s?k=Thermal+Camera&i=industrial&crid=20QNPPCV22QY5&sprefix=thermal+camera%2Cindustrial%2C161&linkCode=ll2&tag=joshuapsteele-20&linkId=15f72127db1af4702b5c7752725ffa0d&language=en_US&ref_=as_li_ss_tl) on a good sale)
+- Thermal camera (I got [the HF96 thermal camera](https://www.amazon.com/dp/B0CWS4BVCX?tag=joshuapsteele-20) on a good sale)
 
 Anything you would add or change about this list? Let me know!

@@ -12,7 +12,7 @@ url: /carry
 Every Day Carry (EDC) Items:
 
 - Keys/Keychain: [EXOTAC FreeKey System](https://www.amazon.com/dp/B00AQ664H6?tag=joshuapsteele-20)
-- Phone: [iPhone 16e](https://www.apple.com/iphone-16e/)
+- Phone: [iPhone 16e](https://support.apple.com/en-us/122208)
 - Wallet: 
     - [Gear Infusion Ultra Slim Wallet](https://www.gearinfusion.com/products/everydaywallet)
     - I also have an old slim leather wallet like this one from Aamazon that I really love: [Slim Leather Wallet](https://www.amazon.com/dp/B073D2J5ZS?tag=joshuapsteele-20)
