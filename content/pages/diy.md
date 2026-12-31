@@ -23,6 +23,7 @@ I spend my workday in front of a screen, so working with real tools on physical 
 
 ## Take care of a house
 
+- [The Cold Tap Ran Warm](/cold-tap-runs-warm-shower-valve/): how I traced it to a worn shower valve, and how I fixed it.
 - [Diagnostic Tools for Homeowners](/diagnostic-tools-for-homeowners/): what I own for finding problems, roughly in order of importance.
 
 ## Bring an old saw back to life

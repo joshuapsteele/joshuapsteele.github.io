@@ -32,6 +32,6 @@ Speaking of tools, I've been thinking about diagnostic tools that would be helpf
 - Inspection camera (for getting a close look at hard-to-reach spots; I've got [this affordable one](https://amzn.to/3Wjfkeb))
 - Moisture detector ([this one, from Klein tools](https://amzn.to/3BZzbs0)). If it finds a damp basement, you might want to read about [my dehumidifier woes](/basement-dehumidifier-woes/).
 - Infrared thermometer (I have [this one from Harbor Freight](https://www.harborfreight.com/121-infrared-laser-thermometer-63985.html))
-- Thermal camera (I got [the HF96 thermal camera](https://www.amazon.com/dp/B0CWS4BVCX?tag=joshuapsteele-20) on a good sale)
+- Thermal camera (I got [the HF96 thermal camera](https://www.amazon.com/dp/B0CWS4BVCX?tag=joshuapsteele-20) on a good sale). It helped me figure out [why our cold taps ran warm](/cold-tap-runs-warm-shower-valve/).
 
 Anything you would add or change about this list? Let me know!
