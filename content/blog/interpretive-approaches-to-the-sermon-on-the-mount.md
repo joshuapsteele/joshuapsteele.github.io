@@ -4,55 +4,85 @@ categories:
 - dissertation
 - theology
 date: '2019-11-21T22:04:08Z'
-description: "A taxonomy of the major interpretive approaches to the Sermon on the Mount—from medieval two-level ethics to inaugurated eschatology—gathered while studying Barth and Bonhoeffer."
+description: "Does Jesus expect us to do what he says in Matthew 5–7? A comparison of Grant Osborne’s and D. A. Carson’s lists of interpretive approaches to the Sermon on the Mount."
 title: Interpretive Approaches to the Sermon on the Mount
 url: /interpretive-approaches-to-the-sermon-on-the-mount/
 tags:
+  - barth
+  - bonhoeffer
   - sermon-on-the-mount
 atUri: "at://did:plc:fz4b2acwzs7snxpro4gzv7hs/site.standard.document/3mpydbvebjk23"
 ---
 
-I’m working on how Karl Barth and Dietrich Bonhoeffer read the Sermon on the Mount.
+When Jesus tells us to turn the other cheek, love our enemies, and be perfect as our heavenly Father is perfect (Matt. 5:39, 44, 48), does he actually expect us to do these things?
 
-## In order to help situate my discussion of Barth’s and Bonhoeffer’s readings, I’m trying to get a better grasp of the various interpretive approaches to the Sermon on the Mount.
+If so, who’s the “us”? All human beings? All Christians? A particularly committed subset of Christians?
 
-So far, the most exhaustive Sermon on the Mount “interpretive taxonomy” that I’ve found has been from Grant [Osborne’s *Matthew*](https://amzn.to/37oTuuA) (Zondervan Exegetical Commentary on the New Testament; Grand Rapids: Zondervan, 2010), 159.
+And when, exactly, are we supposed to start?
 
-Here are the approaches that Osborne lists, as summarized by Jason C. Kuo in his “Sermon on the Mount/Plain” article in [*The Lexham Bible Dictionary*](https://www.logos.com/product/36564/lexham-bible-dictionary) (Bellingham, WA: Lexham Press, 2016).
+While researching how Karl Barth and Dietrich Bonhoeffer interpreted the Sermon on the Mount (Matthew 5–7), I came across a couple of attempts to categorize the various ways Christians have answered these questions.
 
-1. A **medieval** approach—two levels of ethics with a higher set of standards for clergy and monastic members.
-2. **Luther’s** approach—the sermon discloses our depravity and brings us to repentance.
-3. An **Anabaptist** approach—the sermon is a call to pacifism.
-4. A **liberal** approach—the sermon is a paradigm for the social gospel.
-5. An **existentialist** approach—the sermon is not absolute, but a challenge to personal decision.
-6. **Schweitzer’s** approach—the sermon is an “interim ethic” leading to a temporary set of codes to follow.
-7. The **dispensational** approach—the sermon is limited in scope to the “future millennial kingdom” and applies only to the Jews, not to the church.
-8. The “**inaugurated eschatology**” approach—believers should attempt to follow the commands, but full observance will only happen after Christ returns.
-9. A **wisdom** teaching approach—Jesus was expressing His convictions using wisdom forms.
+I wanted to know where Barth and Bonhoeffer fit. But there’s a problem. The approaches on these lists often answer different questions.
 
-Now, of course, the question is how best to situate Barth’s and Bonhoeffer’s approaches!
+## Grant Osborne’s nine interpretive approaches
 
-## Have you come across any other interpretive frameworks for the Sermon on the Mount that you would add to this paradigm? 
+Here’s my paraphrase of Grant Osborne’s list in [*Matthew*](https://amzn.to/37oTuuA) (Zondervan Exegetical Commentary on the New Testament, 2010), 159. I’m working from Jason C. Kuo’s summary in “Sermon on the Mount/Plain,” [*The Lexham Bible Dictionary*](https://www.logos.com/product/36564/lexham-bible-dictionary) (2016).
 
-Kuo notes D.A. Carson’s discussion (which can now be found in his Matthew commentary in *The Expositor’s Bible Commentary*, revised edition, volume 9, 155–57).
+1. **Medieval.** Some of Jesus’ teachings are obligatory for all Christians. Others hold out a higher standard for those pursuing perfection in the religious life.
+2. **Luther.** The Sermon exposes our sinfulness and drives us to repentance.
+3. **Anabaptist.** Jesus calls his followers to practice nonviolence.
+4. **Liberal Protestant.** The Sermon provides a model for the social gospel.
+5. **Existentialist.** Jesus confronts each hearer with a personal decision. Reading the Sermon as a code of absolute rules misses the point.
+6. **Albert Schweitzer.** Jesus offers an “interim ethic” for the brief period before the arrival of the kingdom of God.
+7. **Classical dispensationalist.** The Sermon gives the law for the future millennial kingdom offered to Israel. The church looks elsewhere for its rule of life.
+8. **Inaugurated eschatology.** The kingdom has already begun. Christians should obey Jesus’ commands now, though full obedience awaits Christ’s return.
+9. **Wisdom teaching.** Jesus uses the literary forms of wisdom literature to teach his hearers how to live.
 
-Carson notes:
+## D. A. Carson’s eight interpretive approaches
 
-> The attempt to understand the Sermon on the Mount within a unified theological grid has not produced consistent results. Schweizer lists seven major interpretive approaches; Harvey K. McArthur (*Understanding the Sermon on the Mount* \[New York: Harper, 1960\], 105–48) lists twelve.
+Kuo also pointed me to D. A. Carson’s commentary on Matthew in *The Expositor’s Bible Commentary*, revised edition, vol. 9, 155–57. Carson discusses and critiques each of the following approaches.
 
-Carson then proceeds to list:
+1. **Lutheran orthodoxy.** Confronted with the demands of the law, we cry out for grace.
+2. **Realized eschatology.** The kingdom is so fully present that the Sermon can serve as a guide to social progress.
+3. **Catechesis.** Matthew’s community used the Sermon to teach new believers how to live.
+4. **Anabaptist-Mennonite.** Jesus’ commands apply to all believers at all times and in all circumstances. Carson cites Stanley Hauerwas’s commentary on Matthew.
+5. **Existentialist.** Jesus calls for a personal decision of authentic faith.
+6. **Interim ethic.** The imminent end of the age accounts for the radical demands Jesus makes of his disciples.
+7. **Intensification of the law.** Jesus radicalizes the moral law of the Old Testament. Carson cites John Stott’s *The Message of the Sermon on the Mount*.
+8. **Classical dispensationalist.** Jesus offers Israel the law of the millennial kingdom. Carson discusses how J. Dwight Pentecost and John Walvoord qualified this reading.
 
-- a. Lutheran orthodoxy (Osborne’s #2)
-- b. realized eschatology, moral road map (Osborne’s #4?)
-- c. “a set of moral standards used catechetically within Matthew’s community”
-- d. Anabaptist-Mennonite: applies to “all believers in every age and every circumstance” (cites Hauerwas’s Matthew commentary). (Osborne’s #3)
-- e. Existential: personal decision, authentic faith. (Osborne’s #5)
-- f. “Interim ethic” (Osborne’s #6)
-- g. Evangelicals and others, “interpret the Sermon on the Mount as an intensifying or radicalizing of the OT moral law” (cites Stott’s *Message of the Sermon on the Mount)*
-- h. Classic dispensationalism: “law for millennial kingdom first offered by Jesus to the Jews.” Has faced numerous challenges, revised by J. Dwight Pentecost and John Walvoord. (Osborne’s #7?)
+## Carson’s own interpretation
 
-Note that Carson critiques all of these approaches as he goes along. He then briefly covers “several scholars \[who\] have narrowed the focus.”
+What holds the Sermon together for Carson? The kingdom of heaven.
 
-What’s Carson’s view? He maintain’s that “\[t\]he unifying theme of the sermon is the kingdom of heaven.” The Sermon on the Mount
+On Carson’s reading (157), Jesus teaches his disciples how to live in the kingdom. To make sense of those instructions, we have to reckon with what Jesus says he’s come to do with the Law and the Prophets (5:17–20). And, curiously enough, Jesus still has to tell his hearers to *enter* through the narrow gate (7:13–14)!
 
-> “provides ethical guidelines for life in the kingdom, but does so within an explanation of the place of the contemporary setting within redemption history and Jesus’ relation to the OT (5:17–20). The community forming around him, his ‘disciples,’ is not yet so cohesive and committed a group that exhortations to ‘enter’ (7:13–14) are irrelevant. The glimpse of kingdom life (horizontally and vertically) in these chapters anticipates not only the love commandments (22:34–40) but also grace (5:3; 6:12; 7:7–11; cf. 21:28–46)” (157).
+Where’s grace in all of this? Carson points, among other places, to the [first Beatitude](/interpretive-approaches-to-the-beatitudes/) (5:3), the petition for forgiveness in the Lord’s Prayer (6:12), and Jesus’ assurance that our Father gives good gifts to those who ask (7:7–11).
+
+## Are these approaches mutually exclusive?
+
+Suppose I believe that the Sermon on the Mount exposes my sinfulness and drives me to repentance. Does that mean I can’t also believe that Jesus expects me to love my enemies?
+
+And suppose I believe the kingdom of God has been inaugurated but hasn’t yet been consummated. What, precisely, does that tell me about whether I can participate in a war?
+
+Take Thomas Aquinas. He distinguishes between [precepts and evangelical counsels](https://www.newadvent.org/summa/2108.htm#article4). So, can I get out of loving my enemies by pointing out that I’m not a monk?
+
+[No, says Aquinas](https://www.newadvent.org/summa/3025.htm#article8). I can’t exclude my enemies from the neighbors I’m commanded to love. And I have to be prepared to help a particular enemy in need. To go out of my way to do him a good turn when there’s no such need would be an act of extraordinary love.
+
+Or take Martin Luther. Read [his comments on Matthew 5:38–42](https://www.lutherdansk.dk/Matt%205-7%20AM/Commenta.htm). He’s quite concerned with how Christians ought to obey Jesus. I may not take revenge on someone who’s wronged me. But what if I’m a magistrate charged with punishing someone who’s wronged *you*?
+
+Luther thinks a Christian magistrate has a duty to punish wrongdoing. The Anabaptists who drew up the [Schleitheim Confession in 1527](https://www.anabaptists.org/history/the-schleitheim-confession.html) disagree. In article VI they ask whether a Christian may serve as a magistrate at all. To answer that question, they look at what Jesus did when people tried to make him king (John 6:15). He fled.
+
+Even [C. I. Scofield](https://en.wikisource.org/wiki/Scofield_Reference_Bible_Notes/Matthew#CHAPTER_5), in his note on Matthew 5:2, distinguishes the Sermon’s primary application to the kingdom from its moral application to Christians. And [John Walvoord](https://walvoord.com/book/export/html/339) thinks Jesus expected an immediate response from his hearers.
+
+So, before trying to find a spot on either list for Barth or Bonhoeffer, I’d like to know how each of them answers at least five questions.
+
+1. To whom is the Sermon addressed?
+2. When do its commands apply?
+3. To what extent is obedience possible?
+4. What does Jesus accomplish by preaching this sermon?
+5. How does the Sermon relate to the rest of Scripture?
+
+I’m particularly interested in how our answers to these questions relate to our understandings of justification and sanctification. Apparently, so was Bonhoeffer. In 1936, he told Barth that those two doctrines and the interpretation of the Sermon on the Mount were at the heart of his [“ongoing, silent dispute” with Barth](/barth-bonhoeffer-and-the-sermon-on-the-mount-dissertation-dispatch-2020-02-04/).
+
+What interpretive approaches am I missing? And which of these questions would you start with?
